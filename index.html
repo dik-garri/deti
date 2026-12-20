@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Истории из Библии</title>
+  <meta name="description" content="Библейские истории для детей 4–6 лет: от Бытия до Откровения.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,800;1,7..72,400&family=Nunito:wght@500;700;800&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+
+  <header class="top">
+    <a class="brand" href="#/" aria-label="Истории из Библии — на главную">
+      <span class="brand-title">Истории из Библии</span>
+      <span class="brand-sub">для детей 4–6 лет</span>
+    </a>
+    <div class="progress" id="progress" aria-live="polite"></div>
+  </header>
+
+  <nav class="path-wrap" aria-label="Дорожка историй от Бытия до Откровения">
+    <div class="path" id="path"></div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section id="view-list" class="view">
+      <div class="toolbar">
+        <label class="search">
+          <span class="visually-hidden">Поиск истории</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Найти историю: Ной, радуга, Давид…" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="Фильтр">
+          <button class="chip" data-filter="all" aria-pressed="true">Все</button>
+          <button class="chip" data-filter="ot" aria-pressed="false">Ветхий Завет</button>
+          <button class="chip" data-filter="nt" aria-pressed="false">Новый Завет</button>
+          <button class="chip" data-filter="unread" aria-pressed="false">Ещё не читали</button>
+        </div>
+      </div>
+      <div id="list"></div>
+    </section>
+
+    <article id="view-story" class="view" hidden></article>
+  </main>
+
+  <footer class="foot">
+    <p>Тексты основаны на Библии, цитаты — Синодальный перевод.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data/stories.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

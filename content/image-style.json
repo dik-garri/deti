@@ -1,0 +1,40 @@
+{
+  "_note": "Единый стиль для всех промптов Gemini. Полный промпт собирается сборщиком: style + layout + cast + extraCast + сцены + rules. Менять стиль — только здесь, тогда он обновится во всех историях сразу.",
+
+  "style": "A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.",
+
+  "layout4": "Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 4 scenes in a 2×2 grid. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.",
+
+  "layout6": "Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.",
+
+  "rules": "Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.",
+
+  "cast": {
+    "jesus": "Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo",
+    "mary": "Mary, mother of Jesus: a young woman of about 16 with olive skin and kind dark eyes, dark hair under a soft sky-blue head covering, a light cream dress",
+    "joseph-nt": "Joseph, Mary's husband: a young man with olive skin, short curly dark hair and a short dark beard, a warm brown tunic with a tan belt, carpenter's hands",
+    "baby-jesus": "Baby Jesus: a newborn baby with warm olive skin and a little dark hair, peacefully sleeping or gently awake, wrapped in simple cream swaddling cloths; no halo",
+    "gabriel": "The angel Gabriel: a very tall, gentle, strong figure in shining white robes surrounded by soft golden-white light, kind calm face, no halo",
+    "shepherds": "The shepherds: a few humble shepherds of different ages — an old man with a white beard, two bearded men and a boy of about 12 — with olive and brown skin, rough wool cloaks in brown, grey and oatmeal, wooden crooks, with their sheep",
+    "wise-men": "The wise men from the East: a small group of noble travelers (their number is not specified in the Bible — show several) with dark and olive skin, rich robes and head wraps in deep blue, emerald, burgundy and gold, riding camels",
+    "herod": "King Herod: an older man with a grey trimmed beard, a heavy gold crown and a rich red-and-gold robe, a suspicious sideways look but not frightening",
+    "peter":"Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves",
+    "disciples": "The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown",
+    "adam": "Adam: a young man with warm brown skin and short curly dark hair, shown modestly — his body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible",
+    "eve": "Eve: a young woman with warm brown skin and long wavy dark hair, shown modestly — her body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible",
+    "noah": "Noah: a very old but strong man with a long white beard, white hair and a kind wrinkled face, a brown tunic with a green striped cloak",
+    "noah-family": "Noah's family: his wife (an older woman with grey hair under a terracotta head covering) and their three grown sons with their wives, in simple tunics of ochre, olive and blue",
+    "abraham": "Abraham: an elderly man with a long grey beard and a deep-blue and cream striped cloak, holding a wooden staff",
+    "sarah": "Sarah: an elderly woman with silver hair under a dusty-rose head covering, a cream dress",
+    "joseph-ot": "Joseph, son of Jacob: a teenage boy of 17 with olive skin and dark curly hair; when wearing his special coat it is a long robe with bright stripes of red, yellow, blue and green",
+    "moses": "Moses: a tall man with a long grey-brown beard and a wooden shepherd's staff, a sand-colored tunic with a deep-red cloak",
+    "david": "David: a cheerful shepherd boy of about 15 with ruddy rosy cheeks, curly reddish-brown hair and bright beautiful eyes, a simple tan tunic with a leather belt, a small shepherd's bag and a leather sling",
+    "goliath": "Goliath: a huge Philistine soldier, about twice as tall as an ordinary man, in heavy bronze armor and a bronze helmet, holding a big spear; drawn large and boastful but not frightening — more clumsy than scary",
+    "saul": "King Saul: a tall man, a head taller than others, with a dark beard, a purple cloak and a simple gold crown",
+    "elijah": "Elijah: a lean man with wild grey hair and beard, wearing a rough brown cloak of hair with a leather belt",
+    "daniel": "Daniel: a young man with olive skin, short dark hair and a neat short beard, a deep-blue robe with gold trim",
+    "jonah": "Jonah: a man of about 40 with olive skin, a short black beard and a grumpy-but-likable face, a mustard-yellow tunic and a brown travel cloak",
+    "paul": "Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak",
+    "child-crowd": "Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta"
+  }
+}

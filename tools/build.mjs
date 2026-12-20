@@ -1,0 +1,140 @@
+#!/usr/bin/env node
+// Сборка: content/stories/*.json + content/catalog.json + content/image-style.json
+//   → data/stories.js (для сайта) и PROMPTS.md (все промпты для Gemini).
+// Проверка одной истории: node tools/build.mjs --check <id>
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+
+const catalog = read('content/catalog.json').stories;
+const style = read('content/image-style.json');
+const catalogById = new Map(catalog.map((s, i) => [s.id, { ...s, index: i }]));
+
+const IMAGE_EXT = ['jpg', 'jpeg', 'png', 'webp'];
+
+function buildPrompt(story) {
+  const img = story.image;
+  const layout = img.scenes.length === 6 ? style.layout6 : style.layout4;
+  const castLines = img.cast.map((k) => `- ${style.cast[k]}`);
+  if (img.extraCast && img.extraCast.trim()) {
+    for (const line of img.extraCast.split('\n').map((l) => l.trim()).filter(Boolean)) {
+      castLines.push(`- ${line.replace(/^-\s*/, '')}`);
+    }
+  }
+  const scenes = img.scenes.map((s, i) => `Panel ${i + 1}: ${s}`);
+  return [
+    `STYLE: ${style.style}`,
+    `LAYOUT: ${layout}`,
+    `STORY: a Bible story for young children, told in the scenes below.`,
+    castLines.length ? `CHARACTERS (keep identical in every panel):\n${castLines.join('\n')}` : '',
+    `SCENES:\n${scenes.join('\n')}`,
+    `RULES: ${style.rules}`,
+  ].filter(Boolean).join('\n\n');
+}
+
+function validate(story, file) {
+  const errs = [];
+  const need = (cond, msg) => { if (!cond) errs.push(msg); };
+  const cat = catalogById.get(story.id);
+  need(cat, `id "${story.id}" нет в content/catalog.json`);
+  need(path.basename(file, '.json') === story.id, `имя файла должно быть ${story.id}.json`);
+  if (cat) {
+    for (const k of ['title', 'ref', 'book', 'testament']) {
+      need(story[k] === cat[k], `${k} должно совпадать с каталогом: "${cat[k]}" (сейчас "${story[k]}")`);
+    }
+    need(JSON.stringify(story.series ?? null) === JSON.stringify(cat.series ?? null), 'series должно совпадать с каталогом');
+  }
+  const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+  need(isStr(story.summary) && story.summary.length <= 200, 'summary: одна строка до 200 символов');
+  need(Array.isArray(story.tags) && story.tags.length >= 1 && story.tags.length <= 5, 'tags: 1–5 тегов');
+  need(Array.isArray(story.paragraphs) && story.paragraphs.length >= 8 && story.paragraphs.every(isStr), 'paragraphs: минимум 8 непустых абзацев');
+  if (Array.isArray(story.paragraphs)) {
+    const words = story.paragraphs.join(' ').split(/\s+/).filter(Boolean).length;
+    need(words >= 250 && words <= 800, `объём текста ${words} слов — нужно примерно 350–600`);
+  }
+  need(isStr(story.lesson), 'lesson обязателен');
+  need(isStr(story.aboutGod), 'aboutGod обязателен');
+  need(Array.isArray(story.facts) && story.facts.length >= 1 && story.facts.length <= 4 && story.facts.every(isStr), 'facts: 1–4 факта');
+  need(story.verse && isStr(story.verse.text) && isStr(story.verse.ref), 'verse: text и ref обязательны');
+  need(Array.isArray(story.questions) && story.questions.length >= 5 && story.questions.length <= 8 && story.questions.every(isStr), 'questions: 5–8 вопросов');
+  need(isStr(story.task), 'task обязателен');
+  const img = story.image;
+  need(img && Array.isArray(img.scenes) && (img.scenes.length === 4 || img.scenes.length === 6), 'image.scenes: ровно 4 или 6 сцен');
+  need(img && Array.isArray(img.cast), 'image.cast: массив ключей (может быть пустым)');
+  if (img && Array.isArray(img.cast)) {
+    for (const k of img.cast) need(style.cast[k], `image.cast: неизвестный ключ "${k}" (доступны: ${Object.keys(style.cast).join(', ')})`);
+  }
+  need(img && typeof img.extraCast === 'string', 'image.extraCast: строка (может быть пустой)');
+  if (img && Array.isArray(img.scenes)) {
+    need(img.scenes.every((s) => isStr(s) && !/[а-яё]/i.test(s)), 'image.scenes: по-английски, без кириллицы');
+  }
+  return errs;
+}
+
+function loadStories() {
+  const dir = path.join(ROOT, 'content/stories');
+  return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
+    const file = path.join(dir, f);
+    try {
+      return { file, story: JSON.parse(fs.readFileSync(file, 'utf8')) };
+    } catch (e) {
+      return { file, parseError: e.message };
+    }
+  });
+}
+
+const args = process.argv.slice(2);
+const checkIdx = args.indexOf('--check');
+
+if (checkIdx !== -1) {
+  const id = args[checkIdx + 1];
+  const file = path.join(ROOT, 'content/stories', `${id}.json`);
+  if (!fs.existsSync(file)) { console.error(`Нет файла ${file}`); process.exit(1); }
+  let story;
+  try { story = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { console.error(`JSON не парсится: ${e.message}`); process.exit(1); }
+  const errs = validate(story, file);
+  const words = (story.paragraphs || []).join(' ').split(/\s+/).filter(Boolean).length;
+  if (errs.length) { console.error(`✗ ${id}:\n  - ${errs.join('\n  - ')}`); process.exit(1); }
+  console.log(`✓ ${id}: формат в порядке (${words} слов, ${story.image.scenes.length} сцен)`);
+  process.exit(0);
+}
+
+let failed = 0;
+const stories = [];
+for (const { file, story, parseError } of loadStories()) {
+  if (parseError) { console.error(`✗ ${path.basename(file)}: JSON не парсится — ${parseError}`); failed++; continue; }
+  const errs = validate(story, file);
+  if (errs.length) { console.error(`✗ ${story.id}:\n  - ${errs.join('\n  - ')}`); failed++; continue; }
+  const cat = catalogById.get(story.id);
+  const ext = IMAGE_EXT.find((e) => fs.existsSync(path.join(ROOT, 'images', `${story.id}.${e}`)));
+  stories.push({
+    ...story,
+    order: cat.index,
+    imageFile: ext ? `images/${story.id}.${ext}` : null,
+    prompt: buildPrompt(story),
+    wordCount: story.paragraphs.join(' ').split(/\s+/).filter(Boolean).length,
+  });
+}
+stories.sort((a, b) => a.order - b.order);
+
+const written = new Set(stories.map((s) => s.id));
+const planned = catalog.filter((s) => !written.has(s.id)).map(({ id, title, ref, book, testament }) => ({ id, title, ref, book, testament }));
+
+fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
+fs.writeFileSync(
+  path.join(ROOT, 'data/stories.js'),
+  `// Сгенерировано tools/build.mjs — не редактировать вручную.\nwindow.BIBLE_STORIES = ${JSON.stringify({ stories, planned, catalogTotal: catalog.length })};\n`,
+);
+
+const md = ['# Промпты для картинок (Gemini)', '',
+  'Каждый промпт создаёт одну картинку-коллаж для одной истории. Готовую картинку сохраните как `images/<id>.jpg` (или .png/.webp) и снова запустите `node tools/build.mjs`.', ''];
+for (const s of stories) {
+  md.push(`## ${s.order + 1}. ${s.title} — \`${s.id}\``, '', `${s.ref}`, '', '```text', s.prompt, '```', '');
+}
+fs.writeFileSync(path.join(ROOT, 'PROMPTS.md'), md.join('\n'));
+
+console.log(`Готово: ${stories.length} историй (из ${catalog.length} в каталоге), ошибок: ${failed}. → data/stories.js, PROMPTS.md`);
+process.exit(failed ? 1 : 0);

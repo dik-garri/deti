@@ -1,0 +1,358 @@
+(function () {
+  'use strict';
+
+  var DATA = window.BIBLE_STORIES || { stories: [], planned: [], catalogTotal: 0 };
+  var STORIES = DATA.stories;
+  var BY_ID = {};
+  STORIES.forEach(function (s, i) { s.pos = i; BY_ID[s.id] = s; });
+
+  var READ_KEY = 'bible-kids:read:v1';
+  var SIZE_KEY = 'bible-kids:size:v1';
+  var TESTAMENT = { ot: 'Ветхий Завет', nt: 'Новый Завет' };
+
+  // ── storage (works without it, e.g. in private mode) ─────────
+  function load(key, fallback) {
+    try { var v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; } catch (e) { return fallback; }
+  }
+  function save(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* ignore */ }
+  }
+  var readMap = load(READ_KEY, {}); // id -> timestamp
+  function isRead(id) { return !!readMap[id]; }
+  function setRead(id, on) {
+    if (on) readMap[id] = Date.now(); else delete readMap[id];
+    save(READ_KEY, readMap);
+  }
+
+  // Where we stopped: first unread story after the most recently marked one.
+  function nextStory() {
+    var lastId = null, lastT = 0;
+    Object.keys(readMap).forEach(function (id) { if (BY_ID[id] && readMap[id] > lastT) { lastT = readMap[id]; lastId = id; } });
+    var start = lastId ? BY_ID[lastId].pos + 1 : 0;
+    for (var i = 0; i < STORIES.length; i++) {
+      var s = STORIES[(start + i) % STORIES.length];
+      if (!isRead(s.id)) return s;
+    }
+    return null;
+  }
+
+  // ── helpers ─────────────────────────────────────────────────
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === 'class') n.className = attrs[k];
+      else if (k === 'text') n.textContent = attrs[k];
+      else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), attrs[k]);
+      else if (attrs[k] !== null && attrs[k] !== undefined && attrs[k] !== false) n.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c != null) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function norm(s) { return String(s || '').toLowerCase().replace(/ё/g, 'е'); }
+  function plural(n, one, few, many) {
+    var m10 = n % 10, m100 = n % 100;
+    if (m10 === 1 && m100 !== 11) return one;
+    if (m10 >= 2 && m10 <= 4 && (m100 < 10 || m100 >= 20)) return few;
+    return many;
+  }
+  var toastTimer;
+  function toast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove('show'); }, 1800);
+  }
+
+  // Image with fallbacks: built file → .jpg → .png → .webp → placeholder.
+  function storyImage(s, onMissing) {
+    var srcs = [];
+    if (s.imageFile) srcs.push(s.imageFile);
+    ['jpg', 'png', 'webp'].forEach(function (e) { var p = 'images/' + s.id + '.' + e; if (srcs.indexOf(p) < 0) srcs.push(p); });
+    var img = el('img', { alt: 'Картинка к истории «' + s.title + '»', loading: 'lazy', decoding: 'async' });
+    var i = 0;
+    img.onerror = function () { i++; if (i < srcs.length) img.src = srcs[i]; else onMissing(img); };
+    img.src = srcs[0];
+    return img;
+  }
+  function glyph(s) { return el('span', { class: 'glyph', 'aria-hidden': 'true', text: s.title.replace(/[«»"]/g, '').charAt(0) }); }
+
+  // ── search index ────────────────────────────────────────────
+  STORIES.forEach(function (s) {
+    s._head = norm([s.title, s.ref, s.book, s.series ? s.series.title : '', (s.tags || []).join(' ')].join(' '));
+    s._body = norm([s.summary, s.paragraphs.join(' '), s.lesson, (s.facts || []).join(' ')].join(' '));
+  });
+
+  // ── header progress + path ──────────────────────────────────
+  function renderProgress() {
+    var box = document.getElementById('progress');
+    box.innerHTML = '';
+    var readCount = STORIES.filter(function (s) { return isRead(s.id); }).length;
+    box.appendChild(el('span', { class: 'count' }, [
+      'Прочитано ', el('b', { text: String(readCount) }), ' из ' + STORIES.length,
+    ]));
+    var nx = nextStory();
+    if (nx && readCount > 0) {
+      box.appendChild(el('a', { class: 'continue', href: '#/s/' + nx.id }, ['Продолжить: ', el('small', { text: nx.title })]));
+    } else if (nx) {
+      box.appendChild(el('a', { class: 'continue', href: '#/s/' + nx.id }, ['Начать с первой истории']));
+    }
+  }
+
+  function renderPath(currentId) {
+    var wrap = document.getElementById('path');
+    wrap.innerHTML = '';
+    var track = el('div', { class: 'track' });
+    var nx = nextStory();
+    var all = STORIES.map(function (s) { return { id: s.id, title: s.title, book: s.book, testament: s.testament, order: s.order, ready: true }; })
+      .concat((DATA.planned || []).map(function (p, i) { return { id: p.id, title: p.title, book: p.book, testament: p.testament, order: null, ready: false, i: i }; }));
+    // Keep catalog order: planned entries come with catalog positions implied by `planned` order merged by testament/book.
+    all = mergeCatalogOrder(all);
+    var lastTestament = null, lastBook = null, target = null;
+    all.forEach(function (s) {
+      if (s.testament !== lastTestament) {
+        track.appendChild(el('span', { class: 'milestone ' + s.testament, text: s.testament === 'ot' ? 'Ветхий Завет' : 'Новый Завет' }));
+        lastTestament = s.testament;
+      }
+      lastBook = s.book;
+      var cls = 'stone ' + s.testament;
+      if (s.ready) {
+        cls += ' ready';
+        if (isRead(s.id)) cls += ' read';
+        if (nx && nx.id === s.id) cls += ' next';
+        if (currentId === s.id) cls += ' current';
+        var b = el('a', { class: cls, href: '#/s/' + s.id, 'aria-label': s.title + (isRead(s.id) ? ' — прочитано' : '') }, [el('span', { class: 'tip', text: s.title })]);
+        track.appendChild(b);
+        if (currentId === s.id || (!currentId && nx && nx.id === s.id)) target = b;
+      } else {
+        track.appendChild(el('span', { class: cls, title: s.title + ' — скоро', 'aria-hidden': 'true' }));
+      }
+    });
+    track.appendChild(el('span', { class: 'milestone nt', text: 'Откровение' }));
+    wrap.appendChild(track);
+    if (target) requestAnimationFrame(function () {
+      wrap.scrollLeft = Math.max(0, target.offsetLeft - wrap.clientWidth / 2);
+    });
+  }
+
+  // Written stories carry `order` (catalog index); planned ones are listed in catalog order.
+  // Reconstruct the full catalog sequence.
+  function mergeCatalogOrder(items) {
+    var ready = items.filter(function (x) { return x.ready; });
+    var planned = items.filter(function (x) { return !x.ready; });
+    var total = ready.length + planned.length;
+    var out = new Array(total);
+    ready.forEach(function (r) { if (r.order < total) out[r.order] = r; });
+    var p = 0;
+    for (var i = 0; i < total; i++) if (!out[i]) out[i] = planned[p++];
+    return out.filter(Boolean);
+  }
+
+  // ── list view ───────────────────────────────────────────────
+  var state = { q: '', filter: 'all' };
+
+  function matches(s) {
+    if (state.filter === 'ot' && s.testament !== 'ot') return false;
+    if (state.filter === 'nt' && s.testament !== 'nt') return false;
+    if (state.filter === 'unread' && isRead(s.id)) return false;
+    if (!state.q) return true;
+    var words = norm(state.q).split(/\s+/).filter(Boolean);
+    return words.every(function (w) { return s._head.indexOf(w) >= 0 || s._body.indexOf(w) >= 0; });
+  }
+  function score(s) {
+    var q = norm(state.q).trim();
+    if (!q) return 0;
+    return s._head.indexOf(q) >= 0 ? 0 : 1;
+  }
+
+  function card(s, nx) {
+    var thumb = el('div', { class: 'thumb ' + s.testament });
+    thumb.appendChild(storyImage(s, function (img) { img.replaceWith(glyph(s)); }));
+    var badges = [];
+    if (s.series) badges.push(el('span', { class: 'badge', text: 'Часть ' + s.series.part + ' из ' + s.series.total }));
+    if (isRead(s.id)) badges.push(el('span', { class: 'badge read', text: '✓ Прочитано' }));
+    else if (nx && nx.id === s.id) badges.push(el('span', { class: 'badge next', text: 'Следующая' }));
+    return el('a', { class: 'card ' + s.testament + (isRead(s.id) ? ' is-read' : '') + (nx && nx.id === s.id ? ' is-next' : ''), href: '#/s/' + s.id }, [
+      thumb,
+      el('div', null, [
+        el('h3', { class: 'card-title', text: s.title }),
+        el('div', { class: 'card-ref', text: s.ref }),
+        badges.length ? el('div', { style: 'margin-top:6px' }, badges) : null,
+        el('p', { class: 'card-sum', text: s.summary }),
+      ]),
+    ]);
+  }
+
+  function renderList() {
+    var list = document.getElementById('list');
+    list.innerHTML = '';
+    var items = STORIES.filter(matches);
+    var nx = nextStory();
+    if (state.q) items = items.slice().sort(function (a, b) { return score(a) - score(b) || a.pos - b.pos; });
+
+    if (!items.length) {
+      var reset = el('button', { text: 'Показать все истории', onclick: function () { setFilter('all'); setQuery(''); } });
+      list.appendChild(el('p', { class: 'empty' }, [
+        state.q ? 'Ничего не нашлось по запросу «' + state.q + '». ' : 'Здесь пока пусто. ',
+        reset,
+      ]));
+      return;
+    }
+
+    if (state.q) {
+      list.appendChild(el('p', { class: 'book-head', text: 'Найдено: ' + items.length }));
+      list.appendChild(el('div', { class: 'cards' }, items.map(function (s) { return card(s, nx); })));
+      return;
+    }
+
+    var t = null, b = null, grid = null;
+    items.forEach(function (s) {
+      if (s.testament !== t) {
+        t = s.testament; b = null;
+        var n = items.filter(function (x) { return x.testament === t; }).length;
+        list.appendChild(el('h2', { class: 'testament-head' }, [TESTAMENT[t], el('small', { text: n + ' ' + plural(n, 'история', 'истории', 'историй') })]));
+      }
+      if (s.book !== b) {
+        b = s.book;
+        list.appendChild(el('h3', { class: 'book-head ' + t, text: s.book }));
+        grid = el('div', { class: 'cards' });
+        list.appendChild(grid);
+      }
+      grid.appendChild(card(s, nx));
+    });
+
+    var plannedCount = (DATA.planned || []).length;
+    if (plannedCount && state.filter === 'all') {
+      list.appendChild(el('p', { class: 'planned-note', text: 'Ещё ' + plannedCount + ' ' + plural(plannedCount, 'история готовится', 'истории готовятся', 'историй готовятся') + ' — на дорожке сверху они отмечены бледными точками.' }));
+    }
+  }
+
+  function setFilter(f) {
+    state.filter = f;
+    document.querySelectorAll('.chip').forEach(function (c) { c.setAttribute('aria-pressed', String(c.getAttribute('data-filter') === f)); });
+    renderList();
+  }
+  function setQuery(q) { state.q = q; document.getElementById('q').value = q; renderList(); }
+
+  // ── story view ──────────────────────────────────────────────
+  function box(cls, title, body) { return el('section', { class: 'box ' + cls }, [el('h2', { text: title })].concat(body)); }
+
+  function renderStory(s) {
+    var v = document.getElementById('view-story');
+    v.innerHTML = '';
+    document.title = s.title + ' — Истории из Библии';
+
+    v.appendChild(el('a', { class: 'back', href: '#/' }, ['← Все истории']));
+
+    var hero = el('div', { class: 'hero ' + s.testament });
+    hero.appendChild(storyImage(s, function (img) {
+      hero.classList.add('is-empty');
+      img.replaceWith(el('div', { class: 'noimg' }, [glyph(s), el('span', { text: 'Картинки пока нет — промпт для неё внизу страницы.' })]));
+    }));
+    v.appendChild(hero);
+
+    var sizeBtns = el('span', { class: 'textsize', role: 'group', 'aria-label': 'Размер текста' }, [
+      el('button', { 'aria-label': 'Уменьшить текст', text: 'А−', onclick: function () { bump(-1); } }),
+      el('button', { 'aria-label': 'Увеличить текст', text: 'А+', onclick: function () { bump(1); } }),
+    ]);
+    v.appendChild(el('div', { class: 'story-meta' }, [
+      el('span', { class: 'ref ' + s.testament, text: s.ref }),
+      s.series ? el('span', { class: 'badge', text: s.series.title + ' · часть ' + s.series.part + ' из ' + s.series.total }) : null,
+      isRead(s.id) ? el('span', { class: 'badge read', text: '✓ Прочитано' }) : null,
+      sizeBtns,
+    ]));
+    v.appendChild(el('h1', { class: 'story-title', text: s.title }));
+
+    v.appendChild(el('div', { class: 'reading' }, s.paragraphs.map(function (p) {
+      return el('p', { class: /^\s*[—–-]\s/.test(p) ? 'speech' : null, text: p });
+    })));
+
+    v.appendChild(box('lesson', 'Чему учит эта история?', [el('p', { text: s.lesson })]));
+    v.appendChild(box('god', 'Что мы узнаём о Боге', [el('p', { text: s.aboutGod })]));
+    if (s.facts && s.facts.length) v.appendChild(box('facts', 'А знаешь ли ты?', [el('ul', null, s.facts.map(function (f) { return el('li', { text: f }); }))]));
+    v.appendChild(el('section', { class: 'box verse' }, [
+      el('h2', { text: 'Библия говорит' }),
+      el('blockquote', null, [el('p', { text: '«' + s.verse.text.replace(/^«|»$/g, '') + '»' })]),
+      el('cite', { text: s.verse.ref + ' (Синодальный перевод)' }),
+    ]));
+    v.appendChild(box('questions', 'Вопросы для детей', [el('ol', null, s.questions.map(function (q) { return el('li', { text: q }); }))]));
+    v.appendChild(box('task', 'Маленькое задание', [el('p', { text: s.task })]));
+
+    var pressed = isRead(s.id);
+    var toggle = el('button', { class: 'read-toggle', 'aria-pressed': String(pressed) }, [
+      el('span', { class: 'mark', 'aria-hidden': 'true', text: pressed ? '✓' : '' }),
+      el('span', { text: pressed ? 'Прочитано' : 'Отметить как прочитанную' }),
+    ]);
+    toggle.addEventListener('click', function () {
+      var on = !isRead(s.id);
+      setRead(s.id, on);
+      toast(on ? 'Отмечено: «' + s.title + '»' : 'Отметка снята');
+      renderProgress(); renderPath(s.id); renderStory(s);
+      if (on) { var t = document.querySelector('.read-toggle'); if (t) t.focus(); }
+    });
+    v.appendChild(toggle);
+
+    var prev = STORIES[s.pos - 1], next = STORIES[s.pos + 1];
+    v.appendChild(el('nav', { class: 'pager', 'aria-label': 'Соседние истории' }, [
+      prev ? el('a', { class: 'prev', href: '#/s/' + prev.id }, [el('small', { text: '← Предыдущая' }), el('span', { text: prev.title })]) : null,
+      next ? el('a', { class: 'next', href: '#/s/' + next.id }, [el('small', { text: 'Следующая →' }), el('span', { text: next.title })]) : null,
+    ]));
+
+    var pre = el('pre', { text: s.prompt });
+    v.appendChild(el('details', { class: 'prompt' }, [
+      el('summary', { text: 'Промпт для картинки (Gemini)' }),
+      el('div', { class: 'inner' }, [
+        el('p', { class: 'hint', text: 'Скопируйте и вставьте в Gemini. Получится одна картинка-коллаж из ' + s.image.scenes.length + ' сцен. Сохраните её как images/' + s.id + '.jpg — она появится здесь.' }),
+        el('p', { style: 'margin:10px 0 0' }, [el('button', { class: 'btn', text: 'Скопировать промпт', onclick: function () { copy(s.prompt); } })]),
+        pre,
+      ]),
+    ]));
+  }
+
+  function copy(text) {
+    function done() { toast('Промпт скопирован'); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else fallback();
+    function fallback() {
+      var ta = el('textarea', { style: 'position:fixed;opacity:0' }); ta.value = text;
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { toast('Не получилось — выделите текст вручную'); }
+      ta.remove();
+    }
+  }
+
+  var size = load(SIZE_KEY, null);
+  function applySize() { if (size) document.documentElement.style.setProperty('--read-size', size + 'px'); }
+  function bump(d) {
+    var cur = size || parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--read-size')) || 21;
+    size = Math.max(16, Math.min(30, cur + d * 2)); save(SIZE_KEY, size); applySize();
+  }
+  applySize();
+
+  // ── router ──────────────────────────────────────────────────
+  var listScroll = 0;
+  function route() {
+    var m = location.hash.match(/^#\/s\/([\w-]+)/);
+    var listV = document.getElementById('view-list'), storyV = document.getElementById('view-story');
+    if (m && BY_ID[m[1]]) {
+      if (!listV.hidden) listScroll = window.scrollY;
+      listV.hidden = true; storyV.hidden = false;
+      renderStory(BY_ID[m[1]]);
+      renderPath(m[1]);
+      window.scrollTo(0, 0);
+      document.getElementById('main').focus({ preventScroll: true });
+    } else {
+      document.title = 'Истории из Библии';
+      storyV.hidden = true; listV.hidden = false;
+      renderList(); renderPath(null);
+      window.scrollTo(0, listScroll);
+    }
+    renderProgress();
+  }
+
+  document.getElementById('q').addEventListener('input', function (e) { state.q = e.target.value; renderList(); });
+  document.querySelectorAll('.chip').forEach(function (c) {
+    c.addEventListener('click', function () { setFilter(c.getAttribute('data-filter')); });
+  });
+  window.addEventListener('hashchange', route);
+  route();
+})();
