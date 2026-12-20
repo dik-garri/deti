@@ -1,6 +1,7 @@
 // Service worker: «Истории из Библии» работают без интернета.
 // - Код и тексты историй: сначала сеть (чтобы новые истории появлялись сразу), без сети — из кэша.
-// - Картинки и шрифты: сразу из кэша, в фоне обновляются из сети.
+// - Картинки и шрифты: сразу из кэша, в фоне обновляются из сети
+//   (новая картинка — сразу; перерисованная под тем же именем — со следующего открытия).
 // Все тексты сохраняются при установке; картинка сохраняется, когда историю открыли хотя бы раз.
 const VERSION = 'v1';
 const SHELL_CACHE = `bible-kids-shell-${VERSION}`;
@@ -43,10 +44,12 @@ function isMedia(url) {
     || url.hostname === 'fonts.gstatic.com';
 }
 
+// cache: 'no-cache' — всегда сверяться с сервером (ETag → быстрый 304, если файл не менялся),
+// чтобы новые истории и картинки появлялись сразу после публикации, а не через 10 минут HTTP-кэша GitHub Pages.
 async function networkFirst(request) {
   const cache = await caches.open(SHELL_CACHE);
   try {
-    const response = await fetch(request);
+    const response = await fetch(request, { cache: 'no-cache' });
     if (response.ok) cache.put(request, response.clone());
     return response;
   } catch (err) {
@@ -63,7 +66,8 @@ async function networkFirst(request) {
 async function staleWhileRevalidate(request, event) {
   const cache = await caches.open(MEDIA_CACHE);
   const cached = await cache.match(request);
-  const update = fetch(request)
+  const sameOrigin = new URL(request.url).origin === self.location.origin;
+  const update = fetch(request, sameOrigin ? { cache: 'no-cache' } : undefined)
     .then((response) => {
       if (response.ok || response.type === 'opaque') cache.put(request, response.clone());
       return response;

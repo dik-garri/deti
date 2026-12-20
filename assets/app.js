@@ -366,6 +366,16 @@
     });
   }
 
+  // Приложение на телефоне часто «спит» в фоне без перезапуска. Если оно пролежало в фоне
+  // больше 30 минут и открыт список (не история посреди чтения) — тихо перезагрузить,
+  // чтобы подтянуть новые истории и картинки.
+  var hiddenAt = 0;
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    var onList = !/^#\/s\//.test(location.hash);
+    if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000 && onList && navigator.onLine) location.reload();
+  });
+
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   var installPrompt = null;
   window.addEventListener('beforeinstallprompt', function (e) {
