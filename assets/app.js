@@ -243,13 +243,23 @@
     v.appendChild(el('a', { class: 'back', href: '#/' }, ['← Все истории']));
 
     var hero = el('div', { class: 'hero ' + s.testament });
-    hero.appendChild(storyImage(s, function (img) {
+    var expand = el('button', { class: 'expand', type: 'button', 'aria-label': 'Показать картинку на весь экран', hidden: 'hidden' }, [
+      el('span', { 'aria-hidden': 'true', class: 'expand-icon' }),
+      el('span', { class: 'expand-label', text: 'На весь экран' }),
+    ]);
+    var heroImg = storyImage(s, function (img) {
       hero.classList.add('is-empty');
       var msg = (s.imageFile && !navigator.onLine)
         ? 'Картинка загрузится, когда появится интернет.'
         : 'Картинки пока нет — промпт для неё внизу страницы.';
       img.replaceWith(el('div', { class: 'noimg' }, [glyph(s), el('span', { text: msg })]));
-    }));
+    });
+    heroImg.addEventListener('load', function () { expand.hidden = false; });
+    heroImg.addEventListener('click', function () { openViewer(heroImg.currentSrc || heroImg.src, s.title); });
+    expand.addEventListener('click', function () { openViewer(heroImg.currentSrc || heroImg.src, s.title); });
+    hero.appendChild(heroImg);
+    hero.appendChild(expand);
+    if (heroImg.complete && heroImg.naturalWidth) expand.hidden = false;
     v.appendChild(hero);
 
     var sizeBtns = el('span', { class: 'textsize', role: 'group', 'aria-label': 'Размер текста' }, [
@@ -308,6 +318,43 @@
         pre,
       ]),
     ]));
+  }
+
+  // ── fullscreen image viewer ─────────────────────────────────
+  var viewer = null;
+  function openViewer(src, title) {
+    if (!viewer) {
+      viewer = el('dialog', { class: 'viewer', 'aria-label': 'Картинка на весь экран' });
+      var img = el('img', { class: 'viewer-img', alt: '' });
+      var close = el('button', { class: 'viewer-close', type: 'button', 'aria-label': 'Закрыть', text: '✕' });
+      viewer.appendChild(img);
+      viewer.appendChild(close);
+      document.body.appendChild(viewer);
+      close.addEventListener('click', closeViewer);
+      img.addEventListener('click', closeViewer);
+      viewer.addEventListener('click', function (e) { if (e.target === viewer) closeViewer(); });
+      viewer.addEventListener('close', function () {
+        document.documentElement.classList.remove('viewer-open');
+        if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+      });
+      document.addEventListener('fullscreenchange', function () {
+        // Esc / системный жест вышел из полноэкранного режима — закрыть и просмотр
+        if (!document.fullscreenElement && viewer.open) viewer.close();
+      });
+    }
+    var vimg = viewer.querySelector('.viewer-img');
+    vimg.src = src;
+    vimg.alt = 'Картинка к истории «' + title + '»';
+    document.documentElement.classList.add('viewer-open');
+    if (typeof viewer.showModal === 'function') viewer.showModal(); else viewer.setAttribute('open', '');
+    if (viewer.requestFullscreen && document.fullscreenEnabled) {
+      viewer.requestFullscreen({ navigationUI: 'hide' }).catch(function () { /* остаётся просмотр поверх страницы */ });
+    }
+  }
+  function closeViewer() {
+    if (!viewer) return;
+    if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+    if (typeof viewer.close === 'function' && viewer.open) viewer.close(); else viewer.removeAttribute('open');
   }
 
   function copy(text) {
