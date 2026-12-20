@@ -248,18 +248,29 @@ main:focus, main:focus-visible { outline: none; }
 
 /* ── Fullscreen viewer ────────────────────────────── */
 html.viewer-open { overflow: hidden; }
+/* Размер задаётся через inset: 0 (а не 100vh): в Safari на iPad 100vh выше видимой
+   области из-за панели браузера, и низ картинки срезался. Высота блока при этом
+   определённая, поэтому max-height: 100% у картинки работает во всех браузерах. */
 .viewer {
-  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none;
-  margin: 0; padding: 0; border: 0; inset: 0;
-  background: #0e1320; color: #fff;
-}
-.viewer[open] { display: grid; place-items: center; }
-.viewer::backdrop { background: #0e1320; }
-.viewer:fullscreen { background: #0e1320; }
-.viewer-img {
-  max-width: 100%; max-height: 100%; width: auto; height: auto;
-  object-fit: contain; display: block; cursor: zoom-out;
+  position: fixed; inset: 0;
+  width: auto; height: auto; max-width: none; max-height: none;
+  margin: 0; border: 0; box-sizing: border-box;
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: #0e1320; color: #fff; overflow: hidden;
+}
+.viewer[open] { display: flex; align-items: center; justify-content: center; }
+.viewer::backdrop { background: #0e1320; }
+.viewer:fullscreen, .viewer:-webkit-full-screen { width: 100%; height: 100%; background: #0e1320; }
+/* Картинка всегда целиком в экране: упирается либо в ширину, либо в высоту.
+   Размер считается от экрана (vw / svh), а не в процентах от блока — так надёжно
+   и в полноэкранном режиме Android, и в горизонтальной ориентации. */
+.viewer-img {
+  flex: 0 0 auto;
+  width: calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right));
+  height: calc(100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  height: calc(100svh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  max-width: none; max-height: none;
+  object-fit: contain; display: block; cursor: zoom-out;
 }
 .viewer-close {
   position: fixed; top: calc(12px + env(safe-area-inset-top)); right: calc(12px + env(safe-area-inset-right));
