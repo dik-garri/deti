@@ -276,6 +276,11 @@ details.prompt .hint { color: var(--ink-soft); font-size: 15px; margin: 0; }
 .btn { border: 0; background: var(--ink); color: var(--sky); border-radius: 999px; padding: 9px 16px; font-weight: 800; cursor: pointer; }
 
 .foot { text-align: center; color: var(--ink-soft); font-size: 14px; padding: 10px 16px 30px; }
+.foot p { margin: 0 0 6px; }
+.install {
+  border: 2px solid var(--ink); background: var(--card); color: var(--ink);
+  border-radius: 999px; padding: 8px 16px; font-weight: 800; cursor: pointer;
+}
 .toast {
   position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px);
   background: var(--ink); color: var(--sky); padding: 10px 18px; border-radius: 999px; font-weight: 800;

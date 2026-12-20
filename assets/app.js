@@ -245,7 +245,10 @@
     var hero = el('div', { class: 'hero ' + s.testament });
     hero.appendChild(storyImage(s, function (img) {
       hero.classList.add('is-empty');
-      img.replaceWith(el('div', { class: 'noimg' }, [glyph(s), el('span', { text: 'Картинки пока нет — промпт для неё внизу страницы.' })]));
+      var msg = (s.imageFile && !navigator.onLine)
+        ? 'Картинка загрузится, когда появится интернет.'
+        : 'Картинки пока нет — промпт для неё внизу страницы.';
+      img.replaceWith(el('div', { class: 'noimg' }, [glyph(s), el('span', { text: msg })]));
     }));
     v.appendChild(hero);
 
@@ -355,4 +358,42 @@
   });
   window.addEventListener('hashchange', route);
   route();
+
+  // ── PWA: offline + install ──────────────────────────────────
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('sw.js').catch(function () { /* offline mode unavailable */ });
+    });
+  }
+
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+  var installPrompt = null;
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    installPrompt = e;
+    renderInstall();
+  });
+  window.addEventListener('appinstalled', function () {
+    installPrompt = null;
+    toast('Приложение установлено');
+    renderInstall();
+  });
+  function renderInstall() {
+    var old = document.getElementById('install-btn');
+    if (old) old.remove();
+    if (!installPrompt || standalone) return;
+    var btn = el('button', { id: 'install-btn', class: 'install', type: 'button', text: 'Установить приложение' });
+    btn.addEventListener('click', function () {
+      installPrompt.prompt();
+      installPrompt.userChoice.then(function () { installPrompt = null; renderInstall(); });
+    });
+    document.querySelector('.top').appendChild(btn);
+  }
+  // iPhone/iPad: Safari has no install button — show how to add to the home screen.
+  var isIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS && !standalone) {
+    var hint = document.getElementById('install-hint');
+    hint.textContent = 'Чтобы читать без интернета, добавьте сайт на экран «Домой»: кнопка «Поделиться» → «На экран „Домой“».';
+    hint.hidden = false;
+  }
 })();
