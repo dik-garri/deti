@@ -327,6 +327,19 @@ details.prompt pre {
 details.prompt .hint { color: var(--ink-soft); font-size: 15px; margin: 0; }
 .btn { border: 0; background: var(--ink); color: var(--sky); border-radius: 999px; padding: 9px 16px; font-weight: 800; cursor: pointer; }
 
+/* ── Storyteller guide ────────────────────────────── */
+.story-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.guide-link { font-weight: 800; color: var(--nt); text-decoration: none; }
+.guide-link:hover { text-decoration: underline; }
+#view-guide { max-width: 760px; margin: 0 auto; }
+.eyebrow { font-family: var(--font-hand); font-size: 24px; color: var(--ink-soft); margin: 4px 0 2px; }
+.guide .box ol > li + li { margin-top: .6em; }
+.guide .box ul ul { margin-top: .35em; }
+.guide .box p + ol, .guide .box p + ul, .guide .box ol + p, .guide .box ul + p { margin-top: .6em; }
+.guide-foot { text-align: center; font-weight: 800; margin: 24px 0; }
+.guide-foot a { color: var(--nt); }
+.foot a { color: inherit; font-weight: 700; }
+
 .foot { text-align: center; color: var(--ink-soft); font-size: 14px; padding: 10px 16px 30px; }
 .foot p { margin: 0 0 6px; }
 .install {

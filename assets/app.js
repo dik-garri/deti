@@ -240,7 +240,10 @@
     v.innerHTML = '';
     document.title = s.title + ' — Истории из Библии';
 
-    v.appendChild(el('a', { class: 'back', href: '#/' }, ['← Все истории']));
+    v.appendChild(el('div', { class: 'story-top' }, [
+      el('a', { class: 'back', href: '#/' }, ['← Все истории']),
+      el('a', { class: 'guide-link', href: '#/rasskazchiku' }, ['Как рассказывать детям →']),
+    ]));
 
     var hero = el('div', { class: 'hero ' + s.testament });
     var expand = el('button', { class: 'expand', type: 'button', 'aria-label': 'Показать картинку на весь экран', hidden: 'hidden' }, [
@@ -383,16 +386,24 @@
   function route() {
     var m = location.hash.match(/^#\/s\/([\w-]+)/);
     var listV = document.getElementById('view-list'), storyV = document.getElementById('view-story');
-    if (m && BY_ID[m[1]]) {
+    var guideV = document.getElementById('view-guide');
+    if (/^#\/rasskazchiku/.test(location.hash)) {
       if (!listV.hidden) listScroll = window.scrollY;
-      listV.hidden = true; storyV.hidden = false;
+      listV.hidden = true; storyV.hidden = true; guideV.hidden = false;
+      document.title = 'Памятка рассказчику — Истории из Библии';
+      renderPath(null);
+      window.scrollTo(0, 0);
+      document.getElementById('main').focus({ preventScroll: true });
+    } else if (m && BY_ID[m[1]]) {
+      if (!listV.hidden) listScroll = window.scrollY;
+      listV.hidden = true; storyV.hidden = false; guideV.hidden = true;
       renderStory(BY_ID[m[1]]);
       renderPath(m[1]);
       window.scrollTo(0, 0);
       document.getElementById('main').focus({ preventScroll: true });
     } else {
       document.title = 'Истории из Библии';
-      storyV.hidden = true; listV.hidden = false;
+      storyV.hidden = true; guideV.hidden = true; listV.hidden = false;
       renderList(); renderPath(null);
       window.scrollTo(0, listScroll);
     }
