@@ -74,6 +74,21 @@ function validate(story, file) {
   return errs;
 }
 
+// Нефатальные замечания по стилю: история не должна превращаться в словарь.
+// \b в JS не работает с кириллицей, поэтому границы слова — через lookaround.
+const DEFINITION_RE = /(?<![а-яё])(?:—\s?это(?![а-яё])|(?:это\s)?значит(?![а-яё])|то есть(?![а-яё])|означает(?![а-яё])|называ(?:ют|ется|ли|лся|лась|лось)(?![а-яё]))/giu;
+const MAX_DEFINITIONS = 3;
+
+function lint(story) {
+  const warns = [];
+  if (!Array.isArray(story.paragraphs)) return warns;
+  const hits = story.paragraphs.flatMap((p) => p.match(DEFINITION_RE) || []);
+  if (hits.length > MAX_DEFINITIONS) {
+    warns.push(`похоже на словарь: ${hits.length} пояснений («— это», «значит», «называется»…), нужно не больше ${MAX_DEFINITIONS}. Перескажите проще вместо объяснения слов.`);
+  }
+  return warns;
+}
+
 function loadStories() {
   const dir = path.join(ROOT, 'content/stories');
   return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
@@ -99,6 +114,7 @@ if (checkIdx !== -1) {
   const words = (story.paragraphs || []).join(' ').split(/\s+/).filter(Boolean).length;
   if (errs.length) { console.error(`✗ ${id}:\n  - ${errs.join('\n  - ')}`); process.exit(1); }
   console.log(`✓ ${id}: формат в порядке (${words} слов, ${story.image.scenes.length} сцен)`);
+  for (const w of lint(story)) console.warn(`⚠ ${id}: ${w}`);
   process.exit(0);
 }
 
@@ -108,6 +124,7 @@ for (const { file, story, parseError } of loadStories()) {
   if (parseError) { console.error(`✗ ${path.basename(file)}: JSON не парсится — ${parseError}`); failed++; continue; }
   const errs = validate(story, file);
   if (errs.length) { console.error(`✗ ${story.id}:\n  - ${errs.join('\n  - ')}`); failed++; continue; }
+  for (const w of lint(story)) console.warn(`⚠ ${story.id}: ${w}`);
   const cat = catalogById.get(story.id);
   const ext = IMAGE_EXT.find((e) => fs.existsSync(path.join(ROOT, 'images', `${story.id}.${e}`)));
   stories.push({
