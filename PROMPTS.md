@@ -14,8 +14,8 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair, shown modestly — his body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
-- Eve: a young woman with warm brown skin and long wavy dark hair, shown modestly — her body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
+- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
 
 SCENES:
 Panel 1: The very beginning: a dark, empty world of deep still water under a night-dark sky; warm golden light from above breaks through the darkness and spreads gently over the water, one side of the panel glowing bright as day and the other a calm deep blue like night.
@@ -40,15 +40,15 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair, shown modestly — his body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
-- Eve: a young woman with warm brown skin and long wavy dark hair, shown modestly — her body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
+- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
 
 SCENES:
-Panel 1: The bare early earth with no plants yet, soft mist rising from the ground; warm golden light and gentle rays shine down from above onto Adam, who has just come to life, sitting up on the soil with a surprised, wondering face, his body hidden by soft mist and a low mound of earth, only head and shoulders visible above the mist.
+Panel 1: The bare early earth with no plants yet, soft mist rising from the ground; warm golden light and gentle rays shine down from above onto Adam, who has just come to life, sitting up on the soil with a surprised, wondering face, framed from the chest up behind soft mist and a low mound of earth.
 Panel 2: The beautiful Garden of Eden in the east: many fruit trees heavy with round fruit of different colors, and flowers; in the middle stand two special trees side by side — one is the tree of life, glowing softly; the other has a different, unusual fruit; a sparkling river flows through the garden and splits into four streams; Adam carefully tends a young plant.
 Panel 3: Adam stands among tall leafy plants as many animals come to him one by one — a lion, a camel, a sheep, a fluffy rabbit and a tortoise — and colorful birds fly around; Adam points at a bird with a cheerful thinking face, giving it a name.
 Panel 4: Adam sleeps peacefully and deeply under a big shady tree on soft grass, curled up among tall leafy plants and flowers, warm golden light resting over him from above; a calm, quiet, gentle mood.
-Panel 5: Warm golden light from above gently leads Eve through the flowers toward Adam, who has just woken up and stands with arms open and a joyful, amazed smile; both are naturally hidden by tall leafy plants and flowers.
+Panel 5: Warm golden light from above gently leads Eve through the flowers toward Adam, who has just woken up and stands with arms open and a joyful, amazed smile; both framed from the chest up among tall leafy plants and flowers.
 Panel 6: Adam and Eve walk together through the sunny garden among fruit trees and flowers, smiling at each other, the river sparkling beside them; friendly animals rest and play nearby and birds sit on the branches, soft golden rays from above.
 
 RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
@@ -66,8 +66,8 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair, shown modestly — his body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
-- Eve: a young woman with warm brown skin and long wavy dark hair, shown modestly — her body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible
+- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
 - The serpent: a sly smooth snake with shiny green-and-gold scales and a sneaky little smile, more cunning than scary
 - The cherub: a mighty tall angelic guardian in shining white-and-gold robes with large feathered wings, surrounded by bright light, calm and solemn, not frightening; no halo
 
@@ -75,7 +75,7 @@ SCENES:
 Panel 1: In the middle of a lush, sunny garden full of flowers and fruit trees, a beautiful tree with round amber-golden fruits; the sly serpent is coiled on a low branch, leaning toward Eve and talking, while Eve listens curiously among tall leafy plants.
 Panel 2: Eve, standing among tall plants, holds out one round amber-golden fruit to Adam, who reaches to take it; one bite has been taken from it; the garden around them is still bright, but a shadow of doubt crosses their faces.
 Panel 3: In the cool of the evening, Adam and Eve, now wearing simple green belts of big fig leaves, crouch behind thick trees, peeking out anxiously, while warm golden light and soft rays from above move through the garden.
-Panel 4: Warm golden light shines down from above onto Adam and Eve standing with bowed heads, still wearing their fig-leaf belts, their bodies mostly hidden by tall leafy plants; Adam points toward Eve, Eve points toward the serpent, which slides away low along the ground into the grass.
+Panel 4: Warm golden light shines down from above onto Adam and Eve standing with bowed heads, still wearing their fig-leaf belts, framed from the chest up among tall leafy plants; Adam points toward Eve, Eve points toward the serpent, which slides away low along the ground into the grass.
 Panel 5: Gentle golden light from above surrounds Adam and Eve as they stand now fully dressed in simple knee-length brown leather tunics, shown full-figure, looking down at the new clothes with quiet relief.
 Panel 6: Adam and Eve, now fully dressed in simple knee-length brown leather tunics and shown full-figure, walk away from the garden toward a stony land with thorny bushes; on the east side of the garden stands the tall shining cherub, and beside him a flaming sword turns in the air pointing upward, glowing softly; the sky is calm with hopeful morning light.
 
