@@ -4,6 +4,7 @@
 cd "$(dirname "$0")/.." || exit 1
 thumbs="$1"
 for f in "$HOME"/Downloads/bk-*.png; do
+  case "$f" in *" ("*) continue;; esac
   [ -f "$f" ] || continue
   id=$(basename "$f" .png); id=${id#bk-}
   if [ ! -f "images/$id.jpg" ] || [ "$f" -nt "images/$id.jpg" ]; then

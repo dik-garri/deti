@@ -14,8 +14,8 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
-- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Adam: a grown young man of about 25 with warm brown skin, short curly dark hair, a short dark beard and a kind face
+- Eve: a grown young woman of about 22 with warm brown skin, very long wavy dark hair reaching below her waist and a kind face
 
 SCENES:
 Panel 1: The very beginning: a dark, empty world of deep still water under a night-dark sky; warm golden light from above breaks through the darkness and spreads gently over the water, one side of the panel glowing bright as day and the other a calm deep blue like night.
@@ -40,14 +40,15 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
-- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Adam: a grown young man of about 25 with warm brown skin, short curly dark hair, a short dark beard and a kind face
+- Eve: a grown young woman of about 22 with warm brown skin, very long wavy dark hair reaching below her waist and a kind face
+- IMPORTANT about Adam and Eve in this story: it is the time before sin, so, exactly as in classic children's Bible picture books, they wear nothing at all — no tunics, no cloth, no blankets, and no leaves or flowers attached to their bodies — and they are completely innocent and unashamed. They stand, walk and rest naturally and relaxed, never covering themselves with their hands and never hiding on purpose. Modesty comes only from the composition: Adam is framed from the waist up with plants in front of him; Eve is always framed from the shoulders up — tall flowering bushes, a tree branch or a friendly deer rise in the foreground up to her shoulders, or she is seen in side view with her very long hair falling forward over her shoulders.
 
 SCENES:
 Panel 1: The bare early earth with no plants yet, soft mist rising from the ground; warm golden light and gentle rays shine down from above onto Adam, who has just come to life, sitting up on the soil with a surprised, wondering face, framed from the chest up behind soft mist and a low mound of earth.
 Panel 2: The beautiful Garden of Eden in the east: many fruit trees heavy with round fruit of different colors, and flowers; in the middle stand two special trees side by side — one is the tree of life, glowing softly; the other has a different, unusual fruit; a sparkling river flows through the garden and splits into four streams; Adam carefully tends a young plant.
 Panel 3: Adam stands among tall leafy plants as many animals come to him one by one — a lion, a camel, a sheep, a fluffy rabbit and a tortoise — and colorful birds fly around; Adam points at a bird with a cheerful thinking face, giving it a name.
-Panel 4: Adam sleeps peacefully and deeply under a big shady tree on soft grass, curled up among tall leafy plants and flowers, warm golden light resting over him from above; a calm, quiet, gentle mood.
+Panel 4: Adam sleeps peacefully on his side on soft grass under a big shady tree, tall ferns and flowers growing in front of him, warm golden light resting over him from above; a calm, quiet, gentle mood.
 Panel 5: Warm golden light from above gently leads Eve through the flowers toward Adam, who has just woken up and stands with arms open and a joyful, amazed smile; both framed from the chest up among tall leafy plants and flowers.
 Panel 6: Adam and Eve walk together through the sunny garden among fruit trees and flowers, smiling at each other, the river sparkling beside them; friendly animals rest and play nearby and birds sit on the branches, soft golden rays from above.
 
@@ -66,14 +67,15 @@ LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a stor
 STORY: a Bible story for young children, told in the scenes below.
 
 CHARACTERS (keep identical in every panel):
-- Adam: a young man with warm brown skin and short curly dark hair and a kind face; in every panel he is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
-- Eve: a young woman with warm brown skin, long wavy dark hair and a kind face; in every panel she is framed from the chest up, with tall leafy plants, flowers and friendly animals in the foreground
+- Adam: a grown young man of about 25 with warm brown skin, short curly dark hair, a short dark beard and a kind face
+- Eve: a grown young woman of about 22 with warm brown skin, very long wavy dark hair reaching below her waist and a kind face
 - The serpent: a sly smooth snake with shiny green-and-gold scales and a sneaky little smile, more cunning than scary
 - The cherub: a mighty tall angelic guardian in shining white-and-gold robes with large feathered wings, surrounded by bright light, calm and solemn, not frightening; no halo
+- IMPORTANT about clothing, it changes during the story: in panels 1–2 (before they eat the fruit) Adam and Eve wear nothing at all — no tunics, no cloth, no leaves attached to their bodies — innocent and unashamed, never covering themselves with their hands; modesty comes only from the composition: Adam framed from the waist up with plants in front, Eve framed from the shoulders up with tall bushes in the foreground and her very long hair falling forward. In panels 3–4 they wear the simple belts of big fig leaves they sewed for themselves. In panels 5–6 they wear the knee-length brown leather tunics God made for them.
 
 SCENES:
-Panel 1: In the middle of a lush, sunny garden full of flowers and fruit trees, a beautiful tree with round amber-golden fruits; the sly serpent is coiled on a low branch, leaning toward Eve and talking, while Eve listens curiously among tall leafy plants.
-Panel 2: Eve, standing among tall plants, holds out one round amber-golden fruit to Adam, who reaches to take it; one bite has been taken from it; the garden around them is still bright, but a shadow of doubt crosses their faces.
+Panel 1: In the middle of a lush, sunny garden full of flowers and fruit trees, a beautiful tree with unusual oval fruits with smooth glowing amber-and-rose skin, unlike any real fruit (not apples, not oranges, no stems or leaves); the sly serpent is coiled on a low branch, leaning toward Eve and talking, while Eve listens curiously among tall leafy plants and Adam stands calmly nearby.
+Panel 2: Eve, standing among tall plants, holds out one of these unusual oval amber-and-rose fruits (not an apple) to Adam, who reaches to take it; one bite has been taken from it; the garden around them is still bright, but a shadow of doubt crosses their faces.
 Panel 3: In the cool of the evening, Adam and Eve, now wearing simple green belts of big fig leaves, crouch behind thick trees, peeking out anxiously, while warm golden light and soft rays from above move through the garden.
 Panel 4: Warm golden light shines down from above onto Adam and Eve standing with bowed heads, still wearing their fig-leaf belts, framed from the chest up among tall leafy plants; Adam points toward Eve, Eve points toward the serpent, which slides away low along the ground into the grass.
 Panel 5: Gentle golden light from above surrounds Adam and Eve as they stand now fully dressed in simple knee-length brown leather tunics, shown full-figure, looking down at the new clothes with quiet relief.
