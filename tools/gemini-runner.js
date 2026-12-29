@@ -1,16 +1,18 @@
-// Запускается в консоли страницы gemini.google.com (вкладка с вашим аккаунтом).
-// Берёт очередь промптов из localStorage.bkQueue ([{id, prompt}]), для каждой истории:
-// новый чат → вставить промпт → отправить → дождаться картинки → скачать как bk-<id>.png.
-// Журнал — localStorage.bkLog. Остановить: window.__bkStop = true.
+// Запускается на странице gemini.google.com (вкладка с вашим аккаунтом).
+// Очередь — localStorage[KEY] = [{id, prompt}]; KEY = window.__bkKey || 'bkQueue'
+// (несколько вкладок — каждая со своим ключом: bkQueue, bkQueue2…).
+// Для каждой истории: новый чат → вставить промпт → отправить → дождаться картинки →
+// скачать как bk-<id>.png. Журнал — localStorage.bkLog. Остановить: window.__bkStop = true.
+// Неудача (отказ, ошибка, таймаут) — один повтор в конце очереди.
 (() => {
+  const KEY = window.__bkKey || 'bkQueue';
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const log = (e) => {
     const l = JSON.parse(localStorage.getItem('bkLog') || '[]');
-    l.push({ ...e, t: new Date().toISOString().slice(11, 19) });
+    l.push({ ...e, q: KEY, t: new Date().toISOString().slice(11, 19) });
     localStorage.setItem('bkLog', JSON.stringify(l));
   };
-  const bigImgs = () => [...document.querySelectorAll('model-response img, message-content img, img')]
-    .filter((i) => i.complete && i.naturalWidth >= 1000);
+  const bigImgs = () => [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth >= 1000);
 
   async function one(item) {
     document.querySelector('a[aria-label="New chat"]').click();
@@ -39,14 +41,12 @@
         a.click();
         a.remove();
         await sleep(2500);
-        return { status: 'ok', w: img.naturalWidth, h: img.naturalHeight, sec: Math.round((Date.now() - t0) / 1000) };
+        return { status: 'ok', sec: Math.round((Date.now() - t0) / 1000) };
       }
       const busy = document.querySelector('button[aria-label*="Stop" i]');
       const resp = [...document.querySelectorAll('model-response')].pop();
       const text = resp ? resp.innerText.trim() : '';
-      if (!busy && Date.now() - t0 > 25000 && text && !/generat|creat|loading/i.test(text.slice(0, 40))) {
-        return { status: 'text', text: text.slice(0, 200) };
-      }
+      if (!busy && Date.now() - t0 > 60000 && text) return { status: 'text', text: text.slice(0, 200) };
     }
     return { status: 'timeout' };
   }
@@ -55,20 +55,21 @@
     window.__bkStop = false;
     window.__bkRunning = true;
     while (!window.__bkStop) {
-      const q = JSON.parse(localStorage.getItem('bkQueue') || '[]');
+      const q = JSON.parse(localStorage.getItem(KEY) || '[]');
       if (!q.length) break;
       const item = q[0];
       let r;
       try { r = await one(item); } catch (e) { r = { status: 'error', text: String(e).slice(0, 200) }; }
       log({ id: item.id, ...r });
       if (r.status === 'stopped') break;
-      localStorage.setItem('bkQueue', JSON.stringify(q.slice(1)));
-      // Лимит или ошибка сервиса — остановиться, чтобы не сжечь очередь.
+      const rest = JSON.parse(localStorage.getItem(KEY) || '[]').filter((x) => x.id !== item.id || x.retried !== item.retried);
+      if (r.status !== 'ok' && !item.retried) rest.push({ ...item, retried: true });
+      localStorage.setItem(KEY, JSON.stringify(rest));
       if (r.status === 'text' && /limit|try again later|quota|лимит/i.test(r.text)) { log({ id: '-', status: 'halt-limit' }); break; }
       await sleep(3000);
     }
     window.__bkRunning = false;
   }
   if (!window.__bkRunning) run();
-  return 'started';
+  return `started ${KEY}`;
 })();
