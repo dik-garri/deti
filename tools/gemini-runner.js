@@ -28,18 +28,17 @@
   const bigImgs = () => [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth >= 1000);
 
   async function one(item) {
-    // «New chat» иногда игнорирует щелчок (сразу после скачивания или в фоне) — до 5 попыток.
+    // Новый чат — это адрес /app. Старый ответ после перехода ещё какое-то время висит в DOM
+    // (особенно в фоновой вкладке), поэтому старые ответы и картинки просто запоминаем и игнорируем.
+    const oldResp = new Set(document.querySelectorAll('model-response'));
+    const before = new Set(bigImgs().map((i) => i.src));
     let ed = null;
     for (let i = 0; i < 5 && !ed; i++) {
       document.querySelector('a[aria-label="New chat"]')?.click();
-      ed = await waitFor(() => {
-        const e = document.querySelector('.ql-editor');
-        return e && !document.querySelector('model-response') && e;
-      }, 6000);
+      ed = await waitFor(() => location.pathname === '/app' && document.querySelector('.ql-editor'), 6000);
       if (ed === 'stop') return { status: 'stopped' };
     }
     if (!ed) return { status: 'no-editor' };
-    const before = new Set(bigImgs().map((i) => i.src));
     ed.focus();
     document.execCommand('selectAll', false);
     document.execCommand('insertText', false, item.prompt);
@@ -55,7 +54,7 @@
       const img = bigImgs().find((i) => !before.has(i.src));
       if (img) return { img };
       const busy = document.querySelector('button[aria-label*="Stop" i]');
-      const resp = [...document.querySelectorAll('model-response')].pop();
+      const resp = [...document.querySelectorAll('model-response')].filter((m) => !oldResp.has(m)).pop();
       const text = resp ? resp.innerText.trim() : '';
       if (!busy && Date.now() - t0 > 45000 && text && !/image is ready/i.test(text)) return { text };
       return null;
@@ -69,6 +68,8 @@
     document.body.appendChild(a);
     a.click();
     a.remove();
+    // Gemini ещё дописывает ответ после картинки — пока не закончит, «New chat» не срабатывает.
+    await waitFor(() => !document.querySelector('button[aria-label*="Stop" i]'), 120000);
     // Дать браузеру забрать blob до перехода в новый чат. Одиночный таймер (не цепочка)
     // в фоне тормозится лишь до ~1 с, так что это не замедляет работу.
     await new Promise((r) => setTimeout(r, 2500));
