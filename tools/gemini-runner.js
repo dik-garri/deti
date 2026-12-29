@@ -28,12 +28,16 @@
   const bigImgs = () => [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth >= 1000);
 
   async function one(item) {
-    document.querySelector('a[aria-label="New chat"]').click();
-    const ed = await waitFor(() => {
-      const e = document.querySelector('.ql-editor');
-      return e && !document.querySelector('model-response') && e;
-    }, 20000);
-    if (ed === 'stop') return { status: 'stopped' };
+    // «New chat» иногда игнорирует щелчок (сразу после скачивания или в фоне) — до 5 попыток.
+    let ed = null;
+    for (let i = 0; i < 5 && !ed; i++) {
+      document.querySelector('a[aria-label="New chat"]')?.click();
+      ed = await waitFor(() => {
+        const e = document.querySelector('.ql-editor');
+        return e && !document.querySelector('model-response') && e;
+      }, 6000);
+      if (ed === 'stop') return { status: 'stopped' };
+    }
     if (!ed) return { status: 'no-editor' };
     const before = new Set(bigImgs().map((i) => i.src));
     ed.focus();
@@ -82,6 +86,8 @@
       try { r = await one(item); } catch (e) { r = { status: 'error', text: String(e).slice(0, 200) }; }
       log({ id: item.id, ...r });
       if (r.status === 'stopped') break;
+      // Страница не та (нет поля ввода) — остановиться, а не прогонять всю очередь вхолостую.
+      if (r.status === 'no-editor' || r.status === 'no-send') { window.__bkStop = true; break; }
       const rest = JSON.parse(localStorage.getItem(KEY) || '[]').filter((x) => x.id !== item.id || x.retried !== item.retried);
       if (r.status !== 'ok' && !item.retried) rest.push({ ...item, retried: true });
       localStorage.setItem(KEY, JSON.stringify(rest));
