@@ -3198,7 +3198,7 @@ Panel 2: On a sunny road among olive trees, Jesus walks ahead with a calm, deter
 Panel 3: On the path just outside the little village, Martha in her mustard-yellow head covering has come out to meet Jesus; she looks up at him with tearful but trusting eyes, and Jesus speaks to her kindly, one hand gently raised.
 Panel 4: Mary of Bethany kneels at Jesus' feet, crying; Jesus stands with a tear on his cheek and a sad, loving face, while a group of village people behind them wipe their eyes; soft, quiet light.
 Panel 5: At a rocky hillside cave whose large round stone has been rolled aside, Jesus stands in front of the open entrance and looks up to the sky in prayer, warm golden light and soft rays shining down from above; Martha, Mary and the people stand still and watch.
-Panel 6: Joyful moment, not scary: Lazarus, alive and well, steps out of the cave into bright sunlight, his hands and feet loosely wrapped in long strips of white linen and a white cloth tied around his head and face, now loosened so his smiling face shows; Martha and Mary rush toward him with happy amazed faces, Jesus smiles, and the people raise their hands in wonder.
+Panel 6: Joyful moment, not scary: Lazarus, alive and well, has just stepped out of the cave into bright sunlight, smiling, with a loosened white cloth slipping off his head; Martha and Mary, with happy amazed faces, are gladly unwinding the long strips of white linen from his hands and arms, Jesus stands nearby smiling, and the people raise their hands in wonder.
 
 RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
 ```
@@ -3223,10 +3223,10 @@ CHARACTERS (keep identical in every panel):
 SCENES:
 Panel 1: Near a small village of mud-brick houses at the foot of the green Mount of Olives, with the walls of Jerusalem visible in the distance, Jesus points ahead and sends two of his disciples toward the village; warm morning sunlight.
 Panel 2: In the village two disciples untie a grey mother donkey and her young colt from a wooden post beside a doorway; the colt looks up curiously; calm sunny street.
-Panel 3: The disciples lay their colorful cloaks over the donkeys' backs, and Jesus sits gently on top of the cloaks, smiling; the other disciples gather around, happy and excited.
-Panel 4: Jesus rides the young donkey along a stony road toward Jerusalem; joyful people spread their cloaks on the road in front of him, making a colorful carpet, while others cut green branches from trees and lay them on the road.
+Panel 3: The disciples lay their olive, tan and grey-blue cloaks over the donkeys' backs, and Jesus sits gently on top of the cloaks, smiling; the other disciples gather around, happy and excited.
+Panel 4: Jesus rides the young donkey along a stony road toward Jerusalem, the grey mother donkey walking beside; joyful people spread their cloaks on the road in front of him, making a colorful carpet, while others cut green branches from trees and lay them on the road.
 Panel 5: A big happy crowd of men, women and children walks before and behind Jesus, carrying green branches and shouting with joy, faces full of delight; bright blue sky, golden sunshine.
-Panel 6: Jesus rides through the gate into the busy city of Jerusalem; people lean out of windows and step out of doorways, pointing and asking each other who he is, curious and excited; warm afternoon light on stone houses.
+Panel 6: Jesus rides the young donkey through the gate into the busy city of Jerusalem, the grey mother donkey walking beside; people come out into the streets, pointing and asking each other who he is, curious and excited; warm afternoon light on stone houses.
 
 RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
 ```
@@ -3246,13 +3246,13 @@ CHARACTERS (keep identical in every panel):
 - Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
 - The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
 - Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
-- Poor widow: a thin woman of middle years with olive skin and a gentle humble face, a faded dark-blue head covering and a plain patched grey-brown dress, barefoot or in worn sandals
+- Poor widow: a thin woman of middle years with olive skin and a gentle humble face, a faded dark-blue head covering and a plain patched grey-brown dress, in worn brown sandals
 - Rich worshippers: well-fed bearded men with olive skin in fine robes of purple, scarlet and gold with embroidered sashes, carrying heavy leather coin purses
 
 SCENES:
 Panel 1: A sunny stone courtyard of the great Jerusalem temple with tall columns: Jesus sits on a low stone step, calmly watching people walk up to large bronze offering chests set against the wall; his disciples stand nearby, crowds of ordinary people pass by.
-Panel 2: Rich worshippers in fine purple and scarlet robes pour many shiny coins from heavy leather purses into the bronze offering chest, coins sparkling in the sunlight; ordinary people glance at them; Jesus watches quietly from his step in the background.
-Panel 3: Close view: the poor widow in her faded dark-blue head covering gently drops two tiny copper coins from her open palm into the offering chest; behind her Jesus looks at her with a warm, kind smile.
+Panel 2: Rich worshippers in fine purple and scarlet robes pour a big handful of shiny coins from heavy leather purses into the bronze offering chest, coins sparkling in the sunlight; ordinary people glance at them; Jesus watches quietly from his step in the background.
+Panel 3: Close view: the poor widow in her faded dark-blue head covering gently drops exactly two tiny copper coins from her open palm into the offering chest; behind her Jesus looks at her with a warm, kind smile.
 Panel 4: Jesus, still seated, has called his disciples close around him and gently gestures toward the poor widow, who is quietly walking away across the sunlit courtyard; the disciples listen with surprised, thoughtful faces.
 
 RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
@@ -3277,10 +3277,672 @@ CHARACTERS (keep identical in every panel):
 SCENES:
 Panel 1: Evening in a simple upstairs room lit by small clay oil lamps: Jesus and his disciples recline on cushions around a low table with food; a row of dusty leather sandals lies by the door; warm, cosy golden light.
 Panel 2: Jesus stands up from the table, has taken off his outer cloak and is tying a plain white towel around his waist; the disciples look up at him with surprised, curious faces.
-Panel 3: Jesus pours water from a clay jug into a wide clay basin on the floor; then he kneels and gently washes the dusty feet of one disciple, while the others watch in quiet amazement.
+Panel 3: Jesus kneels on the floor beside a wide clay basin of water and gently washes the dusty feet of one disciple; a clay jug stands nearby; the others watch in quiet amazement.
 Panel 4: Jesus kneels with the basin and towel before Peter; Peter pulls his feet back and raises both hands in protest with an astonished face, while Jesus looks up at him kindly and calmly.
 Panel 5: Peter, now smiling eagerly, stretches out his feet and holds out his hands toward Jesus, as if asking to be washed all over; Jesus, kneeling with the towel at his waist, smiles warmly.
 Panel 6: Jesus, wearing his cloak again, sits at the low table and speaks to the attentive disciples, one hand open as he teaches; the basin and the folded towel rest on the floor nearby; soft lamplight.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 116. Последний ужин — `tainaya-vecherya`
+
+Луки 22:7–20
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- Man with the water jar: a man of about 40 with olive skin, short black hair and a short black beard, a plain beige tunic with a brown belt, carrying a big round clay water jar on his shoulder
+- House owner: a friendly man of about 50 with olive skin, grey hair and a neat grey beard, a deep-red tunic with a striped cream-and-brown cloak
+
+SCENES:
+Panel 1: Outside the walls of Jerusalem in bright daylight, Jesus speaks to Peter and John and points toward the city gate; the two disciples listen closely, ready to go.
+Panel 2: A busy narrow street inside Jerusalem with market stalls and little lambs: Peter and John walk eagerly behind a man carrying a big round clay water jar on his shoulder, toward the door of a stone house.
+Panel 3: The friendly house owner leads Peter and John up an outside stone staircase into a large upstairs room laid with carpets and cushions; the disciples set a low table with flat round loaves, bowls and a clay cup.
+Panel 4: Evening in the large upstairs room lit by small clay oil lamps: Jesus and the twelve disciples recline on cushions around the low table with flat bread and a cup; warm, cosy golden light.
+Panel 5: Jesus holds up a simple clay cup, his eyes lifted in thanks to God, while Peter, John and the other disciples watch quietly and attentively; soft lamplight and soft warm light from above.
+Panel 6: Jesus breaks a flat round loaf in two and gently hands the pieces to the disciples; each disciple holds a piece of bread, calm and thoughtful faces in the golden lamplight.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 117. Молитва в саду — `gefsimaniya`
+
+Матфея 26:36–56
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- James the disciple, John's brother: a man of about 25 with olive skin, short wavy dark-brown hair and a short dark beard, a deep-blue tunic with a brown belt
+- Judas the disciple: a thin man of about 30 with olive skin, short straight black hair and a short pointed black beard, a dark olive-green tunic with a grey-brown cloak
+- The crowd: men with olive skin and dark beards in plain brown and grey tunics, some with head-cloths, carrying short swords and wooden clubs, a few holding oil lanterns
+
+SCENES:
+Panel 1: Night in a quiet garden of old twisted olive trees under a bright full moon: Jesus and his disciples arrive, and Jesus gestures to the disciples to sit down and rest among the trees; the walls of the sleeping city of Jerusalem are visible far away.
+Panel 2: Jesus walks a little deeper into the olive grove with Peter, James and John; his face is sad and heavy, he gently asks them to stay awake with him; soft silver moonlight between the leaves.
+Panel 3: Alone beside a large rock under an olive tree, Jesus kneels with his face bowed low toward the ground, praying earnestly; a soft warm golden light shines down on him from above through the branches; peaceful and solemn, not frightening.
+Panel 4: Jesus stands beside Peter, James and John, who are fast asleep, leaning against an olive trunk and lying on their cloaks; Jesus looks at them with tender, sorrowful patience.
+Panel 5: A crowd with swords, wooden clubs and oil lanterns comes through the dark olive trees, led by Judas; Judas leans in to greet Jesus with a kiss on the cheek, and Jesus looks at him calmly and kindly; the disciples stand behind Jesus, worried.
+Panel 6: Jesus stands calm in the lantern light and gently raises his hand toward a disciple, who is lowering his sword back into its sheath; men from the crowd hold Jesus by the arms; in the background the other disciples run away into the dark among the olive trees; no injuries shown.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 118. Иисус умирает на кресте — `krest`
+
+Луки 23:26–56
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Simon of Cyrene: a strong man of about 40 with dark-brown skin, short black curly hair and a short beard, a dusty ochre work tunic, coming in from the fields
+- The women from Galilee: several women of different ages with olive skin, in head coverings and dresses of muted blue, plum, rose and sand colors, with sad gentle faces
+- The Roman centurion: a soldier of about 45 with olive skin, short grey hair, clean-shaven, a simple bronze breastplate over a red tunic and a red cloak, no weapon in his hands
+- Joseph of Arimathea: a dignified older man with olive skin and a neat grey beard, a rich dark-green robe over a cream tunic
+- The two criminals: two rough-looking men in plain torn grey-brown tunics
+
+SCENES:
+Panel 1: A dusty road leading out of the stone gates of Jerusalem: Jesus walks ahead, tired but calm; behind him Simon of Cyrene carries a large plain wooden cross on his shoulder; a big crowd of ordinary people follows, and the women from Galilee walk weeping, wiping their eyes.
+Panel 2: Jesus turns around on the road and speaks gently to the weeping women, his hand slightly raised; the women look at him with sad, tender faces; Simon with the cross stands nearby.
+Panel 3: A rocky place outside the city, seen from far away: three wooden crosses stand as small simple silhouettes against the sky; the faces are not visible; people stand at a distance below, quiet and still.
+Panel 4: Inside the dim stone temple, a huge heavy curtain hangs torn into two halves straight down the middle; through a high window the midday sky is dark grey-violet and the sun is hidden.
+Panel 5: Under the darkened sky, the Roman centurion stands looking up toward the distant crosses with open hands raised to heaven, a soft ray of golden light falling on him; people walk home slowly with sad faces, and the women from Galilee stand far away watching.
+Panel 6: Evening light: Joseph of Arimathea stands at the entrance of a tomb cut into a rock wall, holding a neatly folded clean white linen cloth; a large stone rests beside the entrance; the women from Galilee watch quietly from nearby.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 119. Он воскрес! — `voskresenie`
+
+Иоанна 20:1–18
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Mary Magdalene: a young woman with olive skin and dark wavy hair under a deep-rose head covering, a dark-red dress
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- The two angels: two gentle figures in shining white robes with kind calm faces, surrounded by soft golden-white light, no halo
+
+SCENES:
+Panel 1: Very early morning before sunrise in a quiet garden with olive trees: Mary Magdalene stops in surprise before a rock-cut tomb in a hillside; the big round stone has been rolled away from the open entrance; deep-blue sky with the first pale light.
+Panel 2: Peter and John (the younger disciple) run together along a dusty path between garden trees toward the tomb, cloaks flying; John is a few steps ahead of Peter; soft dawn light.
+Panel 3: Inside the empty rock tomb: neat white linen cloths lie on a stone ledge, and a separate head cloth lies folded by itself in another place; Peter stands inside looking amazed at the folded head cloth, and John (the younger disciple) steps in after him; morning light streams in.
+Panel 4: Mary Magdalene, tears on her cheeks, bends down to look into the tomb: two angels in shining white robes sit calmly on the stone ledge, one where the head had been and one where the feet had been; gentle, peaceful light, not frightening.
+Panel 5: In the garden at sunrise, Jesus stands among blooming flowers and olive trees, smiling warmly; Mary Magdalene has just turned toward him, her face changing from tears to joyful recognition, hands raised; golden morning light.
+Panel 6: Mary Magdalene, glowing with joy, stands in the doorway of a simple house and tells the gathered disciples, including Peter and John (the younger disciple), that she has seen the Lord; the disciples listen in wonder; bright morning light.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 120. Путь в Эммаус — `emmaus`
+
+Луки 24:13–35
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- Cleopas: a man of about 45 with olive skin, short greying dark hair and a trimmed greying beard, a dusty sand-colored tunic, a brown travel cloak and a walking staff
+- Cleopas's companion: a younger follower of Jesus, a man of about 25 with olive skin, short dark hair and a light beard, a muted teal tunic and a grey travel cloak
+
+SCENES:
+Panel 1: Afternoon on a dusty country road winding between olive trees and rocky hills, the walls of Jerusalem small in the distance behind: Cleopas and his companion walk slowly side by side with sad, downcast faces, talking quietly.
+Panel 2: Jesus catches up and walks beside the two travelers on the road; they look at him without recognizing him, Cleopas spreading his hands as he talks with a puzzled, sorrowful face; soft afternoon light.
+Panel 3: Walking on as the sun gets lower, Jesus talks and gestures warmly while the two travelers listen with growing wonder, leaning toward him; golden light over the hills, long shadows on the road.
+Panel 4: At sunset at the edge of the little village of Emmaus with simple mud-brick houses: Jesus turns as if to keep walking along the road, while Cleopas and his companion stretch out their hands, inviting him into a house with an open wooden door.
+Panel 5: Inside a simple room lit by a small oil lamp, at a low wooden table: Jesus holds a round flatbread and breaks it, looking up in thanks to God; Cleopas and his companion suddenly recognize him, their faces bright with joyful amazement.
+Panel 6: Night, in a lamp-lit room in Jerusalem: Cleopas and his companion, still in dusty travel cloaks, joyfully tell their story to the gathered disciples, Peter among them; everyone's faces shine with happiness.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 121. Фома видит Иисуса — `foma`
+
+Иоанна 20:24–29
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 4 scenes in a 2×2 grid. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Thomas the disciple: a man of about 30 with olive skin, short black hair and a black beard, a slate-grey tunic with a brown belt
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+
+SCENES:
+Panel 1: Evening in a simple room lit by small oil lamps, the wooden door shut and barred: only Peter, John and the other disciples sit close together, worried; suddenly Jesus stands in the middle of the room in soft golden light, holding out his open hands, and the disciples' faces light up with joy.
+Panel 2: Thomas stands in the doorway of the house while Peter, John and the other disciples crowd around him, smiling and talking excitedly; Thomas frowns, arms crossed, shaking his head in doubt.
+Panel 3: Eight days later, the same lamp-lit room with the barred wooden door; Thomas is with the disciples; Jesus stands among them in soft golden light and turns kindly to Thomas, holding out his open hands with small healed marks on the palms, gentle and not frightening; Thomas, amazed, slowly reaches out his hand toward Jesus's open palms.
+Panel 4: Thomas stands before Jesus with wide joyful eyes, hands pressed to his heart in wonder, as Jesus smiles warmly at him; the disciples look on with happy, amazed faces in the warm lamplight.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 122. Завтрак на берегу — `zavtrak-na-beregu`
+
+Иоанна 21:1–19
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- Thomas the disciple: a man of about 30 with olive skin, short black hair and a black beard, a slate-grey tunic with a brown belt
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+
+SCENES:
+Panel 1: Night on a calm dark lake: seven tired disciples, among them Peter and Thomas, in a wooden fishing boat pull up an empty net from the water under a starry deep-blue sky, a small lantern glowing.
+Panel 2: Early pink-gold morning: Jesus stands on the pebbly shore near the water, calling out to the boat, while the disciples in the boat look toward him without recognizing him; soft mist on the lake.
+Panel 3: The disciples strain together to pull a net bursting with big silvery fish on the right side of the boat, water splashing joyfully; the young disciple John points toward the shore with a happy, astonished face.
+Panel 4: Peter, in his rust-orange tunic, swims eagerly through the shallow water toward Jesus on the shore, while the boat with the other disciples follows close behind, dragging the full net.
+Panel 5: On the shore beside a small crackling campfire with fish cooking on the coals and loaves of bread nearby, Jesus hands bread to the smiling disciples sitting around the fire; the full unbroken net lies on the pebbles behind them, packed with big fish.
+Panel 6: After breakfast, by the shore in soft morning light, Jesus gently asks Peter a question, and Peter answers with his hand on his heart, his face thoughtful and loving; the other disciples rest by the campfire in the background.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 123. Иисус возносится на небо — `voznesenie`
+
+Деяния 1:1–11
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- Thomas the disciple: a man of about 30 with olive skin, short black hair and a black beard, a slate-grey tunic with a brown belt
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- Two men in white: two tall calm men of about 30 with olive skin and kind faces, short dark hair, wearing dazzling pure-white robes that softly glow; no wings, no halo
+
+SCENES:
+Panel 1: A simple room in Jerusalem lit by an oil lamp: the risen Jesus sits among his disciples, talking warmly; Peter, John and Thomas lean in, listening with joyful faces.
+Panel 2: A green hillside with olive trees outside Jerusalem, the city walls in the distance: the disciples gather around Jesus and ask him a question; Jesus answers kindly, one hand gesturing toward the far horizon, hills and distant sea.
+Panel 3: Jesus is gently rising up into the bright sky above the hilltop, his arms open, soft golden light around him; Peter and John among the disciples below look up in amazement, heads tilted back, hands raised.
+Panel 4: A soft white cloud glowing with golden light hides Jesus high in the sky; the disciples stand on the hill still gazing upward, their cloaks moving in the breeze.
+Panel 5: Two men in dazzling white robes suddenly stand beside the disciples, who are still looking at the sky; one man gently points upward and smiles as he speaks, Peter and John turn to them in surprise with the other disciples.
+Panel 6: In warm evening light Peter, John and the other disciples walk together down the dusty path from the hill toward the walls of Jerusalem, with joyful, hopeful faces, the clear sky above them.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 124. День, когда пришёл Святой Дух — `pyatidesyatnica`
+
+Деяния 2
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Visitors from many lands: men and women with skin tones from light olive to deep brown, in clearly different clothing — white Egyptian linen, Roman-style tunics with draped cloaks, striped Arabian robes, embroidered Persian-style coats and soft caps
+
+SCENES:
+Panel 1: Morning in a simple room of a stone house in Jerusalem: Peter, John and the other disciples sit together in a circle, praying with bowed heads and folded hands, soft light coming through a small window.
+Panel 2: A sound like a mighty rushing wind fills the whole house: cloaks, head coverings and a window curtain flutter, warm golden light streams in from above, and the disciples look up in amazement.
+Panel 3: Small gentle flame-like tongues of warm golden light rest above the head of each disciple — one above each person; their faces shine with joy and wonder, calm and not frightening.
+Panel 4: In the street outside the house, a big crowd of visitors from many lands in very different clothing gathers around the disciples; the listeners' faces light up with surprise as each one understands the disciples speaking in his own language.
+Panel 5: Peter stands on stone steps with the other eleven disciples behind him, one hand raised, speaking boldly to a huge attentive crowd of men, women and children; bright morning sunshine over Jerusalem; many people from the crowd come forward with open, joyful faces, ready to follow Jesus.
+Panel 6: The new believers share a joyful meal of bread together in a home, families and children side by side, smiling and praising God; through the doorway the Jerusalem temple shines in warm evening light.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 125. Человек у Красных ворот — `hromoi-u-vorot`
+
+Деяния 3:1–10
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- The lame man: a thin man of about 40 with olive skin, short dark hair and a short dark beard, a patched faded-blue tunic and a worn oatmeal cloak
+
+SCENES:
+Panel 1: Afternoon light: Peter and John walk side by side up wide stone steps toward a large, beautiful temple gate; ordinary people stream in to pray.
+Panel 2: Beside the beautiful gate, the lame man sits on a straw mat with his thin legs folded under his worn cloak, holding out an open hand toward passers-by, who hurry past; a quiet, patient, slightly sad mood.
+Panel 3: Peter and John have stopped in front of the lame man and look at him kindly; Peter speaks to him with an open hand gesture, and the man looks up hopefully, his hand still held out.
+Panel 4: Peter firmly takes the man's right hand and lifts him up; the man rises onto his feet with wide, astonished, joyful eyes, John smiling beside them, warm golden light.
+Panel 5: Inside the sunny temple courtyard, the healed man leaps and walks beside Peter and John, arms raised high in praise to God, his cloak flying, a huge happy smile.
+Panel 6: A crowd of amazed people gathers in a long shaded porch with stone columns; they point and stare in wonder at the healed man, who stands close beside Peter and John.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 126. Филипп и путешественник из Эфиопии — `filipp-i-efiop`
+
+Деяния 8:26–40
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Philip: a man of about 30 with olive skin, short dark-brown hair and a short neat dark beard, a sky-blue tunic with a brown leather belt, a dusty brown travel cloak and sandals
+- Ethiopian official: a dignified African man of about 40 with dark brown skin, short black hair and a clean-shaven face, a rich deep-purple robe with gold embroidered edges and a white headwrap
+- Chariot driver: a young man with tanned skin and short black hair in a plain beige tunic, holding the reins
+
+SCENES:
+Panel 1: On a rocky hillside path, Philip stands with a listening, attentive face while a bright angel in shining white robes, surrounded by soft golden light, points south toward a lonely empty desert road below.
+Panel 2: On the empty sandy road through low hills, the Ethiopian official sits in his fine wooden chariot pulled by two brown horses, the driver holding the reins; the official reads aloud from an unrolled scroll while Philip walks up toward the chariot from the side.
+Panel 3: Philip sits beside the Ethiopian official in the chariot, both bending over the open scroll; Philip points to the words and explains with a warm smile, and the official listens closely with a thoughtful, curious face.
+Panel 4: The chariot has stopped beside a small clear pool of water near the road; Philip and the Ethiopian official stand waist-deep in the water as Philip baptizes him, both faces joyful, while the driver waits with the horses.
+Panel 5: The Ethiopian official rides on without Philip in his chariot, the driver at the reins, along the road toward the horizon, smiling widely with one hand raised in joy, the open scroll on his lap, warm sunlight all around.
+Panel 6: Far away, Philip walks through the gate of a small town of white stone houses, talking with a group of townspeople who gather around to listen, in soft evening light.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 127. Свет на дороге в Дамаск — `savl-po-doroge-v-damask`
+
+Деяния 9:1–19
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ananias: a gentle middle-aged man with olive skin, short greying dark hair and a neat greying beard, a soft teal tunic with a cream cloak
+- Saul's travel companions: a few men with olive skin and short dark beards, in dusty travel cloaks of grey, tan and olive, with walking staffs
+- The high priest: an older man with a long grey beard, a white robe with a blue sash and a white turban
+
+SCENES:
+Panel 1: In a stone hall in Jerusalem, the high priest hands Paul (here called Saul, with a stern frowning face) several rolled-up letter scrolls tied with cord; warm lamplight, Saul looks determined.
+Panel 2: Midday on a dusty, stony road: Saul and his travel companions walk under a hot bright sun, the walls and palm trees of the city of Damascus visible on the horizon.
+Panel 3: Suddenly a brilliant white-golden light pours down from the sky around Saul, brighter than the sun; Saul has fallen down on the road, propped on one arm, shielding his eyes with the other; the companions stand frozen in amazement nearby; gentle, wonder-filled, not frightening.
+Panel 4: The companions gently lead Saul by both hands along the road toward the gate of Damascus; Saul walks carefully with a calm, trusting face, eyes open but gazing nowhere, one hand stretched forward; not scary.
+Panel 5: Ananias kneels in prayer in his simple home in Damascus, soft golden light shining down from above; his face shows surprise and a little worry, his hand on his heart.
+Panel 6: In a simple room, Ananias gently lays his hands on Saul's head; tiny shimmering flakes, like little fish scales, gently fall away from Saul's eyes; Saul looks up with a joyful amazed face, seeing again, sunlight streaming through the window; a bowl of bread waits on the table.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 128. Побег в корзине — `savl-v-korzine`
+
+Деяния 9:20–25
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Damascus believers: a small group of kind men and women of different ages with olive skin, in simple brown, sand and soft-green robes, some with head coverings; one older man has a grey beard.
+- Damascus listeners: men in striped prayer shawls and plain robes, some holding scrolls.
+- Gate watchers: a few men in dark-blue and charcoal-grey robes and simple head wraps, holding oil lanterns, standing at the city gate, bored and sleepy-looking rather than menacing.
+
+SCENES:
+Panel 1: A simple room in a house in Damascus lit by an oil lamp: Saul (Paul) sits at a low table sharing bread with the Damascus believers; everyone is smiling, warm and friendly.
+Panel 2: Inside a stone synagogue with scroll shelves, Saul stands and speaks boldly with one hand raised; the Damascus listeners turn to each other in surprise, some whispering, one half-rising from the bench.
+Panel 3: Night in Damascus: the big wooden city gate in a tall stone wall; the gate watchers stand beside it holding glowing lanterns, looking out; calm, not frightening, deep-blue starry sky.
+Panel 4: Inside a small room at the top of the city wall, the Damascus believers help Saul climb into a large woven basket beside an open window, the starry night outside; quiet, careful faces.
+Panel 5: Outside view of the tall stone city wall at night: a large woven basket with Saul inside is slowly lowered from a window high in the wall, the believers' faces peeking out from the window above, stars shining.
+Panel 6: The basket rests on the grass at the foot of the wall; Saul steps out with a relieved, thankful smile, looking up at the window where the believers smile and nod from above; gentle starlight.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 129. Тавифа, которая шила для бедных — `tavifa`
+
+Деяния 9:36–43
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- Tabitha: a kind woman of about 45 with olive skin, warm brown eyes and dark hair streaked with grey under a pale blue headscarf, a soft green dress with a cream apron
+- The widows of Joppa: several women of different ages with olive and brown skin, in simple dresses and head coverings of muted brown, grey, dusty rose and ochre
+- The believers of Joppa: a few men and women with olive skin in simple tunics of tan, olive and grey-blue, two of them younger men with short dark beards and walking staffs
+
+SCENES:
+Panel 1: Bright day in a seaside town of white stone houses: Tabitha sits by an open window with blue sea and a small sailing ship behind her, sewing a tunic with needle and thread; folded shirts and dresses lie in a basket, and smiling widows receive new clothes from her hands.
+Panel 2: A quiet upper room with a small window and an oil lamp: Tabitha lies still on a simple bed as if peacefully asleep, eyes closed, hands resting on the blanket drawn up to her shoulders, a vase of flowers by the window; the widows sit nearby, hands folded, quietly sorrowful; gentle and calm, not frightening.
+Panel 3: Two young believers with walking staffs speak urgently to Peter in the small town of Lydda; Peter is already rising, picking up his cloak to go with them.
+Panel 4: In the upper room the tearful widows gather around Peter, holding up the shirts and dresses Tabitha had made for them, showing him the stitches; Peter listens with a compassionate face.
+Panel 5: Peter, now alone in the quiet room, kneels beside the bed and prays with folded hands and bowed head, soft golden light falling through the window; Tabitha lies peacefully under the blanket.
+Panel 6: Tabitha, alive and smiling, stands holding Peter's hand beside the bed, while the widows and believers rush in through the open door with joyful faces and raised hands; bright warm light fills the room.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 130. Ангел выводит Петра из темницы — `petr-v-temnice`
+
+Деяния 12:1–17
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- The soldiers: guards of King Herod in plain bronze helmets and dull-red tunics with leather belts, sleepy and unaware, spears resting against the wall, never pointed
+- The angel of the Lord: a very tall, gentle figure in shining white robes surrounded by soft golden-white light, kind calm face, no halo
+- Rhoda: a servant girl of about 14 with olive skin, dark braided hair under a small cream head scarf, a simple sage-green dress
+- Mary, mother of John Mark: a woman of about 45 with olive skin, dark hair with some grey under a dusty-rose head covering, a cream dress
+
+SCENES:
+Panel 1: Night in a candle-lit room of a stone house: Mary, mother of John Mark, and many believers of different ages kneel and stand together, hands folded and faces lifted in earnest prayer.
+Panel 2: A dim stone prison cell at night: Peter sleeps peacefully between two sleepy soldiers, his wrists bound with two heavy chains; two more guards stand at the barred door; the mood is quiet, not scary.
+Panel 3: The angel appears in the cell and warm golden-white light floods the dark stone walls; the angel gently taps Peter's side, and the two chains slip from his wrists to the floor while the soldiers keep sleeping.
+Panel 4: Peter, wrapped in his cloak and wearing sandals, follows the shining angel past dozing guards to a huge iron city gate that swings open by itself, the night street beyond lit by soft moonlight.
+Panel 5: Outside the wooden courtyard gate of a house at night, Peter knocks; inside, the servant girl Rhoda, her hands raised to her face in delight, runs back toward the house without opening the gate.
+Panel 6: The gate is open: the amazed believers and Mary crowd around Peter with joyful astonished faces in lamplight, Rhoda beaming beside them; Peter raises one hand asking for quiet as he tells how the Lord set him free.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 131. Песни в темнице — `pavel-i-sila-poyut`
+
+Деяния 16:16–34
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Silas: a tall man of about 35 with olive skin, short curly black hair and a short black beard, a moss-green tunic with a brown traveling cloak
+- The slave girl: a thin girl of about 16 with olive skin and long dark hair tied back, a faded plain beige dress
+- The girl's owners: two plump men with olive skin and short beards, in rich red and orange robes with gold belts
+- The city officials: two stern clean-shaven Roman men with short dark hair, in white togas with a purple stripe
+- The jailer: a strong man of about 40 with tanned skin, short dark hair and a stubbly beard, a brown leather vest over a grey tunic
+- The jailer's household: a few family members of different ages in simple tunics of blue, ochre and cream
+
+SCENES:
+Panel 1: A sunny stone street in the Roman city of Philippi: the slave girl follows Paul and Silas, calling out loudly; Paul turns around with his hand raised, calmly speaking in the name of Jesus.
+Panel 2: In the busy city marketplace, the angry owners pull Paul and Silas by their sleeves before the two stern city officials in white togas; a noisy crowd gathers around; no violence shown.
+Panel 3: Midnight in a dark stone inner cell lit by a thin ray of moonlight: Paul and Silas sit on the floor with their feet locked in a heavy wooden beam with holes, faces lifted up, singing; other prisoners behind bars lean closer to listen.
+Panel 4: The earthquake: the prison walls shake with puffs of dust, all the wooden doors swing wide open and chains fall loose from the prisoners' hands; Paul and Silas stay calm; the mood is amazing rather than scary.
+Panel 5: The jailer, holding a burning oil lamp, kneels trembling before Paul and Silas in the open prison doorway; behind them all the prisoners are still there; warm lamplight in the darkness.
+Panel 6: Late at night in the jailer's warm lamp-lit home: the jailer and his household sit with Paul and Silas around a table with bread and food, everyone smiling with joy; a basin of water stands nearby.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 132. Корабль в бурю — `korablekrushenie`
+
+Деяния 27–28:10
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Julius the Roman centurion: a strong kind man of about 40 with tanned skin, short dark hair and a clean-shaven face, a red tunic, a polished bronze breastplate and a bronze helmet with a red crest
+- Roman soldiers and sailors: men with olive and tanned skin; soldiers in red tunics with simple bronze helmets, sailors in short undyed and faded-blue tunics, barefoot
+- Publius, chief man of the island: a dignified man of about 50 with olive skin and a neat grey beard, a white tunic and a dark-green cloak
+- Publius' father: a very old thin man with white hair and a white beard, lying on a simple bed under a light blanket
+
+SCENES:
+Panel 1: In a sunny harbor, Paul walks up a wooden plank onto a big wooden cargo ship with a large square sail, walking beside the kind centurion Julius; a few other prisoners and Roman soldiers follow, sailors coil ropes on deck.
+Panel 2: A big storm at sea under thick dark-grey clouds with no sun or stars: the ship tilts on large grey-green waves, its sail is lowered, and sailors wrap thick ropes around the hull and throw sacks and crates overboard; Paul stands calmly on the tilting deck, speaking to the frightened sailors with an encouraging gesture, a soft ray of warm golden light breaking through the dark clouds above him; the mood is tense but not scary.
+Panel 3: Before dawn on the wet deck, Paul stands among tired sailors, soldiers and Julius, holding up a round loaf of bread and giving thanks with a calm, hopeful face; people around him look up encouraged and begin to eat; four anchor ropes stretch from the stern into the dark water.
+Panel 4: In the morning light the ship is stuck on a sandbank near a gentle sandy bay, its front buried in sand and its back broken by waves; people swim and float on wooden planks toward the shore, where many have already arrived safely and help others out of the water; no one is in danger, everyone is reaching the shore safely, smiling with relief.
+Panel 5: On a rainy, chilly beach the friendly islanders have built a big bonfire; Paul, with a bundle of brushwood, calmly shakes a small snake off his hand into the fire while the surprised islanders watch wide-eyed; everyone is warming up around the flames.
+Panel 6: Inside a simple stone house, Paul gently lays his hands on Publius' old father lying on a bed and prays, while Publius watches hopefully; through the open doorway other islanders with sick family members are coming toward the house in soft golden light.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 133. Что такое любовь — `chto-takoe-lyubov`
+
+1-е Коринфянам 13
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Aquila: a friendly man of about 40 with olive skin, short dark curly hair and a short black beard, a sand-colored work tunic with a leather apron
+- Priscilla: a cheerful woman of about 35 with olive skin, dark hair under a teal head covering, a warm orange dress
+
+SCENES:
+Panel 1: A sunny workshop in the busy city of Corinth: Paul sits together with Aquila and Priscilla, stitching big pieces of thick brown tent cloth with large needles and thread; rolls of cloth and ropes around them, cheerful working mood.
+Panel 2: In a Corinth courtyard a few ordinary people stand in small groups, frowning and pointing away from each other, arms crossed, in a mild gentle quarrel; not angry or scary.
+Panel 3: Paul in a small room in Ephesus, writing a long letter on a scroll at a wooden table by the warm light of an oil lamp; his face is thoughtful and loving, a little sad.
+Panel 4: A playful picture of a noisy sound without love: a man proudly banging a big round bronze plate (a cymbal) with a stick, while the people around cover their ears with funny wincing faces; lighthearted, not scary.
+Panel 5: A warm picture of love in Corinth: ordinary people of different ages share bread, an older girl patiently waits for a little boy and helps him, friends hug with kind smiling faces in a sunny courtyard.
+Panel 6: A person gently peers into a small cloudy polished-bronze hand mirror where everything looks blurry and misty, while warm golden light from above makes everything around bright and clear.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 134. Сад добрых плодов — `plody-duha`
+
+Галатам 5:22–23
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+
+SCENES:
+Panel 1: Paul, looking tired and weak, leans on a walking staff at the gate of a small town in Galatia; children of the time and their families run out to greet him with joy and open arms, bright morning light.
+Panel 2: Paul sits at a simple wooden table by a small oil lamp, writing a big letter on a scroll with a reed pen, a few rolled scrolls beside him; his face is caring and thoughtful, warm evening light from the window.
+Panel 3: A sunny, peaceful garden with one big leafy tree heavy with ripe, colorful fruit, bees buzzing around the blossoms; a few children of the time look up at the fruit in delight, one reaching up to pick it.
+Panel 4: Close-up of a woven basket filled with exactly nine different ripe fruits — a fig, a pomegranate, a bunch of grapes, an apple, a handful of olives, a date cluster, a pear, an apricot and a lemon — two children of the time smile over it, soft sunlight.
+Panel 5: Close-up of a thick grapevine with healthy green branches firmly growing from the vine, heavy with big purple grape clusters, soft golden light from above shining on it.
+Panel 6: In a village courtyard, children of the time show kindness: a girl helps a small boy who has fallen get up, two children share a piece of flatbread, another boy waits patiently for his turn on a rope swing hanging from the fruit tree; warm, happy light.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 135. Божьи доспехи — `dospehi-bozhii`
+
+Ефесянам 6:10–18
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- The warrior (an illustration of Paul's picture, not a real story character): a friendly strong soldier of ancient times with olive skin, a short dark beard and a calm kind face, wearing a wide leather belt, a shining bronze breastplate over a red tunic, sturdy leather sandals, a round bronze helmet, carrying a large rectangular red-and-gold shield and a short sword kept in its sheath or pointed down
+- Tychicus: a man of about 35 with olive skin, short dark hair and a short dark beard, a teal tunic and a brown travel cloak, a leather bag over his shoulder
+
+SCENES:
+Panel 1: Paul sits at a simple wooden table in a plain room, a light chain on his wrist, writing a letter on a long scroll with a reed pen; warm sunlight falls through a small window onto his peaceful, hopeful face.
+Panel 2: The friendly warrior stands tall in soft morning light, fastening a wide leather belt over his red tunic; he already wears a shining bronze breastplate and sturdy sandals, ready for the road.
+Panel 3: The warrior kneels behind his big red-and-gold shield; small, cartoonish fiery arrows fly in from the side, far away, and fizzle out against the shield into harmless puffs of smoke and sparks, while the warrior stays calm and safe.
+Panel 4: The warrior, now fully dressed in helmet, breastplate, belt and sandals, holds his short sword pointed down at his side; next to him lies an open scroll glowing with soft golden light from above.
+Panel 5: Tychicus walks along a dusty road toward the city of Ephesus with white buildings in the distance, holding the rolled-up scroll of Paul's letter carefully in both hands.
+Panel 6: In a cozy house in Ephesus, Tychicus arrives and warmly greets a group of believers — men, women and children — holding Paul's rolled scroll; everyone smiles in warm lamplight.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 136. Тимофей знал Писание с детства — `timofei`
+
+2-е Тимофею 1:5; 3:14–15
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- Little Timothy: a boy of about 5 with light-olive skin, short wavy brown hair and big brown eyes, a simple cream tunic with a blue sash
+- Young Timothy: a slim young man of about 20 with light-olive skin, short wavy brown hair, a short neat beard and a gentle face, a light-blue tunic with a brown traveling cloak
+- Lois, Timothy's grandmother: a kind old woman with olive skin, a wrinkled smiling face and grey hair under a soft lavender head covering, a long dark-plum dress
+- Eunice, Timothy's mother: a warm woman of about 30 with olive skin and dark hair under a cream head covering, a long rose-red dress
+- Luke the doctor: a calm man of about 45 with olive skin, short greying hair and a trimmed grey beard, a dark-green tunic with a small leather bag on his shoulder
+
+SCENES:
+Panel 1: Evening in a simple stone house in Lystra lit by a small oil lamp: little Timothy sits on a woven mat between grandmother Lois and mother Eunice; Eunice unrolls a Scripture scroll and Lois points to it with a smile; the boy listens with wide eyes; warm, cozy golden light.
+Panel 2: A bright sunny day in the small hill town of Lystra: Paul with a walking staff has just arrived; a few Lystra believers point warmly toward young Timothy, who steps forward a little shyly; Paul smiles and puts a hand on his shoulder; Lois and Eunice watch happily from a doorway.
+Panel 3: Paul and young Timothy walk side by side along a dusty road between green hills and mountains, carrying staffs and small travel bags, talking warmly; a distant town on the horizon, soft morning light.
+Panel 4: A plain stone room in Rome with a small high window letting in a beam of daylight: Paul, a light chain on one wrist, sits at a low wooden table writing a letter on a parchment scroll by an oil lamp (only faint wavy lines on the scroll, no readable letters); Luke the doctor sits nearby; calm, peaceful, not frightening.
+Panel 5: Far away in a sunny courtyard under a fig tree, young Timothy sits reading the unrolled letter (scroll seen from the back, no readable letters), one hand on his heart, a tender smile and a single happy tear.
+Panel 6: Young Timothy holds the letter and a Scripture scroll close; above him, in a soft glowing cloud like a warm memory, grandmother Lois and mother Eunice read the scroll to little Timothy; a gentle stream of golden light flows from Lois to Eunice to Timothy.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 137. Письмо про Онисима — `onisim`
+
+Филимону
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak
+- Philemon: a kind middle-aged man with olive skin, short greying dark hair and a neat grey-streaked beard, a warm wine-red tunic with a cream cloak. Onesimus: a young man of about 20 with warm brown skin, short curly black hair and a clean-shaven face, a plain undyed oatmeal tunic with a rope belt and simple sandals.
+
+SCENES:
+Panel 1: A cozy courtyard of Philemon's stone house in warm evening light: Philemon warmly greets a small group of believers — men, women and children — sitting together on mats, while young Onesimus in his plain oatmeal tunic carries a clay water jar in the background.
+Panel 2: Early morning: Onesimus walks away alone down a dusty road from Philemon's house, a small bundle over his shoulder, glancing back with an unsure, sad face; the house and palm trees are behind him.
+Panel 3: A plain stone room with a small barred window letting in a beam of sunlight, where Paul is kept under guard: older Paul with a few grey streaks in his dark beard sits on a bench with a light chain on his wrist, kindly telling Onesimus about Jesus; Onesimus sits close, listening with wide, hopeful eyes.
+Panel 4: In the same room Onesimus happily helps older Paul — handing him a cup of water and a piece of bread — both smiling like a father and son.
+Panel 5: Older Paul with a few grey streaks in his dark beard writes a letter by hand with a reed pen on a sheet of papyrus spread on his knees, his face warm and determined; Onesimus stands beside him watching, a small clay ink pot on the bench.
+Panel 6: Onesimus walks back along a sunny road toward Philemon's distant stone house among olive trees, a travel bag on his shoulder, looking nervous but hopeful; soft golden light falls on the road ahead.
+
+RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
+```
+
+## 138. Новое небо и новая земля — `novoe-nebo`
+
+Откровение 21–22
+
+```text
+STYLE: A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.
+
+LAYOUT: Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.
+
+STORY: a Bible story for young children, told in the scenes below.
+
+CHARACTERS (keep identical in every panel):
+- Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta
+- John: an older man with weathered olive skin, white-grey hair and a long white-grey beard, kind thoughtful eyes; he wears a simple light-green tunic with a brown belt and brown sandals, and holds a scroll and a reed pen
+
+SCENES:
+Panel 1: John sits on a rocky shore of the small island of Patmos, the blue sea all around and waves splashing on the stones; he looks up in wonder as warm golden light and soft rays shine down on him from the sky.
+Panel 2: A fresh, bright new world with green hills, flowers and a clear sky, and no sea anywhere; high above, a radiant shining city with walls and gates gently descends from the sky in golden light, and John watches from a hillside with open arms.
+Panel 3: A tall gentle angel in shining white robes stands with John on the top of a great high mountain, pointing toward the huge glowing square city below: a high sparkling wall, gates each made of one enormous white pearl, an angel standing at each gate, and the wall's foundations set with blue, green, golden and violet gemstones.
+Panel 4: Inside the city: a wide street of pure gold that looks clear as glass, open pearl gates, the whole sky glowing evenly with soft warm golden light coming from above; happy people of many nations and children walk and smile together.
+Panel 5: A sparkling crystal-clear river flows down the middle of the golden street from a source of brilliant golden light; on both banks grows the tree of life, heavy with fruit and fresh green leaves, and joyful children pick fruit beneath it.
+Panel 6: John kneels on the rocky shore of Patmos with an open scroll and a reed pen, the blue sea behind him, looking up with a joyful, hopeful face into warm golden light shining down from the sky.
 
 RULES: Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.
 ```
