@@ -56,7 +56,7 @@
       const busy = document.querySelector('button[aria-label*="Stop" i]');
       const resp = [...document.querySelectorAll('model-response')].filter((m) => !oldResp.has(m)).pop();
       const text = resp ? resp.innerText.trim() : '';
-      if (!busy && Date.now() - t0 > 45000 && text && !/image is ready/i.test(text)) return { text };
+      if (!busy && Date.now() - t0 > 45000 && text && !/image is ready|creating your image/i.test(text)) return { text };
       return null;
     }, 300000);
     if (res === 'stop') return { status: 'stopped' };
