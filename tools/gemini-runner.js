@@ -4,51 +4,71 @@
 // Для каждой истории: новый чат → вставить промпт → отправить → дождаться картинки →
 // скачать как bk-<id>.png. Журнал — localStorage.bkLog. Остановить: window.__bkStop = true.
 // Неудача (отказ, ошибка, таймаут) — один повтор в конце очереди.
+//
+// Ожидание построено на MutationObserver, а не на setTimeout: Chrome в фоновых вкладках
+// тормозит таймеры до одного срабатывания в минуту, а изменения DOM — нет.
 (() => {
   const KEY = window.__bkKey || 'bkQueue';
-  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const log = (e) => {
     const l = JSON.parse(localStorage.getItem('bkLog') || '[]');
     l.push({ ...e, q: KEY, t: new Date().toISOString().slice(11, 19) });
     localStorage.setItem('bkLog', JSON.stringify(l));
   };
+  // Ждёт, пока pred() вернёт истину: проверка на каждое изменение DOM и на загрузку картинок.
+  const waitFor = (pred, ms) => new Promise((resolve) => {
+    let done = false;
+    const finish = (v) => { if (done) return; done = true; obs.disconnect(); document.removeEventListener('load', check, true); clearTimeout(tm); resolve(v); };
+    const check = () => { if (window.__bkStop) return finish('stop'); try { const v = pred(); if (v) finish(v); } catch (e) { /* ждём дальше */ } };
+    const obs = new MutationObserver(check);
+    obs.observe(document.body, { childList: true, subtree: true, attributes: true, characterData: true });
+    document.addEventListener('load', check, true);
+    const tm = setTimeout(() => finish(null), ms);
+    check();
+  });
   const bigImgs = () => [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth >= 1000);
 
   async function one(item) {
     document.querySelector('a[aria-label="New chat"]').click();
-    await sleep(3000);
-    const before = new Set(bigImgs().map((i) => i.src));
-    const ed = document.querySelector('.ql-editor');
+    const ed = await waitFor(() => {
+      const e = document.querySelector('.ql-editor');
+      return e && !document.querySelector('model-response') && e;
+    }, 20000);
+    if (ed === 'stop') return { status: 'stopped' };
     if (!ed) return { status: 'no-editor' };
+    const before = new Set(bigImgs().map((i) => i.src));
     ed.focus();
     document.execCommand('selectAll', false);
     document.execCommand('insertText', false, item.prompt);
-    await sleep(1200);
-    const send = document.querySelector('button[aria-label="Send message"]');
+    const send = await waitFor(() => {
+      const b = document.querySelector('button[aria-label="Send message"]');
+      return b && !b.disabled && b.getAttribute('aria-disabled') !== 'true' && b;
+    }, 15000);
+    if (send === 'stop') return { status: 'stopped' };
     if (!send) return { status: 'no-send' };
     send.click();
     const t0 = Date.now();
-    while (Date.now() - t0 < 300000) {
-      await sleep(4000);
-      if (window.__bkStop) return { status: 'stopped' };
+    const res = await waitFor(() => {
       const img = bigImgs().find((i) => !before.has(i.src));
-      if (img) {
-        await sleep(1500);
-        const a = document.createElement('a');
-        a.href = img.src;
-        a.download = `bk-${item.id}.png`;
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        await sleep(2500);
-        return { status: 'ok', sec: Math.round((Date.now() - t0) / 1000) };
-      }
+      if (img) return { img };
       const busy = document.querySelector('button[aria-label*="Stop" i]');
       const resp = [...document.querySelectorAll('model-response')].pop();
       const text = resp ? resp.innerText.trim() : '';
-      if (!busy && Date.now() - t0 > 60000 && text) return { status: 'text', text: text.slice(0, 200) };
-    }
-    return { status: 'timeout' };
+      if (!busy && Date.now() - t0 > 45000 && text && !/image is ready/i.test(text)) return { text };
+      return null;
+    }, 300000);
+    if (res === 'stop') return { status: 'stopped' };
+    if (!res) return { status: 'timeout' };
+    if (res.text) return { status: 'text', text: res.text.slice(0, 200) };
+    const a = document.createElement('a');
+    a.href = res.img.src;
+    a.download = `bk-${item.id}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    // Дать браузеру забрать blob до перехода в новый чат. Одиночный таймер (не цепочка)
+    // в фоне тормозится лишь до ~1 с, так что это не замедляет работу.
+    await new Promise((r) => setTimeout(r, 2500));
+    return { status: 'ok', sec: Math.round((Date.now() - t0) / 1000) };
   }
 
   async function run() {
@@ -66,7 +86,6 @@
       if (r.status !== 'ok' && !item.retried) rest.push({ ...item, retried: true });
       localStorage.setItem(KEY, JSON.stringify(rest));
       if (r.status === 'text' && /limit|try again later|quota|лимит/i.test(r.text)) { log({ id: '-', status: 'halt-limit' }); break; }
-      await sleep(3000);
     }
     window.__bkRunning = false;
   }
