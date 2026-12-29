@@ -1,14 +1,9 @@
 {
   "_note": "Единый стиль для всех промптов Gemini. Полный промпт собирается сборщиком: style + layout + cast + extraCast + сцены + rules. Менять стиль — только здесь, тогда он обновится во всех историях сразу.",
-
   "style": "A children's Bible storybook illustration painted in soft traditional watercolor with touches of gouache on textured cold-press paper. Warm, luminous, gentle palette: golden ochre, sky blue, sage green, soft terracotta, warm cream and dusty rose. Rounded friendly shapes, kind expressive faces with simple eyes and rosy cheeks, slightly simplified proportions suitable for 4–6 year old children. Historically inspired ancient Near Eastern setting: tunics, cloaks, head coverings, sandals, clay jars, stone and mud-brick houses, palm and olive trees. Delicate visible brush texture and soft wet edges, fine warm-brown pencil outlines, lots of soft natural light. Calm, joyful, safe and wonder-filled atmosphere.",
-
   "layout4": "Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 4 scenes in a 2×2 grid. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.",
-
   "layout6": "Compose ONE single landscape image (aspect ratio 3:2) laid out as a storybook collage of exactly 6 scenes in a grid of 3 columns and 2 rows. Panels are separated by thin hand-painted cream borders with slightly rounded corners. Scenes read left-to-right, top-to-bottom, like a picture book page. Each panel shows exactly one moment of the story.",
-
   "rules": "Keep every character looking exactly the same in every panel: same face, age, hair, skin tone and clothing colors. Absolutely no text anywhere in the image: no letters, words, numbers, captions, labels, speech bubbles, signatures or watermarks. Never depict God the Father as a person: show God's presence only as warm golden light and soft rays coming from above. Angels are tall gentle figures in shining white robes surrounded by soft light, no halos. Nothing frightening for small children: no blood, no injuries, no weapons pointed at the viewer, no scary faces; danger is shown gently through weather, distance or posture.",
-
   "cast": {
     "jesus": "Jesus: a kind man of about 30 with warm olive-brown skin, shoulder-length wavy dark-brown hair, a short dark beard and gentle brown eyes; he wears a cream-white tunic with a soft sky-blue sash and a light brown cloak, brown sandals; no halo",
     "mary": "Mary, mother of Jesus: a young woman of about 16 with olive skin and kind dark eyes, dark hair under a soft sky-blue head covering, a light cream dress",
@@ -16,10 +11,10 @@
     "baby-jesus": "Baby Jesus: a newborn baby with warm olive skin and a little dark hair, peacefully sleeping or gently awake, wrapped in simple cream swaddling cloths; no halo",
     "gabriel": "The angel Gabriel: a very tall, gentle, strong figure in shining white robes surrounded by soft golden-white light, kind calm face, no halo",
     "elizabeth": "Elizabeth, Zechariah's wife: an elderly woman with olive skin, a kind wrinkled smiling face and silver-grey hair under a soft lavender head covering, a sage-green dress",
-    "shepherds":"The shepherds: a few humble shepherds of different ages — an old man with a white beard, two bearded men and a boy of about 12 — with olive and brown skin, rough wool cloaks in brown, grey and oatmeal, wooden crooks, with their sheep",
+    "shepherds": "The shepherds: a few humble shepherds of different ages — an old man with a white beard, two bearded men and a boy of about 12 — with olive and brown skin, rough wool cloaks in brown, grey and oatmeal, wooden crooks, with their sheep",
     "wise-men": "The wise men from the East: a small group of noble travelers (their number is not specified in the Bible — show several) with dark and olive skin, rich robes and head wraps in deep blue, emerald, burgundy and gold, riding camels",
     "herod": "King Herod: an older man with a grey trimmed beard, a heavy gold crown and a rich red-and-gold robe, a suspicious sideways look but not frightening",
-    "peter":"Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves",
+    "peter": "Peter: a sturdy fisherman of about 35 with tanned skin, curly greying black hair and a thick short black beard, a rust-orange tunic with rolled sleeves",
     "disciples": "The other disciples: a small group of men of different ages with olive skin and dark beards, in simple tunics of muted olive, tan, grey-blue and brown",
     "adam": "Adam: a young man with warm brown skin and short curly dark hair, shown modestly — his body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible",
     "eve": "Eve: a young woman with warm brown skin and long wavy dark hair, shown modestly — her body is naturally hidden by tall leafy plants, flowers and friendly animals, only head and shoulders visible",
@@ -36,6 +31,41 @@
     "daniel": "Daniel: a young man with olive skin, short dark hair and a neat short beard, a deep-blue robe with gold trim",
     "jonah": "Jonah: a man of about 40 with olive skin, a short black beard and a grumpy-but-likable face, a mustard-yellow tunic and a brown travel cloak",
     "paul": "Paul: a short balding man with a dark beard, lively eyes and a grey-blue traveling cloak",
-    "child-crowd": "Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta"
+    "child-crowd": "Ordinary people of the time: men, women and children with olive and brown skin in simple tunics and head coverings of muted ochre, olive, blue and terracotta",
+    "isaac": "Isaac, son of Abraham: a gentle young man of about 40 with olive skin, short dark wavy hair and a short dark beard, a cream tunic with a terracotta sash",
+    "rebekah": "Rebekah: a young woman of about 18 with olive skin, long dark braided hair under a coral-orange head covering, a sand-colored dress, a clay water jar",
+    "jacob": "Jacob as a young man: olive skin, smooth face, neat dark hair tied back, a calm thoughtful look, a dusty-green tunic and a brown travel cloak, a walking staff",
+    "jacob-old": "Jacob as an old father: a white-bearded elderly man with olive skin and a kind wrinkled face, a dusty-green robe and a brown cloak, a walking staff",
+    "esau": "Esau: a strong rugged hunter with tanned skin and thick curly reddish hair and beard, a rough brown leather tunic, a bow on his back",
+    "joseph-brothers": "Joseph's brothers: ten grown bearded shepherds of different ages with olive skin, in plain tunics of brown, grey, ochre and dark green",
+    "pharaoh-exodus": "Pharaoh of Egypt: a proud stern man with dark-brown skin, clean-shaven, a tall white-and-gold Egyptian crown, a white linen kilt and a wide gold collar; stubborn but not frightening",
+    "aaron": "Aaron, Moses' brother: an older man with a long grey beard and olive skin, a sky-blue robe with a white sash, holding a wooden staff",
+    "joshua": "Joshua: a strong brave man of about 45 with olive skin, short dark hair and a trimmed dark beard, a leather vest over a dark-red tunic",
+    "gideon": "Gideon: a young farmer with olive skin, short dark hair and a short beard, an ochre-yellow tunic with a brown belt, unsure but brave",
+    "ruth": "Ruth: a young woman with warm brown skin and dark eyes, dark hair under a teal head covering, a simple oatmeal dress",
+    "naomi": "Naomi: an older woman with olive skin and grey hair under a plum-colored head covering, a dark-blue dress",
+    "boaz": "Boaz: a kind older man with olive skin, a neat greying beard and a warm smile, a rich wine-red robe over a cream tunic",
+    "hannah": "Hannah, mother of Samuel: a young woman with olive skin and kind dark eyes, dark hair under a soft yellow head covering, a light-blue dress",
+    "eli": "Eli the priest: a very old heavy man with a long white beard, a white linen robe with a pale-blue sash",
+    "samuel-boy": "Samuel as a boy: a little boy of about 7 with olive skin and short dark curly hair, a small white linen tunic",
+    "samuel-old": "Samuel as an old prophet: an elderly man with a long white beard and olive skin, a plain grey-blue robe, holding a horn of oil",
+    "jonathan": "Jonathan, son of King Saul: a young man with olive skin, short dark hair and a light beard, a royal blue tunic with a bow and arrows",
+    "solomon": "King Solomon: a young king with olive skin, short dark hair and a neat short beard, a purple-and-gold robe and a slim gold crown",
+    "elisha": "Elisha: a man with olive skin, a bald head and a short dark beard, a plain dark-brown cloak over a grey tunic",
+    "esther": "Esther: a beautiful young queen with olive skin and long dark hair, a rose-pink and gold gown and a small gold crown",
+    "mordecai": "Mordecai: an older man with olive skin and a grey beard, a dark-blue robe and a simple head wrap",
+    "king-xerxes": "King Xerxes (Ahasuerus) of Persia: a man with a curled black beard, a tall gold crown and a rich royal-purple robe, holding a gold scepter",
+    "haman": "Haman: a proud man with a pointed black beard and a fancy orange-and-black robe, arms crossed; proud and sulky, not scary",
+    "daniel-old": "Daniel as an old man: an elderly man with olive skin, a long white beard and white hair, a deep-blue robe with gold trim",
+    "daniel-friends": "Daniel's three friends (Shadrach, Meshach and Abednego): three young men with olive skin, short dark hair and light beards, in robes of crimson, emerald green and saffron yellow",
+    "nebuchadnezzar": "King Nebuchadnezzar of Babylon: a man with a long square curled black beard, a tall gold crown and a rich crimson-and-gold robe",
+    "zechariah": "Zechariah the priest: an elderly man with olive skin and a long silver beard, a white priestly robe with a blue sash and a white head covering",
+    "john-baptist": "John the Baptist: a lean man of about 30 with tanned skin, long wild dark hair and beard, a rough camel-hair garment with a leather belt",
+    "martha": "Martha of Bethany: a busy young woman with olive skin, dark hair under a mustard-yellow head covering, an apron over a brown dress",
+    "mary-bethany": "Mary of Bethany: a quiet young woman with olive skin and long dark hair under a soft lilac head covering, a cream dress",
+    "lazarus": "Lazarus: a young man with olive skin, short dark hair and a short beard, a light-grey tunic",
+    "mary-magdalene": "Mary Magdalene: a young woman with olive skin and dark wavy hair under a deep-rose head covering, a dark-red dress",
+    "john-apostle": "John the disciple: the youngest disciple, a young man of about 20 with olive skin, wavy brown hair and almost no beard, a light-green tunic",
+    "thomas": "Thomas the disciple: a man of about 30 with olive skin, short black hair and a black beard, a slate-grey tunic with a brown belt"
   }
 }
