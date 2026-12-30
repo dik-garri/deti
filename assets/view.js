@@ -22,7 +22,7 @@
   // Русский — исходный: его надписи прямо в коде, а перевод ищется по русской строке в data/<язык>/ui.js (content/i18n/<язык>/ui.json).
   var LANGS = [
     { id: 'ru', name: 'Русский', ages: ['2-3', '4-6', '7-10'] },
-    { id: 'de', name: 'Deutsch', ages: ['2-3', '4-6'] }
+    { id: 'de', name: 'Deutsch', ages: ['2-3', '4-6', '7-10'] }
   ];
   var KEY = 'bible-kids:view:v1', AGE_KEY = 'bible-kids:age:v1', LANG_KEY = 'bible-kids:lang:v1';
   var GUIDE = /#\/rasskazchiku(?:\/(\w+))?/; // памятка живёт в списке; хвост — вид, из которого пришли

@@ -7,7 +7,7 @@
 // Остальные картинки сохраняются, когда историю открыли хотя бы раз.
 // SHELL_CACHE поднимать при изменении этого файла или списка SHELL.
 // MEDIA_CACHE не менять: иначе у всех сотрутся сохранённые картинки.
-const SHELL_CACHE = 'bible-kids-shell-v7';
+const SHELL_CACHE = 'bible-kids-shell-v8';
 const MEDIA_CACHE = 'bible-kids-media-v1';
 
 const SHELL = [
@@ -35,6 +35,7 @@ const SHELL = [
   'data/de/ui.js',
   'data/de/list-2-3.js',
   'data/de/list.js',
+  'data/de/list-7-10.js',
   'manifest.webmanifest',
 ];
 
