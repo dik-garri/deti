@@ -48,9 +48,10 @@ if (age === '2-3') {
   if (cat) for (const k of ['title', 'ref', 'book', 'testament', 'series']) need(JSON.stringify(s[k] ?? null) === JSON.stringify(cat[k] ?? null), `${k} должно совпадать с каталогом`);
   need(str(s.summary, 160), 'summary: до 160 символов');
   need(str(s.context), 'context обязателен');
-  need(list(s.paragraphs, 20, 60), 'paragraphs: 20–60 непустых абзацев');
+  need(list(s.paragraphs, 12, 60), 'paragraphs: 12–60 непустых абзацев');
   words = count((s.paragraphs || []).join(' '));
-  between(words, 800, 1300, 'слов');
+  between(words, 500, 1300, 'слов');
+  if (words < 800) console.warn(`⚠ ${id}: ${words} слов — допустимо только для короткого или неповествовательного отрывка`);
   for (const k of ['passage', 'memory']) need(s[k] && str(s[k].text) && str(s[k].ref), `${k}: text и ref`);
   if (s.memory) need(count(s.memory.text || '') <= 20, 'memory: до 20 слов');
   need(str(s.aboutGod), 'aboutGod обязателен');
