@@ -1,0 +1,20 @@
+{
+  "id": "psalom-pastyr",
+  "title": "The Shepherd and His Sheep",
+  "ref": "Psalm 23",
+  "testament": "ot",
+  "summary": "The shepherd stays close to his little sheep. And David sings, “God is my shepherd. God is with me!”",
+  "pages": [
+    { "text": "This is David. He is a shepherd. David plays and sings, and the sheep munch the grass.", "image": "psalom-pastyr", "panel": 1 },
+    { "text": "David carries a little sheep on his shoulders. Baa! She feels safe. Her shepherd is with her!", "image": "psalom-pastyr", "panel": 2 },
+    { "text": "Here is some water. The sheep drink. This one lies down to rest. Her shepherd is with her!", "image": "psalom-pastyr", "panel": 3 },
+    { "text": "Oh, what big rocks! Is the little sheep scared? No! Her shepherd is with her!", "image": "psalom-pastyr", "panel": 4 },
+    { "text": "David isn’t scared, either. He sings, “God is my shepherd. God is with me!”", "image": "psalom-pastyr", "panel": 4 },
+    { "text": "God gives David bread. And his cup is so full, it spills over! David is happy. “God is with me!”", "image": "psalom-pastyr", "panel": 5 },
+    { "text": "And this is Jesus. He is hugging a little sheep. Jesus is the good shepherd. He loves you, too!", "image": "psalom-pastyr", "panel": 6 }
+  ],
+  "thought": "God is always with us and takes care of us.",
+  "show": ["Where is the sheep on David’s shoulders?", "Where are the sheep drinking water?", "Can you find the bread?", "Who is Jesus hugging?"],
+  "play": "Your child is the little sheep, and you are the shepherd. Walk around the room hand in hand. Then hug your child and say, “God is with you!”",
+  "prayer": "Dear God, thank you for being with me. Amen."
+}

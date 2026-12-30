@@ -1,0 +1,21 @@
+{
+  "id": "iona",
+  "title": "Jonah and the Big Fish",
+  "ref": "Jonah 1–3",
+  "testament": "ot",
+  "summary": "Jonah runs away on a ship. Then he is in the belly of a big fish. And God is here, too!",
+  "pages": [
+    { "text": "God tells Jonah, “Go to the big city!” But Jonah doesn’t want to. He runs away on a ship.", "image": "iona-1", "panel": 1 },
+    { "text": "Oh no, a storm! The wind blows: whoosh! The ship rocks and rocks. But where is Jonah?", "image": "iona-1", "panel": 2 },
+    { "text": "There he is! He is fast asleep. Jonah is on the ship. And God is here, too!", "image": "iona-1", "panel": 3 },
+    { "text": "Splash! Jonah is in the sea. The storm stops. God sends a big fish. Gulp! Jonah is in its belly.", "image": "iona-1", "panel": 5 },
+    { "text": "Jonah prays, “God, help me!” God hears him. Jonah is in the fish. And God is here, too!", "image": "iona-1", "panel": 5 },
+    { "text": "God tells the fish, “Let Jonah go!” Now Jonah is on the beach. He is all wet!", "image": "iona-1", "panel": 6 },
+    { "text": "God tells Jonah again, “Go to the big city!” Now Jonah goes. Look, it’s so big!", "image": "iona-2", "panel": 1 },
+    { "text": "The people in the city pray, “God, we’re sorry!” God forgives them. And God is here, too!", "image": "iona-2", "panel": 4 }
+  ],
+  "thought": "God is always with us and hears us.",
+  "show": ["Where is Jonah sleeping?", "Where is the big fish?", "What is on Jonah’s head? Seaweed!", "Can you find the sheep?"],
+  "play": "Hide under a blanket together, like in the belly of the fish, and say, “We are here. And God is here, too!” Then—whoosh!—out you come onto the beach.",
+  "prayer": "Dear God, thank you for always being with us. Amen."
+}

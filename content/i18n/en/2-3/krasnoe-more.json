@@ -1,0 +1,21 @@
+{
+  "id": "krasnoe-more",
+  "title": "A Dry Path in the Sea",
+  "ref": "Exodus 14",
+  "testament": "ot",
+  "summary": "A big sea is in the way. How can the people get across? God makes a dry path right through the sea!",
+  "pages": [
+    { "text": "This is Moses. Look at all the people with him! They come to the sea. Splash! go the waves.", "image": "krasnoe-more", "panel": 2 },
+    { "text": "Oh no, horses are coming! The people are scared. Moses says, “Don’t be afraid! God will help!”", "image": "krasnoe-more", "panel": 2 },
+    { "text": "Now it’s dark. But God’s cloud is shining bright! The horses can’t come close. God will help!", "image": "krasnoe-more", "panel": 3 },
+    { "text": "Moses holds out his hand over the sea. Whoosh! God sends a big, strong wind.", "image": "krasnoe-more", "panel": 4 },
+    { "text": "Look, a path in the sea! God made it. Let’s go!", "image": "krasnoe-more", "panel": 5 },
+    { "text": "Step, step, step! A boy holds his mommy’s hand. Water on this side, water on that side. But their feet are dry!", "image": "krasnoe-more", "panel": 5 },
+    { "text": "They’re all the way across! The sun is shining. Moses is happy, and the children are happy. God helped!", "image": "krasnoe-more", "panel": 6 },
+    { "text": "Jingle, jingle! goes the tambourine. The people sing a song to God. Thank you, God! You helped!", "image": "krasnoe-more", "panel": 6 }
+  ],
+  "thought": "God is strong, and he helps us.",
+  "show": ["Can you find the shining cloud?", "Where is Moses’ walking stick?", "Where is the boy holding his mommy’s hand?", "Can you find a tambourine?"],
+  "play": "Make two rows of pillows on the floor. That’s the sea, with a path in the middle. Hold hands and walk through: step, step, step! On the other side, clap and say, “God helped!”",
+  "prayer": "Dear God, thank you for helping me. Amen."
+}

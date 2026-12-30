@@ -1,0 +1,20 @@
+{
+  "id": "pyat-hlebov",
+  "title": "Five Loaves and Two Fish",
+  "ref": "John 6:1–14",
+  "testament": "nt",
+  "summary": "A boy has five loaves of bread and two fish. There are so many people! And Jesus feeds them all.",
+  "pages": [
+    { "text": "This is Jesus. He is sitting on a hill. People are coming to see him. So many people!", "image": "pyat-hlebov", "panel": 1 },
+    { "text": "Jesus wants to feed them all. But where can they get so much bread?", "image": "pyat-hlebov", "panel": 2 },
+    { "text": "Look, here is a boy with a basket. He has five loaves of bread and two fish. Is that enough for everyone?", "image": "pyat-hlebov", "panel": 3 },
+    { "text": "The people sit down on the grass. Jesus takes the bread and says thank you to God. Is that enough for everyone?", "image": "pyat-hlebov", "panel": 4 },
+    { "text": "Here’s some bread! Here’s some fish! Have some more! Yes, there’s enough for everyone!", "image": "pyat-hlebov", "panel": 5 },
+    { "text": "Munch, munch! The boy is eating, too. Yum! Everyone is eating, and everyone is happy.", "image": "pyat-hlebov", "panel": 5 },
+    { "text": "Everyone is full! And there is still some bread left. Look, the baskets are full, too! Jesus fed everyone.", "image": "pyat-hlebov", "panel": 6 }
+  ],
+  "thought": "Jesus takes care of us.",
+  "show": ["Where are the boy’s fish?", "Where is Jesus holding the bread?", "Who is eating bread?", "Can you find the big baskets?"],
+  "play": "Take a piece of bread and say together, “Thank you, God!” Then break it and share: “Some for you, and some for me!”",
+  "prayer": "Dear Jesus, thank you for our bread! Amen."
+}

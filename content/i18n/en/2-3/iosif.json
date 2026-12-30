@@ -1,0 +1,21 @@
+{
+  "id": "iosif",
+  "title": "Joseph and His Brothers",
+  "ref": "Genesis 37–45",
+  "testament": "ot",
+  "summary": "Joseph’s brothers are mean to him, but God is with him. Joseph grows up, forgives them, and hugs them tight.",
+  "pages": [
+    { "text": "This is Joseph. His daddy gave him a new coat. What a beautiful coat! Look at all the stripes!", "image": "iosif-1", "panel": 1 },
+    { "text": "But his brothers frown. They are mad at Joseph.", "image": "iosif-1", "panel": 1 },
+    { "text": "The brothers are mean to Joseph. They send him far away from his daddy. He is sad. But God is with Joseph!", "image": "iosif-1", "panel": 5 },
+    { "text": "Now Joseph is all grown up. God helps him save lots of grain. Look, big, big piles! God is with Joseph!", "image": "iosif-4", "panel": 1 },
+    { "text": "Who is here? His brothers! They need food. Joseph will fill up their sacks.", "image": "iosif-4", "panel": 1 },
+    { "text": "Joseph is crying. He says, “It’s me, Joseph! I am your brother!”", "image": "iosif-4", "panel": 4 },
+    { "text": "Joseph forgives his brothers. He hugs them tight, so tight! God is with Joseph!", "image": "iosif-4", "panel": 5 },
+    { "text": "Daddy hears the good news: Joseph is found! Daddy is so, so happy! Moo! Here come the oxen, pulling a wagon.", "image": "iosif-4", "panel": 6 }
+  ],
+  "thought": "God is with us, even when we are sad.",
+  "show": ["Where is the beautiful coat with stripes?", "Can you find the camels?", "Who is hugging?", "Where are the oxen with the wagon?"],
+  "play": "Make mad faces together, just like the brothers. Then say, “I forgive you!” and hug each other tight, so tight.",
+  "prayer": "Dear God, thank you for being with me. Amen."
+}

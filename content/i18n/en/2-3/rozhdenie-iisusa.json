@@ -1,0 +1,20 @@
+{
+  "id": "rozhdenie-iisusa",
+  "title": "Jesus Is Born!",
+  "ref": "Luke 2:1–7",
+  "testament": "nt",
+  "summary": "Mary has a baby. He is Jesus, God’s Son. He is sleeping in a manger.",
+  "pages": [
+    { "text": "This is Mary. And this is Joseph. They are walking a long, long way to another town.", "image": "rozhdenie-iisusa", "panel": 2 },
+    { "text": "Soon Mary will have a baby. God made a promise: this baby will be God’s Son!", "image": "rozhdenie-iisusa", "panel": 2 },
+    { "text": "Here is the town. Oh, so many people! Where can they sleep? There is no room.", "image": "rozhdenie-iisusa", "panel": 3 },
+    { "text": "The baby is born! His name is Jesus. Mary wraps him up snug. Shh, shh… Jesus is sleeping.", "image": "rozhdenie-iisusa", "panel": 4 },
+    { "text": "This is a manger, full of soft hay. Mary lays the baby in it. Shh, shh… Jesus is sleeping.", "image": "rozhdenie-iisusa", "panel": 5 },
+    { "text": "The stars are shining. Far away, there is a fire. The sheep are there, too. Shh, shh… Jesus is sleeping.", "image": "rozhdenie-iisusa", "panel": 6 },
+    { "text": "Mary and Joseph look at the baby. He is so little! God gave us his own Son.", "image": "rozhdenie-iisusa", "panel": 6 }
+  ],
+  "thought": "God loves us and gave us Jesus.",
+  "show": ["Where is baby Jesus?", "Where is the fire?", "Where is the soft hay?", "Can you find the sheep?"],
+  "play": "Wrap a doll or a teddy bear in a blanket and rock it together. Whisper, “Shh, shh…” and put it to bed.",
+  "prayer": "Dear God, thank you for giving us Jesus! Amen."
+}

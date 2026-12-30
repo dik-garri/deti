@@ -1,0 +1,21 @@
+{
+  "id": "volhvy",
+  "title": "The Star Leads to Jesus",
+  "ref": "Matthew 2:1–12",
+  "testament": "nt",
+  "summary": "A bright star shines in the sky. The wise men follow it and bring gifts to Jesus.",
+  "pages": [
+    { "text": "It’s night. The sky is full of stars. Oh, look at that one! It’s so bright!", "image": "volhvy", "panel": 1 },
+    { "text": "The wise men look at the star. God is showing them that a King is born! Let’s go see Jesus!", "image": "volhvy", "panel": 1 },
+    { "text": "Plod, plod, go the camels. The star shines up ahead. Let’s go see Jesus!", "image": "volhvy", "panel": 4 },
+    { "text": "The star stops. Here is the house! The wise men are so happy. Let’s go see Jesus!", "image": "volhvy", "panel": 4 },
+    { "text": "Mary is in the house. And who is on her lap? It’s Jesus!", "image": "volhvy", "panel": 5 },
+    { "text": "The wise men bow down low to Jesus. He is little, but he is the King!", "image": "volhvy", "panel": 5 },
+    { "text": "And here are the gifts! The gold is shiny. The little jars smell so good! It’s all for Jesus!", "image": "volhvy", "panel": 5 },
+    { "text": "Time to go home. God tells the wise men, “Go a different way!” Plod, plod, go the camels.", "image": "volhvy", "panel": 6 }
+  ],
+  "thought": "God leads us to Jesus.",
+  "show": ["Where is the bright star?", "Where are the camels?", "Where is little Jesus?", "Can you find the shiny gold?"],
+  "play": "Hold up your open hand. It’s the star! Your child follows it around the room: plod, plod, plod… and stop! Now hug each other.",
+  "prayer": "Dear Jesus, you are my King, and I love you! Amen."
+}

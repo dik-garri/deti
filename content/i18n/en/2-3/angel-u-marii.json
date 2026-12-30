@@ -1,0 +1,20 @@
+{
+  "id": "angel-u-marii",
+  "title": "Be Glad, Mary!",
+  "ref": "Luke 1:26–38",
+  "testament": "nt",
+  "summary": "An angel comes to Mary with happy news: she will have a baby boy, Jesus!",
+  "pages": [
+    { "text": "This is Mary. She is standing by her house. Do you see the big jar?", "image": "angel-u-marii", "panel": 1 },
+    { "text": "Who is that up in the sky? It’s an angel! God sent him to Mary.", "image": "angel-u-marii", "panel": 2 },
+    { "text": "The angel comes into the house. It’s so bright! The angel says, “Be glad, Mary!”", "image": "angel-u-marii", "panel": 3 },
+    { "text": "Oh! Mary is so surprised. The angel says, “Don’t be afraid, Mary! God is with you.”", "image": "angel-u-marii", "panel": 3 },
+    { "text": "The angel says, “You will have a baby boy. Name him Jesus. He is God’s Son.” Be glad, Mary!", "image": "angel-u-marii", "panel": 4 },
+    { "text": "And this is Elizabeth. She is old. But she is going to have a baby, too! God can do anything.", "image": "angel-u-marii", "panel": 5 },
+    { "text": "Mary says, “Yes! Let it happen, just like you said!” And the angel goes away. Be glad, Mary!", "image": "angel-u-marii", "panel": 6 }
+  ],
+  "thought": "God sent us his Son, Jesus.",
+  "show": ["Where is the big jar?", "Where is the angel flying?", "Where is the baby sleeping?", "Can you find the open door?"],
+  "play": "Whisper together, “Jesus will be born soon!” Then say it out loud with a big, happy voice, and clap your hands.",
+  "prayer": "Dear God, thank you for Jesus! Amen."
+}

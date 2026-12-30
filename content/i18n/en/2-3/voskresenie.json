@@ -1,0 +1,19 @@
+{
+  "id": "voskresenie",
+  "title": "Jesus Is Alive!",
+  "ref": "John 20:1–18",
+  "testament": "nt",
+  "summary": "Mary is crying in the garden. Where is Jesus? Then he calls her name. Jesus is alive!",
+  "pages": [
+    { "text": "Mary is sad. Jesus died on the cross. They put him in a cave. Mary comes in the morning. Oh! The cave is open!", "image": "voskresenie", "panel": 1 },
+    { "text": "Jesus’ friends run to the cave. Hurry, hurry! Where is Jesus?", "image": "voskresenie", "panel": 2 },
+    { "text": "Jesus was right here. Now there is only some white cloth. Where is Jesus?", "image": "voskresenie", "panel": 3 },
+    { "text": "Mary is crying. Where is Jesus? Look, two bright angels in the cave! They ask, “Why are you crying?”", "image": "voskresenie", "panel": 4 },
+    { "text": "Who is that in the garden? He calls, “Mary!” It’s Jesus! Jesus is alive!", "image": "voskresenie", "panel": 5 },
+    { "text": "Mary isn’t crying anymore. She tells her friends, “I saw Jesus!” God made him alive again! Jesus is alive!", "image": "voskresenie", "panel": 6 }
+  ],
+  "thought": "Jesus is alive, and he is always with us.",
+  "show": ["Where is the big round stone?", "Who is running?", "Can you find the two angels?", "Where is Jesus?"],
+  "play": "Crouch down together and ask very softly, “Where is Jesus?” Then jump up, lift your hands high, and shout, “Jesus is alive!”",
+  "prayer": "Dear Jesus, you are alive! Thank you for being with me. Amen."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "samuil-slyshit-boga",
+  "title": "Samuel! Samuel!",
+  "ref": "1 Samuel 3",
+  "testament": "ot",
+  "summary": "It’s night, and someone is calling a boy named Samuel. Who can it be? It’s God!",
+  "pages": [
+    { "text": "It’s night. A little lamp is glowing. The boy Samuel is sleeping in God’s house. Shh!", "image": "samuil-slyshit-boga", "panel": 1 },
+    { "text": "“Samuel! Samuel!” Oh! Who is calling?", "image": "samuil-slyshit-boga", "panel": 1 },
+    { "text": "Samuel runs to old Eli. “Did you call me?” “No,” says Eli, “I didn’t call you. Go back to sleep.”", "image": "samuil-slyshit-boga", "panel": 2 },
+    { "text": "“Samuel! Samuel!” Samuel runs to Eli again. And again! Eli says, “It’s God calling you.”", "image": "samuil-slyshit-boga", "panel": 3 },
+    { "text": "“Samuel! Samuel!” This time Samuel doesn’t run. He says, “Speak, Lord! I’m listening.”", "image": "samuil-slyshit-boga", "panel": 4 },
+    { "text": "God speaks, and Samuel sits very, very still. He is listening to God.", "image": "samuil-slyshit-boga", "panel": 4 },
+    { "text": "Good morning! The sky is pink. Samuel opens the big door.", "image": "samuil-slyshit-boga", "panel": 5 },
+    { "text": "Samuel tells Eli everything. Samuel grows and grows, and God is always with him.", "image": "samuil-slyshit-boga", "panel": 6 }
+  ],
+  "thought": "God knows your name.",
+  "show": ["Can you find the little lamp?", "Who is Samuel running to?", "Who has a white beard?", "Where is the big door?"],
+  "play": "Have your child lie down and close their eyes, just like Samuel. Softly call their name two times. Then your child jumps up and runs to you for a hug!",
+  "prayer": "Dear Lord, I want to listen to you. Amen."
+}

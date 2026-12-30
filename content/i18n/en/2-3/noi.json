@@ -1,0 +1,21 @@
+{
+  "id": "noi",
+  "title": "Noah and the Great Big Ark",
+  "ref": "Genesis 6–9",
+  "testament": "ot",
+  "summary": "Noah builds a great big ark. The animals come two by two, and God takes care of them in the rain.",
+  "pages": [
+    { "text": "This is Noah. Noah listens to God. God says, “Noah, build an ark, a great big boat!”", "image": "noi-1", "panel": 1 },
+    { "text": "Bang, bang, bang! Noah is building the ark. Look how big it is!", "image": "noi-1", "panel": 2 },
+    { "text": "Here come the animals! Two camels. Two sheep. Baa! And two turtles.", "image": "noi-1", "panel": 3 },
+    { "text": "Noah and his whole family are in the ark. God shuts the door. God takes care of Noah.", "image": "noi-1", "panel": 4 },
+    { "text": "Drip, drop, drip, drop! Down comes the rain. Water is everywhere, but the ark floats. God takes care of Noah.", "image": "noi-1", "panel": 5 },
+    { "text": "No more rain! A white dove flies to Noah. What is she bringing? A green leaf!", "image": "noi-2", "panel": 3 },
+    { "text": "The ground is dry. Come out, Noah! Come out, animals! God takes care of Noah. And the animals, too!", "image": "noi-2", "panel": 4 },
+    { "text": "Look, a rainbow! God says, “Water will never cover the whole earth again.” God always remembers his promise!", "image": "noi-2", "panel": 6 }
+  ],
+  "thought": "God takes care of us and never forgets.",
+  "show": ["Can you find the two turtles?", "Where is the dove’s green leaf?", "Where is the elephant?", "Where is the rainbow?"],
+  "play": "Tap your fingers on the table together: drip, drop, drip, drop. Start softly, get louder, then tap softly again. The rain stops! Lift your arms over your heads and make a big rainbow.",
+  "prayer": "Dear God, thank you for taking care of us. Amen."
+}

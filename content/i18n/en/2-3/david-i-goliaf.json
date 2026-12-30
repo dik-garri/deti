@@ -1,0 +1,21 @@
+{
+  "id": "david-i-goliaf",
+  "title": "Little David, Big Goliath",
+  "ref": "1 Samuel 17",
+  "testament": "ot",
+  "summary": "Goliath is big, and David is little. But God helps David, and God is bigger than everyone!",
+  "pages": [
+    { "text": "This is David, and these are his sheep. Baa! And here is his daddy with some bread.", "image": "david-i-goliaf", "panel": 1 },
+    { "text": "Who is that shouting? It’s Goliath. He is so, so big! The people are scared.", "image": "david-i-goliaf", "panel": 2 },
+    { "text": "But David says, “God will help me!” Goliath is big. But God is bigger!", "image": "david-i-goliaf", "panel": 2 },
+    { "text": "The king puts a helmet on David. Oops, that doesn’t feel right! David takes it all off.", "image": "david-i-goliaf", "panel": 3 },
+    { "text": "Here is a stream. Splish-splash! David picks up some stones. They’re so smooth!", "image": "david-i-goliaf", "panel": 4 },
+    { "text": "Here comes Goliath. Stomp, stomp! And David runs to meet him. Goliath is big. But God is bigger!", "image": "david-i-goliaf", "panel": 5 },
+    { "text": "Whoosh! goes the little stone. Thud! Down goes Goliath. No more shouting.", "image": "david-i-goliaf", "panel": 6 },
+    { "text": "“Hooray!” shout the people. David is happy, too. Our big God helped little David!", "image": "david-i-goliaf", "panel": 6 }
+  ],
+  "thought": "God is bigger than everyone, and he helps us.",
+  "show": ["Where are the sheep?", "Who is big, and who is little?", "Can you find David’s stones?", "Can you find David running?"],
+  "play": "Say, “Goliath is big,” and stand on your tiptoes together. Then say, “But God is bigger!” and lift your child up high.",
+  "prayer": "Dear God, you are so big. Please help me! Amen."
+}

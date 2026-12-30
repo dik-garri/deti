@@ -1,0 +1,20 @@
+{
+  "id": "maslo-vdovy",
+  "title": "The Little Jar of Oil",
+  "ref": "2 Kings 4:1–7",
+  "testament": "ot",
+  "summary": "Mommy has just one little jar of oil. But God helps her, and the oil pours and pours!",
+  "pages": [
+    { "text": "Mommy is crying. She is sad. This is Elisha. He loves God. He listens to Mommy.", "image": "maslo-vdovy", "panel": 1 },
+    { "text": "What does Mommy have? One little jar of oil. Elisha says, “Ask your neighbors for empty jars. Lots of them!”", "image": "maslo-vdovy", "panel": 2 },
+    { "text": "Here are the neighbors. They give Mommy their jars. A big jar, a little jar. All empty!", "image": "maslo-vdovy", "panel": 3 },
+    { "text": "Mommy is home. She pours yellow oil into a big jar. Glug, glug, glug! The oil pours and pours!", "image": "maslo-vdovy", "panel": 4 },
+    { "text": "The boys bring more jars. Glug, glug, glug! The oil pours and pours! God is helping Mommy.", "image": "maslo-vdovy", "panel": 4 },
+    { "text": "Wow, so much oil! “Mommy, there are no more jars!” Drip! The oil stops.", "image": "maslo-vdovy", "panel": 5 },
+    { "text": "Mommy hurries to Elisha. She has so much to tell him! Mommy isn’t crying anymore. God helped her!", "image": "maslo-vdovy", "panel": 6 }
+  ],
+  "thought": "God sees when we’re sad, and he helps.",
+  "show": ["Where is Mommy crying?", "Where is Mommy holding the little jar?", "Where is the oil pouring?", "Can you find the boy in the blue shirt?"],
+  "play": "Set out a few empty cups and pretend to fill them from an empty pitcher. At each cup, say together, “Glug, glug, glug!” At the last one, say, “Drip!”",
+  "prayer": "Dear God, thank you for helping us. Amen."
+}

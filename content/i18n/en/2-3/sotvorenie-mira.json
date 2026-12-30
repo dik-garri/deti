@@ -1,0 +1,21 @@
+{
+  "id": "sotvorenie-mira",
+  "title": "God Made Everything!",
+  "ref": "Genesis 1:1–2:3",
+  "testament": "ot",
+  "summary": "God makes light, land, the sun, fish, birds, animals, and people. And it is all very good!",
+  "pages": [
+    { "text": "It is dark, so dark. God says, “Let there be light!” And there is light!", "image": "sotvorenie-mira", "panel": 1 },
+    { "text": "God speaks, and here is the sea! Here is the land! Flowers grow. Trees grow. God looks. It is good!", "image": "sotvorenie-mira", "panel": 2 },
+    { "text": "God makes the sun. It shines all day. The moon and stars shine at night. God looks. It is good!", "image": "sotvorenie-mira", "panel": 3 },
+    { "text": "God makes little fish and a great big whale. Splash! He makes birds. Tweet, tweet! God looks. It is good!", "image": "sotvorenie-mira", "panel": 4 },
+    { "text": "God makes the animals. Here is a lion. Here are the sheep. Baa! And who is crawling down there? A turtle!", "image": "sotvorenie-mira", "panel": 5 },
+    { "text": "God makes people, too. Here they are, the very first people! They are smiling.", "image": "sotvorenie-mira", "panel": 5 },
+    { "text": "God looks at everything he made. It is very good!", "image": "sotvorenie-mira", "panel": 6 },
+    { "text": "All done! Now God rests. Shh, it is quiet. The lion is sleeping. The lamb is sleeping, too.", "image": "sotvorenie-mira", "panel": 6 }
+  ],
+  "thought": "God made everything, and he made you!",
+  "show": ["Where is the sun? Where is the moon?", "Can you find the big whale?", "Where is the turtle?", "Who is sleeping on the grass?"],
+  "play": "Go to the window together and point to what you see: the sky, a tree, a bird. Each time, clap your hands and say, “It is good!”",
+  "prayer": "Dear God, thank you for the sun, and thank you for me! Amen."
+}

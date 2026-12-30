@@ -1,0 +1,21 @@
+{
+  "id": "daniil-vo-rvu",
+  "title": "Daniel and the Quiet Lions",
+  "ref": "Daniel 6",
+  "testament": "ot",
+  "summary": "Daniel talks with God every day. Even in the lions’ den, God is right here!",
+  "pages": [
+    { "text": "This is Daniel. He has a white beard. And this is the king.", "image": "daniil-vo-rvu", "panel": 1 },
+    { "text": "Daniel kneels by the window. He is talking with God. God is right here!", "image": "daniil-vo-rvu", "panel": 3 },
+    { "text": "Who is that peeking? There is a new rule: no praying to God! But Daniel still prays.", "image": "daniil-vo-rvu", "panel": 3 },
+    { "text": "They put Daniel in the lions’ den. A big stone covers the top. The king is sad. But God is right here!", "image": "daniil-vo-rvu", "panel": 4 },
+    { "text": "Look at those big lions! But God sends an angel. The angel shuts the lions’ mouths.", "image": "daniil-vo-rvu", "panel": 5 },
+    { "text": "Shh… The lions are so quiet. They don’t bite Daniel. They lie there like big cats. God is right here!", "image": "daniil-vo-rvu", "panel": 5 },
+    { "text": "Good morning! The king calls, “Daniel!” And Daniel answers, “The lions didn’t hurt me. God helped me!”", "image": "daniil-vo-rvu", "panel": 6 },
+    { "text": "Pull, pull, pull! Up comes Daniel! The king is so happy! God is right here!", "image": "daniil-vo-rvu", "panel": 6 }
+  ],
+  "thought": "God is always with us and hears us.",
+  "show": ["Where is Daniel’s white beard?", "Where is the big stone?", "Where are the lions sleeping?", "Can you find the angel?"],
+  "play": "Roar together like lions: “Roar!” Then put a hand over your mouth. The lions are quiet! Now whisper to each other, “God is right here!”",
+  "prayer": "Dear God, thank you for being right here. Amen."
+}

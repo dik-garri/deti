@@ -1,0 +1,20 @@
+{
+  "id": "pastuhi",
+  "title": "Joy for Everyone!",
+  "ref": "Luke 2:8–20",
+  "testament": "nt",
+  "summary": "At night an angel comes to the shepherds: the Savior is born! They hurry to see baby Jesus.",
+  "pages": [
+    { "text": "It’s night. A fire is burning. The shepherds are awake, watching their sheep. Baa, baa!", "image": "pastuhi", "panel": 1 },
+    { "text": "Oh, it’s so bright! Who is that? It’s an angel! God sent him.", "image": "pastuhi", "panel": 2 },
+    { "text": "The angel says, “Don’t be afraid! The Savior is born! Joy for everyone!”", "image": "pastuhi", "panel": 2 },
+    { "text": "Look at all the angels! They are praising God: “Glory to God!” Joy for everyone!", "image": "pastuhi", "panel": 3 },
+    { "text": "The shepherds run to the town. Hurry, hurry! Where is the baby?", "image": "pastuhi", "panel": 4 },
+    { "text": "Here he is! This is Jesus. He is sleeping in a manger, a box for hay. Mary and Joseph are with him.", "image": "pastuhi", "panel": 5 },
+    { "text": "The shepherds go back to their sheep. Hands up high! They are praising God: “Thank you!” Joy for everyone!", "image": "pastuhi", "panel": 6 }
+  ],
+  "thought": "God sent Jesus for all of us.",
+  "show": ["Where is the fire?", "Where are all the angels?", "Where are the sheep?", "Can you find baby Jesus?"],
+  "play": "Play shepherds! Say, “Hurry, hurry!” and run to another room together. Then put your hands up high and say, “Joy for everyone!”",
+  "prayer": "Dear God, thank you for Jesus! Amen."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "adam-i-eva-v-edeme",
+  "title": "Adam and Eve in the Garden",
+  "ref": "Genesis 2:4–25",
+  "testament": "ot",
+  "summary": "God makes Adam and plants a garden for him. He brings him the animals and gives him Eve.",
+  "pages": [
+    { "text": "This is Adam. He is the very first person. Who made Adam? God did!", "image": "adam-i-eva-v-edeme", "panel": 1 },
+    { "text": "Look, a garden! It has flowers and trees and a river. Who planted the garden? God did!", "image": "adam-i-eva-v-edeme", "panel": 2 },
+    { "text": "Adam works in the garden. Here is a little plant. Grow, little plant, grow!", "image": "adam-i-eva-v-edeme", "panel": 2 },
+    { "text": "God brings the animals to Adam. Roar! Baa! Who made the animals? God did!", "image": "adam-i-eva-v-edeme", "panel": 3 },
+    { "text": "Adam gives every animal a name. “You are a lion. You are a sheep. And you are a bird!”", "image": "adam-i-eva-v-edeme", "panel": 3 },
+    { "text": "Adam is fast asleep. Shh! God is going to give him a friend!", "image": "adam-i-eva-v-edeme", "panel": 4 },
+    { "text": "Adam wakes up. Oh! Who is this? It’s Eve! Who made Eve? God did!", "image": "adam-i-eva-v-edeme", "panel": 5 },
+    { "text": "Adam and Eve hold hands. They walk in the garden. It is good to be together!", "image": "adam-i-eva-v-edeme", "panel": 6 }
+  ],
+  "thought": "God loves us and gives us families.",
+  "show": ["Where is the lion?", "Can you find the turtle?", "Where is the little plant?", "Where is the river?"],
+  "play": "Get out some stuffed animals. Let your child name each one, just like Adam: “You are a bear! You are a bunny!” Then hold hands and take a walk around the room.",
+  "prayer": "Dear God, thank you for Mommy, Daddy, and all the animals! Amen."
+}

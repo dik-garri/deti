@@ -1,0 +1,21 @@
+{
+  "id": "dobryi-samaryanin",
+  "title": "Who Will Help?",
+  "ref": "Luke 10:25–37",
+  "testament": "nt",
+  "summary": "A man is hurt. One person walks by. Another person walks by. But the third one stops and helps.",
+  "pages": [
+    { "text": "This is Jesus. He is telling a story. Let’s listen!", "image": "dobryi-samaryanin", "panel": 1 },
+    { "text": "A man is lying by the road. He is hurt. Ouch! Who will help him?", "image": "dobryi-samaryanin", "panel": 2 },
+    { "text": "Here comes a man all in white. He looks, and he walks away. Who will help?", "image": "dobryi-samaryanin", "panel": 3 },
+    { "text": "Here comes a man in blue. He looks, and he walks away, too. Who will help?", "image": "dobryi-samaryanin", "panel": 3 },
+    { "text": "Clip-clop! Here comes a man with a donkey. He stops! He feels sorry for the hurt man and wraps up his arm. He helps!", "image": "dobryi-samaryanin", "panel": 4 },
+    { "text": "Now the hurt man rides on the donkey. Clip-clop, clip-clop! Look, an inn! They can sleep here. A lantern is glowing.", "image": "dobryi-samaryanin", "panel": 5 },
+    { "text": "Time to lie down and rest. In the morning, the kind man gives the innkeeper some coins: “Now you take care of him, please!”", "image": "dobryi-samaryanin", "panel": 6 },
+    { "text": "That’s the end of the story. Jesus says, “Now you go and do the same!”", "image": "dobryi-samaryanin", "panel": 1 }
+  ],
+  "thought": "Jesus teaches us to help each other.",
+  "show": ["Where is Jesus?", "Where is the donkey?", "Can you find the white bandage?", "Where is the glowing lantern?"],
+  "play": "Say, “Oh no, Teddy is hurt! Who will help?” Let your child wrap a cloth around Teddy’s paw, give him a gentle pat, and tuck him into bed.",
+  "prayer": "Dear Jesus, please teach me to help. Amen."
+}

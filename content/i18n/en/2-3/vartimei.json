@@ -1,0 +1,19 @@
+{
+  "id": "vartimei",
+  "title": "Bartimaeus Can See!",
+  "ref": "Mark 10:46–52",
+  "testament": "nt",
+  "summary": "Bartimaeus can’t see, but he calls out to Jesus in a loud voice. Jesus hears him and helps him.",
+  "pages": [
+    { "text": "This is Bartimaeus. He is sitting by the road. There is a big palm tree, but Bartimaeus can’t see it.", "image": "vartimei", "panel": 2 },
+    { "text": "Step, step, step! Here comes Jesus, with lots of people. Bartimaeus can’t see them, but he can hear them. Step, step, step!", "image": "vartimei", "panel": 1 },
+    { "text": "Bartimaeus shouts, “Jesus, help me!” The people say, “Shh! Be quiet!” He shouts even louder, “Jesus, help me!”", "image": "vartimei", "panel": 3 },
+    { "text": "Jesus hears him and stops. He calls Bartimaeus! Bartimaeus throws off his coat. Hurry, hurry to Jesus!", "image": "vartimei", "panel": 4 },
+    { "text": "Jesus asks, “What do you want?” Bartimaeus says, “I want to see!” And Jesus heals his eyes!", "image": "vartimei", "panel": 5 },
+    { "text": "Bartimaeus can see! He sees the sky. He sees the palm tree. He sees Jesus! Now he walks with Jesus.", "image": "vartimei", "panel": 6 }
+  ],
+  "thought": "Jesus hears us and helps us.",
+  "show": ["Where is the big palm tree?", "Who is saying “Shh!”?", "Can you find the blue coat on the ground?", "Can you find Bartimaeus walking with Jesus?"],
+  "play": "Cover your eyes with your hands and say, “I can’t see!” Then open them and say, “I can see!” Name what you see: the window, the lamp, Mommy.",
+  "prayer": "Dear Jesus, thank you for hearing me. Amen."
+}

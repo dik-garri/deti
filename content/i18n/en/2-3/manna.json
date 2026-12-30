@@ -1,0 +1,21 @@
+{
+  "id": "manna",
+  "title": "Sweet Bread from Heaven",
+  "ref": "Exodus 16",
+  "testament": "ot",
+  "summary": "The bowls are empty, and the people are hungry. In the morning, sweet bread is on the ground. God feeds everyone!",
+  "pages": [
+    { "text": "This is Moses. And these are the people. They’re hungry, and their bowls are empty!", "image": "manna", "panel": 1 },
+    { "text": "Look, the cloud is shining! God says, “I will give you bread from heaven.” God feeds everyone!", "image": "manna", "panel": 2 },
+    { "text": "It’s evening. Flap, flap, flap! God sends birds. So many birds!", "image": "manna", "panel": 3 },
+    { "text": "Good morning! Oh, what’s that on the ground? It’s as white as snow!", "image": "manna", "panel": 4 },
+    { "text": "Moses says, “It’s bread from God!” Mommy picks it up. Daddy picks it up. The children pick it up, too.", "image": "manna", "panel": 4 },
+    { "text": "Look how full the jars are! The bread is sweet, like honey. Yum! God feeds everyone!", "image": "manna", "panel": 5 },
+    { "text": "Now their tummies are full, too! It’s time to rest. Ahhh, so nice and quiet.", "image": "manna", "panel": 5 },
+    { "text": "What’s in this big jar? Bread from heaven! God feeds everyone!", "image": "manna", "panel": 6 }
+  ],
+  "thought": "God knows what we need and takes care of us.",
+  "show": ["Can you find an empty bowl?", "Where is the shining cloud?", "Where are the birds?", "Who is picking up the white bread?"],
+  "play": "Put little pieces of bread on the table and gather them into a bowl together. Then eat a piece, say “Yum!” and pat your tummies.",
+  "prayer": "Dear God, thank you for our bread! Amen."
+}

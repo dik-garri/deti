@@ -1,0 +1,20 @@
+{
+  "id": "ierihon",
+  "title": "Toot-Toot! The Walls Fall!",
+  "ref": "Joshua 6",
+  "testament": "ot",
+  "summary": "The people walk around the big, tall walls. The horns go toot-toot! And the walls fall down. God did it!",
+  "pages": [
+    { "text": "Here is a city. Look at those big, tall walls! And the gate is shut.", "image": "ierihon", "panel": 1 },
+    { "text": "Joshua listens to God. God says, “Walk around the city, and the walls will fall down!”", "image": "ierihon", "panel": 1 },
+    { "text": "The people walk around the city. The horns go toot-toot! But the people are quiet. Shh!", "image": "ierihon", "panel": 2 },
+    { "text": "The next day, and the next day, they walk around again. The horns go toot-toot! But the people are quiet. Shh!", "image": "ierihon", "panel": 3 },
+    { "text": "The horns go toot-toot! Joshua says, “Shout!” And everyone shouts as loud as they can: “Aaaah!”", "image": "ierihon", "panel": 4 },
+    { "text": "Boom! Down come the big, tall walls! Who did that? God did!", "image": "ierihon", "panel": 5 },
+    { "text": "And this is Rahab. She has a red rope. Her mommy and daddy are here, too. God saved them!", "image": "ierihon", "panel": 6 }
+  ],
+  "thought": "God is stronger than the strongest walls.",
+  "show": ["Can you find the big gate?", "Can you find the boy who is being quiet? Shh!", "Who is blowing the horns?", "Where is the red rope?"],
+  "play": "Build a tower with blocks. Tiptoe around it very quietly, then toot through your fists: toot-toot! Shout “Aaaah!” together and let your child knock the tower down.",
+  "prayer": "Dear God, you are the strongest! Amen."
+}

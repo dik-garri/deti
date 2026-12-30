@@ -1,0 +1,21 @@
+{
+  "id": "ruf",
+  "title": "Where You Go, I Go!",
+  "ref": "Ruth 1–4",
+  "testament": "ot",
+  "summary": "Ruth loves Naomi and stays right beside her. And God takes care of them both and makes them glad.",
+  "pages": [
+    { "text": "Naomi is going home, far, far away. This is Ruth, in the blue scarf. She gives Naomi a big hug.", "image": "ruf-1", "panel": 1 },
+    { "text": "Ruth holds Naomi’s hands. “Where you go, I go! Your God is my God!”", "image": "ruf-1", "panel": 2 },
+    { "text": "They walk and walk and walk. And here they are! Here is the town. Where you go, I go!", "image": "ruf-1", "panel": 3 },
+    { "text": "Ruth picks up the grain. Some here, some there, and some more! And here comes Boaz.", "image": "ruf-1", "panel": 4 },
+    { "text": "Boaz is kind. He says to Ruth, “Here is some bread. Eat!”", "image": "ruf-1", "panel": 5 },
+    { "text": "Ruth is home. Look at all that grain! God takes care of Ruth and Naomi.", "image": "ruf-1", "panel": 6 },
+    { "text": "Boaz and Ruth get married. And God gives them a baby! Look how little he is!", "image": "ruf-2", "panel": 6 },
+    { "text": "The baby sleeps in Naomi’s arms. She is so happy! And Ruth is right beside her. “Where you go, I go!”", "image": "ruf-2", "panel": 6 }
+  ],
+  "thought": "God never leaves us.",
+  "show": ["Where is Ruth picking up grain?", "Who is giving Ruth some bread?", "Can you find the big pile of grain?", "Where is the baby sleeping?"],
+  "play": "Walk around the room and let your child follow you, saying, “Where you go, I go!” Then switch: your child leads, and you follow.",
+  "prayer": "Dear God, thank you for always being with me. Amen."
+}

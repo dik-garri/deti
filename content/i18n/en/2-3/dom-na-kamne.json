@@ -1,0 +1,21 @@
+{
+  "id": "dom-na-kamne",
+  "title": "The House on the Rock",
+  "ref": "Matthew 7:24–27",
+  "testament": "nt",
+  "summary": "Rain falls and wind blows, but the house on the rock stands strong! Jesus teaches us to listen and do what he says.",
+  "pages": [
+    { "text": "This is Jesus. The people sit all around him and listen. Jesus is telling a story about two houses.", "image": "dom-na-kamne", "panel": 1 },
+    { "text": "One man builds his house on a rock. The rock is big and strong!", "image": "dom-na-kamne", "panel": 2 },
+    { "text": "Drip, drop! Down comes the rain. Whoosh! The wind blows. But the house on the rock stands strong!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Splash, splash! Up comes the river. So much water! But the house on the rock stands strong!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Another man builds his house on the sand. The sand is soft. It slips and slides. Ssss!", "image": "dom-na-kamne", "panel": 4 },
+    { "text": "Here comes the rain again. Here comes the wind. Crash! Down falls the house on the sand.", "image": "dom-na-kamne", "panel": 5 },
+    { "text": "And where is our strong house? Here it is! The house on the rock stands strong!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Listen to Jesus and do what he says. That’s like building your house on the rock! Let’s go with Jesus!", "image": "dom-na-kamne", "panel": 6 }
+  ],
+  "thought": "Jesus’ words are as strong as a rock.",
+  "show": ["Where is Jesus?", "Can you find the lights in the windows?", "Where is the rain?", "Where are the children walking with Jesus?"],
+  "play": "Your child is the house on the rock: feet apart, standing strong! Blow like the wind: “Whoosh!” Then say together, “But the house on the rock stands strong!”",
+  "prayer": "Dear Jesus, please help me do what you say. Amen."
+}
