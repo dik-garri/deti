@@ -79,11 +79,14 @@ button { font: inherit; color: inherit; }
   line-height: 1.05;
 }
 .brand-sub { font-family: var(--font-hand); font-size: 24px; color: var(--ink-soft); line-height: 1; margin-top: 4px; }
-.views { display: inline-flex; gap: 2px; padding: 2px; background: var(--card); border: 2px solid var(--line); border-radius: 999px; }
-.views > * { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 800; text-decoration: none; }
-.views a:hover { background: var(--sky); }
-.views a:focus-visible { border-radius: 999px; }
-.views [aria-current] { background: var(--ink); color: var(--sky); }
+.switches { display: flex; flex-wrap: wrap; gap: 8px; }
+.views, .ages { display: inline-flex; gap: 2px; padding: 2px; background: var(--card); border: 2px solid var(--line); border-radius: 999px; }
+.views > *, .ages > * { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 800; text-decoration: none; }
+.ages button { border: 0; background: none; padding: 0 13px; cursor: pointer; }
+.ages-label { padding: 0 2px 0 14px; color: var(--ink-soft); }
+.views a:hover, .ages button:hover { background: var(--sky); }
+.views a:focus-visible, .ages button:focus-visible { border-radius: 999px; }
+.views [aria-current], .ages [aria-pressed="true"], .ages [aria-pressed="true"]:hover { background: var(--ink); color: var(--sky); }
 .progress { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 700; color: var(--ink-soft); }
 .progress .count b { color: var(--ink); }
 .continue {
@@ -295,6 +298,14 @@ html.viewer-open { overflow: hidden; }
 .reading { font-family: var(--font-book); font-size: var(--read-size); line-height: 1.65; }
 .reading p { margin: 0 0 .75em; }
 .reading p.speech { padding-left: .2em; }
+/* Книжка-картонка (2–3 года): сцена и крупная фраза под ней */
+.baby { margin: 0 0 34px; }
+.scene {
+  display: block; position: relative; overflow: hidden; width: min(100%, 72vh * var(--ar, 1)); aspect-ratio: var(--ar, 1); margin: 0 auto 14px;
+  padding: 0; border: 0; border-radius: 22px; background: var(--ot-wash); box-shadow: var(--shadow); cursor: zoom-in;
+}
+.scene img { position: absolute; max-width: none; }
+.baby p { margin: 0 auto .35em; max-width: 24em; text-align: center; text-wrap: balance; font-family: var(--font-book); font-size: calc(var(--read-size) + 7px); line-height: 1.4; }
 .textsize { display: inline-flex; gap: 4px; margin-left: auto; }
 .textsize button { border: 2px solid var(--line); background: var(--card); border-radius: 10px; min-width: 40px; height: 36px; font-weight: 800; cursor: pointer; }
 
@@ -304,6 +315,7 @@ html.viewer-open { overflow: hidden; }
 .box ul, .box ol { margin: 0; padding-left: 1.3em; font-family: var(--font-book); font-size: calc(var(--read-size) - 2px); line-height: 1.55; }
 .box li + li { margin-top: .45em; }
 .box.god { background: var(--gold-wash); }
+.box.context { background: transparent; box-shadow: none; border: 2px solid var(--line); }
 .box.verse { background: transparent; box-shadow: none; border-left: 5px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0; padding: 6px 0 6px 20px; }
 .box.verse blockquote { margin: 0; font-family: var(--font-book); font-style: italic; font-size: calc(var(--read-size) + 1px); line-height: 1.55; }
 .box.verse cite { display: block; margin-top: 8px; font-style: normal; font-weight: 800; color: var(--ink-soft); font-family: var(--font-ui); font-size: 15px; }
@@ -361,6 +373,11 @@ details.prompt .hint { color: var(--ink-soft); font-size: 15px; margin: 0; }
 
 @media (max-width: 520px) {
   body { font-size: 16px; }
+  /* возраст и вид — в один ряд; возраст назван строкой выше */
+  .ages-label { display: none; }
+  .switches { gap: 6px; }
+  .views > * { padding: 0 13px; }
+  .ages button { padding: 0 11px; }
   :root { --read-size: 19px; }
   .card { grid-template-columns: 92px 1fr; }
   .thumb { width: 92px; }

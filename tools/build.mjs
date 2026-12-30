@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Сборка: content/stories/*.json + content/catalog.json + content/image-style.json
-//   → data/stories.js (для сайта) и PROMPTS.md (все промпты для Gemini).
+//   → data/stories.js (4–6 лет, для сайта) и PROMPTS.md (все промпты для Gemini);
+// content/ages/<возраст>/*.json → data/stories-<возраст>.js. Формат возрастов проверяет tools/check-age.mjs.
 // Проверка одной истории: node tools/build.mjs --check <id>
 import fs from 'node:fs';
 import path from 'node:path';
@@ -89,6 +90,11 @@ function lint(story) {
   return warns;
 }
 
+// catalog — порядок всех историй: по нему карта делит дорогу на местности в любом возрасте.
+function dataFile(data) {
+  return `// Сгенерировано tools/build.mjs — не редактировать вручную.\nwindow.BIBLE_STORIES = ${JSON.stringify({ ...data, catalog: catalog.map((s) => s.id) })};\n`;
+}
+
 function loadStories() {
   const dir = path.join(ROOT, 'content/stories');
   return fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => {
@@ -143,8 +149,36 @@ const planned = catalog.filter((s) => !written.has(s.id)).map(({ id, title, ref,
 fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
 fs.writeFileSync(
   path.join(ROOT, 'data/stories.js'),
-  `// Сгенерировано tools/build.mjs — не редактировать вручную.\nwindow.BIBLE_STORIES = ${JSON.stringify({ stories, planned, catalogTotal: catalog.length })};\n`,
+  dataFile({ stories, planned, catalogTotal: catalog.length }),
 );
+
+// Другие возраста: те же картинки и место в каталоге, свои тексты.
+// art — история 4–6 лет, от которой берутся картинка, значок на карте и место на дороге.
+const byId = new Map(stories.map((s) => [s.id, s]));
+const counts = [];
+for (const age of ['2-3', '7-10']) {
+  const dir = path.join(ROOT, 'content/ages', age);
+  const list = [];
+  for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
+    let s;
+    try { s = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { console.error(`✗ ${age}/${f}: JSON не парсится — ${e.message}`); failed++; continue; }
+    const art = byId.get(s.pages ? s.pages[0].image : s.id);
+    const lost = (s.pages || []).filter((p) => !byId.get(p.image)?.imageFile);
+    if (!art || lost.length) { console.error(`✗ ${age}/${s.id}: ${art ? `нет картинки ${lost[0].image}` : 'нет такой истории в каталоге'}`); failed++; continue; }
+    list.push({
+      ...s,
+      book: art.book,
+      order: art.order,
+      art: art.id,
+      imageFile: art.imageFile,
+      scenes: art.image.scenes.length,
+      ...(s.pages && { pages: s.pages.map((p) => ({ ...p, file: byId.get(p.image).imageFile, scenes: byId.get(p.image).image.scenes.length })) }),
+    });
+  }
+  list.sort((a, b) => a.order - b.order);
+  fs.writeFileSync(path.join(ROOT, `data/stories-${age}.js`), dataFile({ stories: list, planned: [], catalogTotal: list.length }));
+  counts.push(`${age}: ${list.length}`);
+}
 
 const md = ['# Промпты для картинок (Gemini)', '',
   'Каждый промпт создаёт одну картинку-коллаж для одной истории. Готовую картинку сохраните как `images/<id>.jpg` (или .png/.webp) и снова запустите `node tools/build.mjs`.', ''];
@@ -153,5 +187,5 @@ for (const s of stories) {
 }
 fs.writeFileSync(path.join(ROOT, 'PROMPTS.md'), md.join('\n'));
 
-console.log(`Готово: ${stories.length} историй (из ${catalog.length} в каталоге), ошибок: ${failed}. → data/stories.js, PROMPTS.md`);
+console.log(`Готово: ${stories.length} историй (из ${catalog.length} в каталоге), другие возраста — ${counts.join(', ')}; ошибок: ${failed}. → data/stories.js, PROMPTS.md`);
 process.exit(failed ? 1 : 0);

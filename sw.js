@@ -5,7 +5,7 @@
 // Все тексты сохраняются при установке; картинка сохраняется, когда историю открыли хотя бы раз.
 // SHELL_CACHE поднимать при изменении этого файла или списка SHELL.
 // MEDIA_CACHE не менять: иначе у всех сотрутся сохранённые картинки.
-const SHELL_CACHE = 'bible-kids-shell-v2';
+const SHELL_CACHE = 'bible-kids-shell-v3';
 const MEDIA_CACHE = 'bible-kids-media-v1';
 
 const SHELL = [
@@ -20,6 +20,8 @@ const SHELL = [
   'karta/icons.js',
   'karta/app.js',
   'data/stories.js',
+  'data/stories-2-3.js',
+  'data/stories-7-10.js',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',

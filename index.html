@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script src="assets/view.js" data-view="list"></script>
   <title>Истории из Библии</title>
-  <meta name="description" content="Библейские истории для детей 4–6 лет: от Бытия до Откровения.">
+  <meta name="description" content="Библейские истории для детей 2–3, 4–6 и 7–10 лет: от Бытия до Откровения.">
   <meta name="theme-color" content="#edf2f6" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#131a2a" media="(prefers-color-scheme: dark)">
   <link rel="manifest" href="manifest.webmanifest">
@@ -26,10 +26,13 @@
   <header class="top">
     <a class="brand" href="#/" aria-label="Истории из Библии — на главную">
       <span class="brand-title">Истории из Библии</span>
-      <span class="brand-sub">для детей 4–6 лет</span>
+      <span class="brand-sub" data-age-text>для детей 4–6 лет</span>
     </a>
     <div class="progress" id="progress" aria-live="polite"></div>
-    <nav class="views" id="views" data-views aria-label="Вид сайта"></nav>
+    <div class="switches" id="views">
+      <div class="ages" data-ages role="group" aria-label="Возраст ребёнка"></div>
+      <nav class="views" data-views aria-label="Вид сайта"></nav>
+    </div>
   </header>
 
   <nav class="path-wrap" aria-label="Дорожка историй от Бытия до Откровения">
@@ -141,7 +144,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data/stories.js"></script>
+  <script>BibleView.data();</script>
   <script src="assets/app.js"></script>
 </body>
 </html>

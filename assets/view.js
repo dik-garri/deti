@@ -1,19 +1,32 @@
-// Общее для всех видов сайта: какой вид открыть, переключатель, офлайн и обновление после сна.
+// Общее для всех видов сайта: вид и возраст, их переключатели, разделы истории, офлайн и обновление после сна.
 // Подключается первым в <head> каждого вида: <script src="…/assets/view.js" data-view="<id>"></script>
 // Новый вид = своя папка + строка в VIEWS + файлы в SHELL (sw.js).
+// Новый возраст = content/ages/<id> + строка в AGES + сборка (tools/build.mjs) + файл в SHELL.
 (function () {
   'use strict';
   var VIEWS = [
     { id: 'list', name: 'Список', path: '' },
     { id: 'map', name: 'Карта', path: 'karta/' }
   ];
-  var KEY = 'bible-kids:view:v1';
+  // У каждого возраста свой файл с текстами и свои отметки «прочитано».
+  var AGES = [
+    { id: '2-3', name: '2–3', full: 'для детей 2–3 лет', data: 'data/stories-2-3.js', read: 'bible-kids:read:2-3:v1' },
+    { id: '4-6', name: '4–6', full: 'для детей 4–6 лет', data: 'data/stories.js', read: 'bible-kids:read:v1' },
+    { id: '7-10', name: '7–10', full: 'для детей 7–10 лет', data: 'data/stories-7-10.js', read: 'bible-kids:read:7-10:v1' }
+  ];
+  var KEY = 'bible-kids:view:v1', AGE_KEY = 'bible-kids:age:v1';
   var GUIDE = /#\/rasskazchiku(?:\/(\w+))?/; // памятка живёт в списке; хвост — вид, из которого пришли
   var me = document.currentScript, own = me.getAttribute('data-view');
   var root = new URL('../', me.src).href;
 
   function saved() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(id) { try { localStorage.setItem(KEY, id); } catch (e) { /* без хранения */ } }
+  function savedAge() {
+    var id = null;
+    try { id = localStorage.getItem(AGE_KEY); } catch (e) { /* без хранения */ }
+    return AGES.filter(function (a) { return a.id === id; })[0] || AGES[1];
+  }
+  var age = savedAge();
   function other(id) { return VIEWS.filter(function (v) { return v.id === id && id !== own; })[0]; }
   function url(v) { return root + v.path + (location.protocol === 'file:' ? 'index.html' : '') + location.hash; }
   function onGuide() { return GUIDE.test(location.hash); }
@@ -30,7 +43,11 @@
     document.documentElement.style.display = 'none'; // чтобы список не мелькнул
     location.replace(url(target));
   }
-  addEventListener('pageshow', function (e) { if (e.persisted) cameBack(); });
+  addEventListener('pageshow', function (e) {
+    if (!e.persisted) return;
+    cameBack();
+    if (savedAge() !== age) location.reload(); // возраст сменили в другом виде
+  });
 
   function links() {
     document.querySelectorAll('[data-views] a').forEach(function (a) { a.href = url(other(a.getAttribute('data-to'))); });
@@ -41,8 +58,25 @@
     links();
   });
 
-  // Заполняет все элементы [data-views] на странице.
+  // Заполняет все элементы [data-views], [data-ages] и [data-age-text] на странице.
   function mount() {
+    document.querySelectorAll('[data-age-text]').forEach(function (n) { n.textContent = age.full; });
+    document.querySelectorAll('[data-ages]').forEach(function (box) {
+      var label = document.createElement('span');
+      label.className = 'ages-label'; label.textContent = 'Возраст';
+      box.appendChild(label);
+      AGES.forEach(function (a) {
+        var b = document.createElement('button');
+        b.type = 'button'; b.textContent = a.name;
+        b.setAttribute('aria-label', a.full); b.setAttribute('aria-pressed', String(a === age));
+        b.addEventListener('click', function () {
+          if (a === age) return;
+          try { localStorage.setItem(AGE_KEY, a.id); } catch (e) { return; }
+          location.reload(); // та же история откроется в новом возрасте, если она там есть
+        });
+        box.appendChild(b);
+      });
+    });
     document.querySelectorAll('[data-views]').forEach(function (box) {
       VIEWS.forEach(function (v) {
         var n = document.createElement(v.id === own ? 'span' : 'a');
@@ -75,5 +109,71 @@
     if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000 && !reading && navigator.onLine) location.reload();
   });
 
-  window.BibleView = { mount: mount, leaving: leaving };
+  // Подключает тексты выбранного возраста. Вызывать из <script> в конце страницы, перед кодом вида.
+  function data() {
+    if (!leaving) document.write('<script src="' + root + age.data + '"><\/script>');
+  }
+
+  // История по адресу. В разных возрастах номера могут отличаться: «Ной» для малышей — это обе части для старших.
+  function find(stories, id) {
+    function by(test) { return stories.filter(test)[0]; }
+    return by(function (s) { return s.id === id; })
+      || by(function (s) { return (s.pages || []).some(function (p) { return p.image === id; }); })
+      || by(function (s) { return s.id === id + '-1' || (s.pages && s.id === id.replace(/-\d$/, '')); });
+  }
+
+  // Разделы после текста, по порядку: вид сам решает, как их нарисовать.
+  // kind — цвет и значок; ровно одно из text, list, steps (нумерованный список), verse.
+  function parts(s) {
+    var p = age.id === '2-3' ? [
+      { kind: 'lesson', title: 'Главное', text: s.thought },
+      { kind: 'questions', title: 'Покажи пальчиком', list: s.show },
+      { kind: 'task', title: 'Поиграем', text: s.play },
+      { kind: 'god', title: 'Помолимся', text: s.prayer }
+    ] : age.id === '7-10' ? [
+      { kind: 'verse', title: 'Прочитай в Библии', verse: s.passage },
+      { kind: 'verse', title: 'Стих наизусть', verse: s.memory },
+      { kind: 'god', title: 'Что мы узнаём о Боге', text: s.aboutGod },
+      { kind: 'facts', title: 'А ты знал?', list: s.facts },
+      { kind: 'questions', title: 'Вопросы', steps: s.questions },
+      { kind: 'lesson', title: 'Подумай', list: s.think },
+      { kind: 'task', title: 'Задание', text: s.task }
+    ] : [
+      { kind: 'lesson', title: 'Чему учит эта история?', text: s.lesson },
+      { kind: 'god', title: 'Что мы узнаём о Боге', text: s.aboutGod },
+      { kind: 'facts', title: 'А знаешь ли ты?', list: s.facts },
+      { kind: 'verse', title: 'Библия говорит', verse: s.verse },
+      { kind: 'questions', title: 'Вопросы для детей', steps: s.questions },
+      { kind: 'task', title: 'Маленькое задание', text: s.task }
+    ];
+    return p.filter(function (x) { var v = x.text || x.list || x.steps || x.verse; return v && (v.length === undefined || v.length); });
+  }
+
+  // Страницы для малышей: соседние фразы об одной сцене — под одной картинкой.
+  function pages(s) {
+    var out = [];
+    s.pages.forEach(function (p) {
+      var last = out[out.length - 1];
+      if (last && last.file === p.file && last.panel === p.panel) last.texts.push(p.text);
+      else out.push({ file: p.file, panel: p.panel, scenes: p.scenes, texts: [p.text] });
+    });
+    return out;
+  }
+
+  // Одна сцена из картинки-коллажа. Чуть крупнее своей клетки, чтобы не попали поля и соседи.
+  function crop(img, panel, scenes) {
+    var c = scenes === 4 ? 2 : 3, x = (panel - 1) % c, y = Math.floor((panel - 1) / c), z = 103;
+    img.style.cssText = 'width:' + c * z + '%;height:' + 2 * z + '%;left:' + -(x * z + 1.5) + '%;top:' + -(y * z + 1.5) + '%';
+    img.parentNode.style.setProperty('--ar', (1500 / c) / 500);
+  }
+
+  // Весь текст истории — для поиска.
+  function words(s) {
+    return [s.summary, s.context, (s.paragraphs || s.pages.map(function (p) { return p.text; })).join(' '), s.lesson || s.thought, (s.facts || []).join(' ')].join(' ');
+  }
+
+  window.BibleView = {
+    mount: mount, leaving: leaving, age: age.id, readKey: age.read,
+    data: data, find: find, parts: parts, pages: pages, crop: crop, words: words
+  };
 })();

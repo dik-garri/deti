@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <script src="../assets/view.js" data-view="map"></script>
   <title>Большая карта — Истории из Библии</title>
-  <meta name="description" content="138 библейских историй для детей 4–6 лет на одной нарисованной дороге: от Эдемского сада до Нового Иерусалима.">
+  <meta name="description" content="Библейские истории для детей 2–3, 4–6 и 7–10 лет на одной нарисованной дороге: от Эдемского сада до Нового Иерусалима.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
   <link rel="manifest" href="../manifest.webmanifest">
@@ -42,6 +42,7 @@
       <a class="brand" href="#/">Истории из Библии</a>
       <button class="tool index-close" id="close-index" type="button">Закрыть</button>
       <nav class="views" data-views aria-label="Вид сайта"></nav>
+      <div class="ages" data-ages role="group" aria-label="Возраст ребёнка"></div>
       <p class="tally" id="tally" aria-live="polite"></p>
       <a class="go wide" id="index-go" href="#/">Продолжить</a>
       <label class="search">
@@ -63,6 +64,7 @@
   </aside>
 
   <main id="main" tabindex="-1">
+    <div class="ages ages-top" data-ages role="group" aria-label="Возраст ребёнка"></div>
     <div id="map" class="map"></div>
     <article id="story" class="story" hidden></article>
   </main>
@@ -71,7 +73,7 @@
   <div class="toast" id="toast" role="status"></div>
 
   <noscript><p style="padding:24px">Чтобы открыть карту, включите JavaScript.</p></noscript>
-  <script src="../data/stories.js"></script>
+  <script>BibleView.data();</script>
   <script src="icons.js"></script>
   <script src="app.js"></script>
 </body>

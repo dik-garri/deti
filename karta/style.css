@@ -36,6 +36,12 @@ symbol { overflow: visible; }
 .views [aria-current] { background: var(--ink); color: #fff; }
 .views a:focus-visible { outline-offset: -4px; box-shadow: none; }
 .index .views { display: none; grid-column: 1 / -1; }
+.ages { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; }
+.ages button { flex: 1; min-height: 44px; padding: 0 8px; background: #fff; border: 2px solid var(--line); border-radius: 12px; font: 700 20px/1 var(--label); }
+.ages [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.ages-label { font: 700 20px/1 var(--label); margin-right: 4px; }
+.ages-top { max-width: 460px; margin: 0 auto; padding: 8px 12px; }
+.on-story .ages-top { display: none; }
 .size { display: none; gap: 6px; }
 .on-story .size { display: flex; }
 .on-story .bar-back { display: inline-flex; }
@@ -145,7 +151,7 @@ symbol { overflow: visible; }
   body:not(.on-story) { padding-left: 308px; }
   body:not(.on-story) .bar, body:not(.on-story) .strip { display: none; }
   body:not(.on-story) .index { position: fixed; left: 0; top: 0; bottom: 0; width: 308px; z-index: 10; display: flex; border-right: 3px solid var(--ink); }
-  .index-close { display: none; }
+  .index-close, .ages-top { display: none; }
   .index .views { display: flex; }
   .map { margin-bottom: 0; }
 }
@@ -168,6 +174,14 @@ symbol { overflow: visible; }
 .reading p, .part p, .part li { font-size: var(--read); line-height: 1.62; }
 .reading p { margin: 0 0 .85em; }
 .reading .speech { padding-left: 18px; border-left: 5px solid var(--land); }
+.before { margin: 0 0 26px; padding: 18px 22px 20px; border-radius: 18px; background: var(--land2); }
+.before h2 { margin: 0 0 6px; font: 700 26px/1 var(--label); }
+.before p { margin: 0; font-size: calc(var(--read) - 2px); line-height: 1.55; }
+/* Книжка-картонка (2–3 года) */
+.baby { margin: 0 0 36px; }
+.scene { display: block; position: relative; overflow: hidden; width: min(100%, 72vh * var(--ar, 1)); aspect-ratio: var(--ar, 1); margin: 0 auto 14px; padding: 0; border: 3px solid var(--ink); border-radius: 18px; background: #f6f0e3; cursor: zoom-in; }
+.scene img { position: absolute; max-width: none; }
+.baby p { margin: 0 auto .35em; max-width: 24em; text-align: center; text-wrap: balance; font-size: calc(var(--read) + 7px); line-height: 1.4; }
 .part { margin-top: 40px; }
 .part h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; font: 700 32px/1 var(--label); }
 .part h2 .ic { width: 46px; height: 46px; flex: none; }

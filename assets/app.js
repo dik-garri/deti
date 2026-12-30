@@ -1,14 +1,14 @@
 (function () {
   'use strict';
   var VIEW = window.BibleView; // assets/view.js: переключатель видов, офлайн, обновление после сна
-  if (VIEW && VIEW.leaving) return; // уже открывается другой вид
+  if (VIEW.leaving) return; // уже открывается другой вид
 
   var DATA = window.BIBLE_STORIES || { stories: [], planned: [], catalogTotal: 0 };
   var STORIES = DATA.stories;
   var BY_ID = {};
   STORIES.forEach(function (s, i) { s.pos = i; BY_ID[s.id] = s; });
 
-  var READ_KEY = 'bible-kids:read:v1';
+  var READ_KEY = VIEW.readKey; // у каждого возраста свои отметки
   var SIZE_KEY = 'bible-kids:size:v1';
   var TESTAMENT = { ot: 'Ветхий Завет', nt: 'Новый Завет' };
 
@@ -69,7 +69,7 @@
   function storyImage(s, onMissing) {
     var srcs = [];
     if (s.imageFile) srcs.push(s.imageFile);
-    ['jpg', 'png', 'webp'].forEach(function (e) { var p = 'images/' + s.id + '.' + e; if (srcs.indexOf(p) < 0) srcs.push(p); });
+    ['jpg', 'png', 'webp'].forEach(function (e) { var p = 'images/' + (s.art || s.id) + '.' + e; if (srcs.indexOf(p) < 0) srcs.push(p); });
     var img = el('img', { alt: 'Картинка к истории «' + s.title + '»', loading: 'lazy', decoding: 'async' });
     var i = 0;
     img.onerror = function () { i++; if (i < srcs.length) img.src = srcs[i]; else onMissing(img); };
@@ -81,7 +81,7 @@
   // ── search index ────────────────────────────────────────────
   STORIES.forEach(function (s) {
     s._head = norm([s.title, s.ref, s.book, s.series ? s.series.title : '', (s.tags || []).join(' ')].join(' '));
-    s._body = norm([s.summary, s.paragraphs.join(' '), s.lesson, (s.facts || []).join(' ')].join(' '));
+    s._body = norm(VIEW.words(s));
   });
 
   // ── header progress + path ──────────────────────────────────
@@ -245,7 +245,7 @@
 
     v.appendChild(el('div', { class: 'story-top' }, [
       el('a', { class: 'back', href: '#/' }, ['← Все истории']),
-      el('a', { class: 'guide-link', href: '#/rasskazchiku' }, ['Как рассказывать детям →']),
+      VIEW.age === '4-6' ? el('a', { class: 'guide-link', href: '#/rasskazchiku' }, ['Как рассказывать детям →']) : null,
     ]));
 
     var hero = el('div', { class: 'hero ' + s.testament });
@@ -266,7 +266,7 @@
     hero.appendChild(heroImg);
     hero.appendChild(expand);
     if (heroImg.complete && heroImg.naturalWidth) expand.hidden = false;
-    v.appendChild(hero);
+    if (!s.pages) v.appendChild(hero); // у малышей картинка своя на каждой странице
 
     var sizeBtns = el('span', { class: 'textsize', role: 'group', 'aria-label': 'Размер текста' }, [
       el('button', { 'aria-label': 'Уменьшить текст', text: 'А−', onclick: function () { bump(-1); } }),
@@ -280,20 +280,19 @@
     ]));
     v.appendChild(el('h1', { class: 'story-title', text: s.title }));
 
-    v.appendChild(el('div', { class: 'reading' }, s.paragraphs.map(function (p) {
+    if (s.context) v.appendChild(box('context', 'Что было раньше', [el('p', { text: s.context })]));
+    if (s.pages) VIEW.pages(s).forEach(function (p) { v.appendChild(pageOf(s, p)); });
+    else v.appendChild(el('div', { class: 'reading' }, s.paragraphs.map(function (p) {
       return el('p', { class: /^\s*[—–-]\s/.test(p) ? 'speech' : null, text: p });
     })));
 
-    v.appendChild(box('lesson', 'Чему учит эта история?', [el('p', { text: s.lesson })]));
-    v.appendChild(box('god', 'Что мы узнаём о Боге', [el('p', { text: s.aboutGod })]));
-    if (s.facts && s.facts.length) v.appendChild(box('facts', 'А знаешь ли ты?', [el('ul', null, s.facts.map(function (f) { return el('li', { text: f }); }))]));
-    v.appendChild(el('section', { class: 'box verse' }, [
-      el('h2', { text: 'Библия говорит' }),
-      el('blockquote', null, [el('p', { text: '«' + s.verse.text.replace(/^«|»$/g, '') + '»' })]),
-      el('cite', { text: s.verse.ref + ' (Синодальный перевод)' }),
-    ]));
-    v.appendChild(box('questions', 'Вопросы для детей', [el('ol', null, s.questions.map(function (q) { return el('li', { text: q }); }))]));
-    v.appendChild(box('task', 'Маленькое задание', [el('p', { text: s.task })]));
+    VIEW.parts(s).forEach(function (p) {
+      v.appendChild(box(p.kind, p.title, p.verse ? [
+        el('blockquote', null, [el('p', { text: '«' + p.verse.text.replace(/^«|»$/g, '') + '»' })]),
+        el('cite', { text: p.verse.ref + ' (Синодальный перевод)' }),
+      ] : p.text ? [el('p', { text: p.text })]
+        : [el(p.steps ? 'ol' : 'ul', null, (p.steps || p.list).map(function (t) { return el('li', { text: t }); }))]));
+    });
 
     var pressed = isRead(s.id);
     var toggle = el('button', { class: 'read-toggle', 'aria-pressed': String(pressed) }, [
@@ -315,6 +314,7 @@
       next ? el('a', { class: 'next', href: '#/s/' + next.id }, [el('small', { text: 'Следующая →' }), el('span', { text: next.title })]) : null,
     ]));
 
+    if (!s.prompt) return;
     var pre = el('pre', { text: s.prompt });
     v.appendChild(el('details', { class: 'prompt' }, [
       el('summary', { text: 'Промпт для картинки (Gemini)' }),
@@ -324,6 +324,15 @@
         pre,
       ]),
     ]));
+  }
+
+  // Страница книжки-картонки: сцена и одна-две фразы.
+  function pageOf(s, p) {
+    var img = el('img', { src: p.file, alt: '', loading: 'lazy', decoding: 'async' });
+    var frame = el('button', { class: 'scene', type: 'button', 'aria-label': 'Показать все сцены на весь экран', onclick: function () { openViewer(p.file, s.title); } }, [img]);
+    img.addEventListener('error', function () { frame.remove(); });
+    VIEW.crop(img, p.panel, p.scenes);
+    return el('section', { class: 'baby' }, [frame].concat(p.texts.map(function (t) { return el('p', { text: t }); })));
   }
 
   // ── fullscreen image viewer ─────────────────────────────────
@@ -387,7 +396,7 @@
   // ── router ──────────────────────────────────────────────────
   var listScroll = 0;
   function route() {
-    var m = location.hash.match(/^#\/s\/([\w-]+)/);
+    var m = location.hash.match(/^#\/s\/([\w-]+)/), story = m && VIEW.find(STORIES, m[1]);
     var listV = document.getElementById('view-list'), storyV = document.getElementById('view-story');
     var guideV = document.getElementById('view-guide');
     document.getElementById('views').hidden = /^#\/rasskazchiku/.test(location.hash);
@@ -398,11 +407,11 @@
       renderPath(null);
       window.scrollTo(0, 0);
       document.getElementById('main').focus({ preventScroll: true });
-    } else if (m && BY_ID[m[1]]) {
+    } else if (story) {
       if (!listV.hidden) listScroll = window.scrollY;
       listV.hidden = true; storyV.hidden = false; guideV.hidden = true;
-      renderStory(BY_ID[m[1]]);
-      renderPath(m[1]);
+      renderStory(story);
+      renderPath(story.id);
       window.scrollTo(0, 0);
       document.getElementById('main').focus({ preventScroll: true });
     } else {
@@ -419,7 +428,7 @@
     c.addEventListener('click', function () { setFilter(c.getAttribute('data-filter')); });
   });
   window.addEventListener('hashchange', route);
-  if (VIEW) VIEW.mount();
+  VIEW.mount();
   route();
   // «Назад» из другого вида может вернуть страницу из памяти браузера — подхватить свежие отметки и размер текста.
   window.addEventListener('pageshow', function (e) {
