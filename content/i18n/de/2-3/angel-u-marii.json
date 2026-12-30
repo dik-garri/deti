@@ -1,0 +1,20 @@
+{
+  "id": "angel-u-marii",
+  "title": "Freu dich, Maria!",
+  "ref": "Lukas 1,26–38",
+  "testament": "nt",
+  "summary": "Ein Engel kommt zu Maria. Er bringt eine frohe Nachricht: Sie bekommt einen Sohn, Jesus!",
+  "pages": [
+    { "text": "Das ist Maria. Sie steht in der Tür. Siehst du ihren Krug?", "image": "angel-u-marii", "panel": 1 },
+    { "text": "Und wer ist da am Himmel? Ein Engel! Gott hat ihn zu Maria geschickt.", "image": "angel-u-marii", "panel": 2 },
+    { "text": "Der Engel kommt ins Haus. Wie hell es ist! Der Engel sagt: „Freu dich, Maria!“", "image": "angel-u-marii", "panel": 3 },
+    { "text": "Oh! Maria erschrickt. Der Engel sagt: „Hab keine Angst, Maria! Gott ist bei dir.“", "image": "angel-u-marii", "panel": 3 },
+    { "text": "Der Engel sagt: „Du bekommst einen kleinen Jungen. Er soll Jesus heißen. Er ist Gottes Sohn.“ Freu dich, Maria!", "image": "angel-u-marii", "panel": 4 },
+    { "text": "Und das ist Elisabeth. Sie ist schon alt. Auch sie bekommt ein Baby! Gott kann alles.", "image": "angel-u-marii", "panel": 5 },
+    { "text": "Maria sagt: „Ja, so soll es sein!“ Dann geht der Engel wieder weg. Freu dich, Maria!", "image": "angel-u-marii", "panel": 6 }
+  ],
+  "thought": "Gott hat uns seinen Sohn geschickt: Jesus.",
+  "show": ["Wo ist Marias Krug?", "Wo fliegt der Engel?", "Wo schläft das Baby?", "Wo ist die offene Tür?"],
+  "play": "Flüstert zusammen: „Bald wird Jesus geboren!“ Dann sagt es noch einmal, laut und fröhlich, und klatscht dabei in die Hände.",
+  "prayer": "Lieber Gott, danke für Jesus! Amen."
+}

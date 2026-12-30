@@ -1,0 +1,21 @@
+{
+  "id": "bludnyi-syn",
+  "title": "Papa, ich bin wieder da!",
+  "ref": "Lukas 15,11–32",
+  "testament": "nt",
+  "summary": "Der Sohn ist weit weg, und es geht ihm schlecht. Er geht nach Hause. Da läuft Papa ihm entgegen und umarmt ihn.",
+  "pages": [
+    { "text": "Jesus erzählt von einem Papa und seinem Sohn. Hör mal zu!", "image": "bludnyi-syn", "panel": 1 },
+    { "text": "Das ist der Papa, und das ist sein Sohn. Der Sohn geht weit, weit weg. Papa hat ihn lieb.", "image": "bludnyi-syn", "panel": 2 },
+    { "text": "Oink, oink! Die Schweine fressen. Aber der Sohn hat Hunger. Er ist traurig, und es geht ihm schlecht.", "image": "bludnyi-syn", "panel": 3 },
+    { "text": "Da denkt der Sohn an Papa. „Ich gehe nach Hause, zu Papa!“ Papa hat ihn lieb.", "image": "bludnyi-syn", "panel": 3 },
+    { "text": "Der Sohn geht den langen Weg zurück. Er ist noch weit weg, aber Papa sieht ihn schon!", "image": "bludnyi-syn", "panel": 4 },
+    { "text": "Papa läuft los! Er läuft ganz, ganz schnell! Papa hat ihn lieb.", "image": "bludnyi-syn", "panel": 4 },
+    { "text": "Papa drückt ihn ganz fest! Der Sohn sagt: „Papa, ich habe etwas Schlimmes gemacht.“ Aber Papa freut sich: „Mein Sohn ist wieder da!“", "image": "bludnyi-syn", "panel": 5 },
+    { "text": "Neue Kleider! Leckeres Brot! Jetzt wird gefeiert! Gott hat uns lieb, so wie dieser Papa.", "image": "bludnyi-syn", "panel": 5 }
+  ],
+  "thought": "Gott hat uns lieb und wartet immer auf uns.",
+  "show": ["Wo sind die Schweine?", "Wo läuft der Papa?", "Wo umarmt der Papa seinen Sohn?", "Wo ist das Brot?"],
+  "play": "Stellt euch weit auseinander und breitet die Arme aus. Dann lauft ihr aufeinander zu und drückt euch ganz, ganz fest!",
+  "prayer": "Lieber Gott, danke, dass du mich lieb hast! Amen."
+}

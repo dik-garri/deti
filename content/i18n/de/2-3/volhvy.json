@@ -1,0 +1,21 @@
+{
+  "id": "volhvy",
+  "title": "Der Stern führt zu Jesus",
+  "ref": "Matthäus 2,1–12",
+  "testament": "nt",
+  "summary": "Am Himmel leuchtet ein heller Stern. Kluge Männer folgen ihm und bringen Jesus Geschenke.",
+  "pages": [
+    { "text": "Es ist Nacht. Am Himmel sind Sterne. Schau mal, der da leuchtet ganz hell!", "image": "volhvy", "panel": 1 },
+    { "text": "Kluge Männer sehen den Stern. Gott zeigt ihnen: Ein König ist geboren! Schnell zu Jesus!", "image": "volhvy", "panel": 1 },
+    { "text": "Tapp, tapp, die Kamele laufen. Der Stern leuchtet vor ihnen. Schnell zu Jesus!", "image": "volhvy", "panel": 4 },
+    { "text": "Der Stern bleibt stehen. Da ist das Haus! Die Männer freuen sich. Schnell zu Jesus!", "image": "volhvy", "panel": 4 },
+    { "text": "Im Haus ist Maria. Und wer sitzt auf ihrem Schoß? Das ist Jesus!", "image": "volhvy", "panel": 5 },
+    { "text": "Die Männer knien vor Jesus. Er ist noch klein, aber er ist der König!", "image": "volhvy", "panel": 5 },
+    { "text": "Und hier sind die Geschenke! Das Gold glänzt. Und aus den Döschen duftet es so gut! Alles für Jesus!", "image": "volhvy", "panel": 5 },
+    { "text": "Jetzt wollen die Männer nach Hause. Gott sagt zu ihnen: „Nehmt einen anderen Weg!“ Tapp, tapp, die Kamele laufen.", "image": "volhvy", "panel": 6 }
+  ],
+  "thought": "Gott führt uns zu Jesus.",
+  "show": ["Wo ist der helle Stern?", "Wo sind die Kamele?", "Wo ist der kleine Jesus?", "Wo glänzt das Gold?"],
+  "play": "Halte eine Hand hoch und spreize die Finger: Das ist der Stern. Dein Kind läuft ihm durchs Zimmer nach: tapp, tapp! Dann bleibt der Stern stehen – und ihr umarmt euch.",
+  "prayer": "Jesus, du bist mein König. Ich hab dich lieb! Amen."
+}

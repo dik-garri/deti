@@ -1,0 +1,21 @@
+{
+  "id": "avraam-zvyozdy",
+  "title": "Ganz, ganz viele Sterne",
+  "ref": "1. Mose 15,1–6",
+  "testament": "ot",
+  "summary": "Abram ist traurig: Er hat keine Kinder. Gott zeigt ihm die Sterne und verspricht ihm eine große Familie.",
+  "pages": [
+    { "text": "Das ist Abram. Und das sind seine Schafe. Mäh! Wie viele sind es? Ganz, ganz viele!", "image": "avraam-zvyozdy", "panel": 1 },
+    { "text": "Und wie viele Kinder hat Abram? Keins. Abram ist traurig.", "image": "avraam-zvyozdy", "panel": 1 },
+    { "text": "Abram sagt zu Gott: „Ich habe keine Kinder.“ Gott hört Abram.", "image": "avraam-zvyozdy", "panel": 2 },
+    { "text": "Gott sagt: „Abram! Du bekommst einen Sohn.“", "image": "avraam-zvyozdy", "panel": 2 },
+    { "text": "Jetzt ist es Nacht. Gott sagt: „Abram, schau in den Himmel!“", "image": "avraam-zvyozdy", "panel": 3 },
+    { "text": "Oh, Sterne! Eins, zwei, drei … Wie viele sind es? Ganz, ganz viele!", "image": "avraam-zvyozdy", "panel": 3 },
+    { "text": "Gott sagt: „So viele Sterne! Und so groß wird deine Familie.“ Wie viele Menschen sind das? Ganz, ganz viele!", "image": "avraam-zvyozdy", "panel": 4 },
+    { "text": "Die Schafe schlafen. Die Sterne leuchten. Abram glaubt Gott.", "image": "avraam-zvyozdy", "panel": 4 }
+  ],
+  "thought": "Was Gott verspricht, das tut er.",
+  "show": ["Wo ist die Kuh mit den Flecken?", "Wo ist ein Kamel?", "Wohin zeigt Abram?", "Wo schlafen die Schafe?"],
+  "play": "Macht die Hände zu und wieder auf: Da ist ein Stern, und da ist noch einer! Fragt: „Wie viele Sterne sind es?“ Dann breitet zusammen die Arme ganz weit aus: „Ganz, ganz viele!“",
+  "prayer": "Lieber Gott, ich glaube dir. Amen."
+}

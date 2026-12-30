@@ -40,6 +40,7 @@
         <button class="tool" type="button" data-size="-1" aria-label="Уменьшить текст">А−</button>
         <button class="tool" type="button" data-size="1" aria-label="Увеличить текст">А+</button>
       </span>
+      <button class="tool gear" type="button" data-settings aria-label="Настройки"></button>
     </span>
   </header>
 
@@ -47,8 +48,8 @@
     <div class="index-top">
       <a class="brand" href="#/">Истории из Библии</a>
       <button class="tool index-close" id="close-index" type="button">Закрыть</button>
+      <button class="tool gear" type="button" data-settings aria-label="Настройки"></button>
       <nav class="views" data-views aria-label="Вид сайта"></nav>
-      <div class="ages" data-ages role="group" aria-label="Возраст ребёнка"></div>
       <p class="tally" id="tally" aria-live="polite"></p>
       <a class="go wide" id="index-go" href="#/">Продолжить</a>
       <label class="search">
@@ -64,13 +65,12 @@
       </div>
     </div>
     <div class="index-body" id="index-body"></div>
-    <div class="index-foot">
+    <div class="index-foot" data-ru>
       <a href="../index.html#/rasskazchiku/film">Памятка рассказчику</a>
     </div>
   </aside>
 
   <main id="main" tabindex="-1">
-    <div class="ages ages-top" data-ages role="group" aria-label="Возраст ребёнка"></div>
     <div id="map" class="map film"><p class="wait" role="status">Открываем дорогу…</p></div>
     <article id="story" class="story" hidden></article>
   </main>

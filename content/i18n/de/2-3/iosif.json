@@ -1,0 +1,21 @@
+{
+  "id": "iosif",
+  "title": "Josef und seine Brüder",
+  "ref": "1. Mose 37–45",
+  "testament": "ot",
+  "summary": "Die Brüder sind gemein zu Josef, aber Gott ist bei ihm. Josef wird groß, verzeiht den Brüdern und umarmt sie ganz fest.",
+  "pages": [
+    { "text": "Das ist Josef. Papa hat ihm einen neuen Mantel geschenkt. Schau mal, so schöne bunte Streifen!", "image": "iosif-1", "panel": 1 },
+    { "text": "Aber die Brüder gucken böse. Sie sind wütend auf Josef.", "image": "iosif-1", "panel": 1 },
+    { "text": "Die Brüder sind gemein zu Josef. Er muss weit weg von Papa. Josef ist traurig. Aber Gott ist bei Josef!", "image": "iosif-1", "panel": 5 },
+    { "text": "Josef ist jetzt groß. Er sammelt Korn. So viel Korn, ganze Berge! Gott hilft ihm. Gott ist bei Josef!", "image": "iosif-4", "panel": 1 },
+    { "text": "Wer kommt denn da? Die Brüder! Sie brauchen Brot. Josef macht ihre Säcke ganz voll.", "image": "iosif-4", "panel": 1 },
+    { "text": "Josef weint. Er sagt: „Ich bin es, Josef! Ich bin euer Bruder!“", "image": "iosif-4", "panel": 4 },
+    { "text": "Josef verzeiht seinen Brüdern. Er umarmt sie ganz, ganz fest! Gott ist bei Josef!", "image": "iosif-4", "panel": 5 },
+    { "text": "Die Brüder sagen zu Papa: „Josef lebt!“ Da freut sich Papa! Ochsen ziehen einen Wagen. Muh!", "image": "iosif-4", "panel": 6 }
+  ],
+  "thought": "Gott ist bei uns, auch wenn wir traurig sind.",
+  "show": ["Wo ist der schöne Mantel mit den Streifen?", "Wo sind die Kamele?", "Wer umarmt sich da?", "Wo sind die Ochsen mit dem Wagen?"],
+  "play": "Guckt zusammen ganz böse, so wie die Brüder. Dann sagt: „Ich verzeihe dir!“ – und umarmt euch ganz, ganz fest.",
+  "prayer": "Lieber Gott, du bist bei mir. Danke! Amen."
+}

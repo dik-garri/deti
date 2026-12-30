@@ -1,0 +1,21 @@
+{
+  "id": "david-i-goliaf",
+  "title": "David und der große Goliat",
+  "ref": "1. Samuel 17",
+  "testament": "ot",
+  "summary": "Goliat ist groß und David ist klein. Aber Gott hilft David, und Gott ist größer als alle!",
+  "pages": [
+    { "text": "Das ist David mit seinen Schafen. Mäh! Und da ist Papa mit dem Brot.", "image": "david-i-goliaf", "panel": 1 },
+    { "text": "Wer schreit denn da so laut? Das ist Goliat. Er ist riesengroß! Die Leute haben Angst.", "image": "david-i-goliaf", "panel": 2 },
+    { "text": "David sagt: „Gott hilft mir!“ Goliat ist groß. Aber Gott ist größer!", "image": "david-i-goliaf", "panel": 2 },
+    { "text": "Der König setzt David einen Helm auf. Oh, der passt nicht! David zieht alles wieder aus.", "image": "david-i-goliaf", "panel": 3 },
+    { "text": "Hier ist ein Bach. Plitsch, platsch! David sucht sich kleine Steine aus. Sind die schön glatt!", "image": "david-i-goliaf", "panel": 4 },
+    { "text": "Goliat kommt: stapf, stapf! Und David rennt auf ihn zu. Goliat ist groß. Aber Gott ist größer!", "image": "david-i-goliaf", "panel": 5 },
+    { "text": "Da fliegt ein kleiner Stein. Bums! Goliat fällt um und schreit nicht mehr.", "image": "david-i-goliaf", "panel": 6 },
+    { "text": "„Hurra!“, rufen die Leute. Und David freut sich auch. Der große Gott hat dem kleinen David geholfen!", "image": "david-i-goliaf", "panel": 6 }
+  ],
+  "thought": "Gott ist größer als alle, und er hilft uns.",
+  "show": ["Wo sind die Schafe?", "Wer ist groß und wer ist klein?", "Wo sind Davids Steine?", "Wo rennt David?"],
+  "play": "Sagt: „Goliat ist groß“, und stellt euch zusammen auf die Zehenspitzen. Dann sagt ihr: „Aber Gott ist größer!“, und du hebst dein Kind ganz hoch in die Luft.",
+  "prayer": "Lieber Gott, du bist groß. Bitte hilf mir! Amen."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "moisei-v-korzinke",
+  "title": "Das Baby im Körbchen",
+  "ref": "2. Mose 2,1–10",
+  "testament": "ot",
+  "summary": "Mama versteckt das Baby in einem Körbchen am Fluss. Die Schwester passt auf, eine Prinzessin findet es, und Gott sieht das Baby.",
+  "pages": [
+    { "text": "Psst! Das Baby schläft. Seine große Schwester hält es im Arm. Gott sieht das Baby.", "image": "moisei-v-korzinke", "panel": 1 },
+    { "text": "Mama muss das Baby verstecken. Sie macht ihm ein Körbchen. Da kommt kein Wasser rein!", "image": "moisei-v-korzinke", "panel": 1 },
+    { "text": "Plitsch, platsch! Das Körbchen schwimmt. Das Baby liegt darin. Die Schwester steht im Schilf und schaut zu. Gott sieht das Baby.", "image": "moisei-v-korzinke", "panel": 2 },
+    { "text": "Eine Prinzessin kommt zum Fluss. Was ist denn das? Ein Körbchen!", "image": "moisei-v-korzinke", "panel": 3 },
+    { "text": "Die Prinzessin macht das Körbchen auf. Da liegt ja ein Baby! Es weint: „Wäh, wäh!“ Das Baby tut der Prinzessin leid.", "image": "moisei-v-korzinke", "panel": 4 },
+    { "text": "Die Schwester fragt: „Soll ich eine Frau für das Baby holen?“ Und wen holt sie? Mama!", "image": "moisei-v-korzinke", "panel": 4 },
+    { "text": "Mama nimmt das Baby in den Arm. Jetzt weint es nicht mehr. Gott passt auf das Baby auf!", "image": "moisei-v-korzinke", "panel": 5 },
+    { "text": "Das Baby ist jetzt ein kleiner Junge. Mama bringt ihn zur Prinzessin. Die Prinzessin nennt ihn Mose. Gott sieht Mose!", "image": "moisei-v-korzinke", "panel": 6 }
+  ],
+  "thought": "Gott sieht uns und sorgt für uns.",
+  "show": ["Wo ist die Schwester im Schilf?", "Wo schwimmt das Körbchen?", "Wo weint das Baby?", "Wo hat Mama das Baby im Arm?"],
+  "play": "Legt einen Teddy in einen Korb oder eine Schachtel, deckt ihn mit einem Tuch zu und schaukelt ihn: plitsch, platsch! Dann schaut dein Kind nach, findet den Teddy und drückt ihn ganz fest.",
+  "prayer": "Lieber Gott, danke, dass du mich siehst. Amen."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "noi",
+  "title": "Noah und die große Arche",
+  "ref": "1. Mose 6–9",
+  "testament": "ot",
+  "summary": "Noah baut eine große Arche. Die Tiere kommen, immer zwei und zwei. Es regnet und regnet, und Gott passt auf sie auf.",
+  "pages": [
+    { "text": "Das ist Noah. Noah hört auf Gott. Gott sagt: „Noah, bau ein riesiges Schiff – die Arche!“", "image": "noi-1", "panel": 1 },
+    { "text": "Poch, poch, poch! Noah baut die Arche. So groß ist sie!", "image": "noi-1", "panel": 2 },
+    { "text": "Da kommen die Tiere zu Noah. Zwei Kamele. Zwei Schafe – mäh! Und zwei Schildkröten.", "image": "noi-1", "panel": 3 },
+    { "text": "Noah und seine ganze Familie sind in der Arche. Gott selbst macht die Tür zu. Gott passt auf Noah auf.", "image": "noi-1", "panel": 4 },
+    { "text": "Tropf, tropf, tropf! Es regnet und regnet. Überall ist Wasser, und die Arche schwimmt. Gott passt auf Noah auf.", "image": "noi-1", "panel": 5 },
+    { "text": "Es regnet nicht mehr. Eine weiße Taube fliegt zu Noah. Was bringt sie mit? Ein grünes Blatt!", "image": "noi-2", "panel": 3 },
+    { "text": "Die Erde ist trocken. Komm heraus, Noah! Kommt heraus, ihr Tiere! Gott passt auf Noah auf. Und auf die Tiere auch!", "image": "noi-2", "panel": 4 },
+    { "text": "Schau mal, ein Regenbogen! Gott sagt: „Nie wieder kommt so viel Wasser über die ganze Erde.“ Und Gott denkt immer daran!", "image": "noi-2", "panel": 6 }
+  ],
+  "thought": "Gott passt auf uns auf und vergisst uns nie.",
+  "show": ["Wo sind die zwei Schildkröten?", "Wo ist die Taube mit dem grünen Blatt?", "Wo ist der Elefant?", "Wo ist der Regenbogen?"],
+  "play": "Klopft zusammen mit den Fingern auf den Tisch: tropf, tropf, tropf – erst leise, dann lauter, dann wieder leise. Der Regen hört auf: Hebt die Arme über den Kopf und macht einen großen Regenbogen.",
+  "prayer": "Lieber Gott, du passt auf uns auf. Danke! Amen."
+}

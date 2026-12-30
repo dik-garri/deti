@@ -1,0 +1,21 @@
+{
+  "id": "sotvorenie-mira",
+  "title": "Gott hat alles gemacht!",
+  "ref": "1. Mose 1,1–2,3",
+  "testament": "ot",
+  "summary": "Gott macht das Licht, die Erde, die Sonne, die Fische, die Vögel, die Tiere und die Menschen. Und alles ist sehr gut!",
+  "pages": [
+    { "text": "Es ist ganz, ganz dunkel. Gott sagt: „Es soll Licht werden!“ Und es wird hell!", "image": "sotvorenie-mira", "panel": 1 },
+    { "text": "Gott sagt es, und da ist das Meer. Und da ist das Land. Blumen und Bäume wachsen. Und Gott sieht: Es ist gut!", "image": "sotvorenie-mira", "panel": 2 },
+    { "text": "Gott macht die Sonne. Sie scheint am Tag. In der Nacht leuchten Mond und Sterne. Und Gott sieht: Es ist gut!", "image": "sotvorenie-mira", "panel": 3 },
+    { "text": "Gott macht die Fische und den großen Wal. Platsch! Und die Vögel. Piep, piep! Und Gott sieht: Es ist gut!", "image": "sotvorenie-mira", "panel": 4 },
+    { "text": "Gott macht die Tiere. Da ist ein Löwe. Da sind Schafe. Mäh! Und wer krabbelt da? Eine Schildkröte!", "image": "sotvorenie-mira", "panel": 5 },
+    { "text": "Gott macht auch die Menschen. Schau, die ersten Menschen! Sie lächeln.", "image": "sotvorenie-mira", "panel": 5 },
+    { "text": "Gott hat alles gemacht. Jetzt schaut er es sich an. Und Gott sieht: Es ist sehr gut!", "image": "sotvorenie-mira", "panel": 6 },
+    { "text": "Alles ist fertig. Gott ruht sich aus. Es ist ganz still. Der Löwe schläft. Und das Schaf schläft auch.", "image": "sotvorenie-mira", "panel": 6 }
+  ],
+  "thought": "Gott hat alles gemacht – und dich auch!",
+  "show": ["Wo ist die Sonne, und wo ist der Mond?", "Wo ist der große Wal?", "Wo ist die Schildkröte?", "Wer schläft da im Gras?"],
+  "play": "Geht zusammen ans Fenster und zeigt, was ihr seht: den Himmel, einen Baum, einen Vogel. Klatscht jedes Mal in die Hände und sagt: „Das ist gut!“",
+  "prayer": "Lieber Gott, danke für die Sonne und für mich! Amen."
+}

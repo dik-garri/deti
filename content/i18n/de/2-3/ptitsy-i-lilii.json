@@ -1,0 +1,20 @@
+{
+  "id": "ptitsy-i-lilii",
+  "title": "Die Vögel und die Blumen",
+  "ref": "Matthäus 6,25–34",
+  "testament": "nt",
+  "summary": "Wer füttert die Vögel? Wer zieht die Blumen so schön an? Jesus sagt: Gott! Und er sorgt auch für uns.",
+  "pages": [
+    { "text": "Das ist Jesus. Er sitzt auf einem Berg und erzählt von Gott. Alle hören zu, auch die Kinder.", "image": "ptitsy-i-lilii", "panel": 1 },
+    { "text": "Jesus sagt: „Schaut mal, die Vögel!“ Piep, piep! Sie picken Körner. Wer füttert die Vögel? Gott!", "image": "ptitsy-i-lilii", "panel": 2 },
+    { "text": "Die Vögel sitzen auf dem Ast. Und unten steht ein Junge. Wer gibt dem Jungen zu essen? Auch Gott!", "image": "ptitsy-i-lilii", "panel": 3 },
+    { "text": "Jesus sagt: „Schaut mal, die Blumen!“ Rot, gelb und weiß! Wer zieht die Blumen so schön an? Gott!", "image": "ptitsy-i-lilii", "panel": 4 },
+    { "text": "Das ist ein König. Seine Kleider sind schön. Aber die Blume ist noch schöner! Wer zieht sie so schön an? Gott!", "image": "ptitsy-i-lilii", "panel": 5 },
+    { "text": "Jesus sagt: „Gott füttert die Vögel. Gott zieht die Blumen so schön an. Und euch hat er noch viel lieber!“", "image": "ptitsy-i-lilii", "panel": 6 },
+    { "text": "Die Vögel fliegen, die Blumen blühen. Und wer sorgt für dich? Gott!", "image": "ptitsy-i-lilii", "panel": 6 }
+  ],
+  "thought": "Gott sorgt für die Vögel und für dich.",
+  "show": ["Wo picken die Vögel Körner?", "Wo streckt der Junge die Arme hoch?", "Wo ist eine rote Blume?", "Zeig mal die Krone vom König!"],
+  "play": "Flattert mit den Armen wie die Vögel. Dann hockt euch hin und pickt mit dem Finger Körner aus der Hand. Frag: „Wer füttert die Vögel?“ Und dein Kind ruft: „Gott!“",
+  "prayer": "Lieber Gott, danke, dass du für mich sorgst. Amen."
+}

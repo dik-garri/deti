@@ -1,0 +1,21 @@
+{
+  "id": "samuil-slyshit-boga",
+  "title": "Samuel, Samuel!",
+  "ref": "1. Samuel 3",
+  "testament": "ot",
+  "summary": "Mitten in der Nacht ruft jemand den kleinen Samuel. Wer ist das? Das ist Gott!",
+  "pages": [
+    { "text": "Es ist Nacht. Ein Licht brennt. Der kleine Samuel schläft in Gottes Haus. Psst!", "image": "samuil-slyshit-boga", "panel": 1 },
+    { "text": "„Samuel, Samuel!“ Oh, wer ruft denn da?", "image": "samuil-slyshit-boga", "panel": 1 },
+    { "text": "Samuel läuft zum alten Eli: „Hast du mich gerufen?“ Eli sagt: „Nein, das war ich nicht. Geh wieder schlafen.“", "image": "samuil-slyshit-boga", "panel": 2 },
+    { "text": "„Samuel, Samuel!“ Wieder läuft Samuel zu Eli. Und dann noch einmal! Da sagt Eli: „Gott ruft dich.“", "image": "samuil-slyshit-boga", "panel": 3 },
+    { "text": "„Samuel, Samuel!“ Diesmal läuft Samuel nicht zu Eli. Er sagt: „Sprich, Herr! Ich höre dir zu.“", "image": "samuil-slyshit-boga", "panel": 4 },
+    { "text": "Gott spricht. Samuel sitzt ganz still da. Er hört Gott zu.", "image": "samuil-slyshit-boga", "panel": 4 },
+    { "text": "Der Morgen ist da! Der Himmel ist rosa. Samuel macht die große Tür auf.", "image": "samuil-slyshit-boga", "panel": 5 },
+    { "text": "Samuel erzählt Eli alles. Samuel wird größer und größer. Und Gott ist immer bei ihm.", "image": "samuil-slyshit-boga", "panel": 6 }
+  ],
+  "thought": "Gott weiß, wie du heißt.",
+  "show": ["Wo brennt das Licht?", "Wohin läuft Samuel?", "Wer hat einen weißen Bart?", "Wo ist die große Tür?"],
+  "play": "Dein Kind legt sich hin und macht die Augen zu wie Samuel. Ruf es zweimal leise beim Namen. Dann springt es auf, läuft zu dir und ihr nehmt euch in den Arm.",
+  "prayer": "Lieber Gott, ich möchte dir zuhören. Amen."
+}

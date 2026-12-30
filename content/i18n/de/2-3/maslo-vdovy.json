@@ -1,0 +1,25 @@
+{
+  "id": "maslo-vdovy",
+  "title": "Der kleine Krug mit Öl",
+  "ref": "2. Könige 4,1–7",
+  "testament": "ot",
+  "summary": "Die Mama hat nur einen kleinen Krug mit Öl. Aber Gott hilft, und das Öl fließt und fließt!",
+  "pages": [
+    { "text": "Die Mama weint. Sie ist traurig. Der Mann da heißt Elisa. Er hat Gott lieb. Er hört der Mama zu.", "image": "maslo-vdovy", "panel": 1 },
+    { "text": "Was hat die Mama noch? Nur einen kleinen Krug mit Öl. Elisa sagt: „Hol dir leere Krüge von den Nachbarn. Ganz viele!“", "image": "maslo-vdovy", "panel": 2 },
+    { "text": "Da sind die Nachbarn. Sie geben der Mama Krüge. Große Krüge, kleine Krüge. Und alle sind leer!", "image": "maslo-vdovy", "panel": 3 },
+    { "text": "Die Mama ist zu Hause. Sie gießt gelbes Öl in einen großen Krug. Gluck, gluck, gluck! Das Öl fließt und fließt!", "image": "maslo-vdovy", "panel": 4 },
+    { "text": "Die Jungen bringen noch einen Krug. Gluck, gluck, gluck! Das Öl fließt und fließt! Gott hilft der Mama.", "image": "maslo-vdovy", "panel": 4 },
+    { "text": "Oh, so viel Öl! „Mama, es ist kein Krug mehr da!“ Tropf! Jetzt fließt kein Öl mehr.", "image": "maslo-vdovy", "panel": 5 },
+    { "text": "Die Mama läuft schnell zu Elisa. Sie will ihm alles erzählen. Sie weint nicht mehr. Gott hat ihr geholfen!", "image": "maslo-vdovy", "panel": 6 }
+  ],
+  "thought": "Gott sieht, wenn wir traurig sind, und hilft uns.",
+  "show": [
+    "Wo weint die Mama?",
+    "Wo hält die Mama den kleinen Krug?",
+    "Wo fließt das Öl?",
+    "Wo ist der Junge im blauen Hemd?"
+  ],
+  "play": "Stellt ein paar leere Becher nebeneinander. Nehmt einen leeren Krug und tut so, als ob ihr Öl eingießt. Sagt bei jedem Becher zusammen: „Gluck, gluck, gluck!“ Und beim letzten: „Tropf!“",
+  "prayer": "Lieber Gott, du hilfst uns. Danke! Amen."
+}

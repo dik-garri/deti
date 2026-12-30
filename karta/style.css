@@ -28,7 +28,7 @@ symbol { overflow: visible; }
 .bar-back { display: none; align-items: center; gap: 4px; min-height: 44px; padding-right: 10px; font: 700 22px/1 var(--label); text-decoration: none; min-width: 0; }
 .bar-back span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-bottom: 2px; }
 .bar-tools { margin-left: auto; display: flex; gap: 8px; flex: none; }
-.bar svg, .search svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.bar svg, .search svg, .gear svg { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
 .tool, .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; min-height: 44px; padding: 0 12px; background: #fff; border: 2px solid var(--ink); border-radius: 12px; font: 700 20px/1 var(--label); }
 .go { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 12px; background: var(--deep); color: #fff; font: 700 20px/1 var(--label); text-decoration: none; }
 .views { display: inline-flex; flex: none; border: 2px solid var(--ink); border-radius: 12px; overflow: hidden; background: #fff; }
@@ -36,18 +36,29 @@ symbol { overflow: visible; }
 .views [aria-current] { background: var(--ink); color: #fff; }
 .views a:focus-visible { outline-offset: -4px; box-shadow: none; }
 .index .views { display: none; grid-column: 1 / -1; }
-.ages { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; }
-.ages button { flex: 1; min-height: 44px; padding: 0 8px; background: #fff; border: 2px solid var(--line); border-radius: 12px; font: 700 20px/1 var(--label); }
-.ages [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-.ages-label { font: 700 20px/1 var(--label); margin-right: 4px; }
-.ages-top { max-width: 460px; margin: 0 auto; padding: 8px 12px; }
-.on-story .ages-top { display: none; }
+/* Настройки: язык, возраст, сброс (assets/view.js) */
+.gear { padding: 0; width: 44px; }
+.index .gear { display: none; }
+.settings { position: fixed; inset: 0 0 auto auto; margin: 8px 8px 0 auto; width: min(400px, calc(100vw - 16px)); max-height: calc(100dvh - 16px); overflow-y: auto; padding: 14px 18px 20px; color: var(--ink); background: var(--paper); border: 3px solid var(--ink); border-radius: 20px; }
+.settings::backdrop { background: rgba(40, 18, 28, .45); }
+.set-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.settings h2 { margin: 0; font: 700 32px/1 var(--label); }
+.settings h3 { margin: 0 0 8px; font: 700 22px/1 var(--label); }
+.set { margin-top: 20px; }
+.choice, .row { display: flex; gap: 8px; }
+.choice button { flex: 1; min-height: 52px; padding: 0 8px; color: var(--ink); background: var(--paper); border: 2px solid var(--line); border-radius: 12px; font: 700 23px/1 var(--label); }
+.choice [aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.settings button:disabled { opacity: .45; cursor: default; }
+.settings .hint { margin: 8px 0 0; color: var(--soft); font-size: 15px; line-height: 1.4; }
+.reset p { margin: 0 0 12px; }
+.reset .btn { min-height: 48px; }
+.settings .danger { background: var(--deep); border-color: var(--deep); color: #fff; }
 .size { display: none; gap: 6px; }
 .on-story .size { display: flex; }
 .on-story .bar-back { display: inline-flex; }
 .on-story .bar-brand, .on-story .bar .go, .on-story #open-index, .on-story .strip { display: none; }
-/* Телефон: на карте название уступает место переключателю, в истории остаётся только другой вид */
-@media (max-width: 560px) { .bar-brand, .on-story .bar .views [aria-current] { display: none; } }
+/* Телефон: название в две строки, рядом с ним кнопки */
+@media (max-width: 560px) { .bar-brand { white-space: normal; text-wrap: balance; font-size: 21px; line-height: .95; } }
 @media (max-width: 420px) { .bar #open-index span { display: none; } .bar #open-index { padding: 0; } }
 
 /* ── Карта ── */
@@ -151,7 +162,8 @@ symbol { overflow: visible; }
   body:not(.on-story) { padding-left: 308px; }
   body:not(.on-story) .bar, body:not(.on-story) .strip { display: none; }
   body:not(.on-story) .index { position: fixed; left: 0; top: 0; bottom: 0; width: 308px; z-index: 10; display: flex; border-right: 3px solid var(--ink); }
-  .index-close, .ages-top { display: none; }
+  .index-close { display: none; }
+  .index .gear { display: inline-flex; } body:not(.on-story) .settings { inset: 0 auto auto 0; margin: 8px 0 0 8px; }
   .index .views { display: flex; }
   .map { margin-bottom: 0; }
 }

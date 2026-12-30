@@ -1,0 +1,20 @@
+{
+  "id": "iisus-i-deti",
+  "title": "Jesus umarmt die Kinder",
+  "ref": "Markus 10,13–16",
+  "testament": "nt",
+  "summary": "Die Kinder dürfen nicht zu Jesus. Aber Jesus ruft sie zu sich und nimmt jedes in den Arm.",
+  "pages": [
+    { "text": "Das ist Jesus. Er sitzt auf einem Stein und erzählt von Gott. Alle hören zu.", "image": "iisus-i-deti", "panel": 1 },
+    { "text": "Tapp, tapp, tapp! Mama und Papa bringen die Kinder zu Jesus. Das Baby schläft in Mamas Arm.", "image": "iisus-i-deti", "panel": 2 },
+    { "text": "Aber die Freunde von Jesus sagen: „Nein, ihr dürft nicht!“ Die Kinder sind traurig. Dürfen sie zu Jesus? Nein?", "image": "iisus-i-deti", "panel": 3 },
+    { "text": "Jesus sieht das. Er sagt: „Lasst die Kinder zu mir kommen!“ Dürfen sie zu Jesus? Ja, sie dürfen!", "image": "iisus-i-deti", "panel": 4 },
+    { "text": "Die Kinder laufen los und lachen! Jesus streckt die Arme aus. Dürfen sie zu Jesus? Ja, sie dürfen!", "image": "iisus-i-deti", "panel": 5 },
+    { "text": "Jesus nimmt das Mädchen in den Arm. Und den Jungen. Und das Baby auch!", "image": "iisus-i-deti", "panel": 6 },
+    { "text": "Jesus legt seine Hände auf die Kinder. Er sagt ihnen liebe Worte. Darfst du auch zu Jesus? Ja, du darfst!", "image": "iisus-i-deti", "panel": 6 }
+  ],
+  "thought": "Jesus hat Kinder lieb und ruft sie zu sich.",
+  "show": ["Wo schläft das Baby in Mamas Arm?", "Wo sind die Kinder traurig?", "Wo laufen die Kinder zu Jesus?", "Wo nimmt Jesus die Kinder in den Arm?"],
+  "play": "Geh ein paar Schritte weg, hock dich hin und breite die Arme aus. Dein Kind fragt: „Darf ich?“ Du rufst: „Ja, du darfst!“ Dann kommt es angelaufen, und du drückst es ganz fest.",
+  "prayer": "Jesus, danke, dass du mich lieb hast! Amen."
+}

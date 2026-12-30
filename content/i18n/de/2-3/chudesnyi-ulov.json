@@ -1,0 +1,21 @@
+{
+  "id": "chudesnyi-ulov",
+  "title": "So viele Fische!",
+  "ref": "Lukas 5,1–11",
+  "testament": "nt",
+  "summary": "Die ganze Nacht kein einziger Fisch! Dann sagt Jesus: „Werft das Netz aus!“ Und das Netz wird voll.",
+  "pages": [
+    { "text": "Die Fischer waschen ihre Netze. Sie haben die ganze Nacht gefischt. Und kein einziger Fisch!", "image": "chudesnyi-ulov", "panel": 1 },
+    { "text": "Jesus sitzt bei Simon im Boot. Er erzählt den Leuten von Gott. Alle hören zu.", "image": "chudesnyi-ulov", "panel": 2 },
+    { "text": "Dann sagt Jesus: „Simon, fahr raus aufs tiefe Wasser! Fang Fische!“", "image": "chudesnyi-ulov", "panel": 2 },
+    { "text": "Simon sagt: „Wir haben die ganze Nacht gefischt. Und kein einziger Fisch! Aber ich höre auf dich.“", "image": "chudesnyi-ulov", "panel": 3 },
+    { "text": "Platsch! Das Netz ist im Wasser. Wieder kein einziger Fisch?", "image": "chudesnyi-ulov", "panel": 3 },
+    { "text": "Doch! Da sind Fische! So viele Fische! Uff, ist das Netz schwer! Simon winkt seinen Freunden: „Helft uns!“", "image": "chudesnyi-ulov", "panel": 4 },
+    { "text": "Das ganze Boot ist voller Fische! Simon kniet vor Jesus. Jesus sagt zu ihm: „Hab keine Angst!“", "image": "chudesnyi-ulov", "panel": 5 },
+    { "text": "Die Boote bleiben am Ufer. Simon und seine Freunde gehen mit Jesus mit.", "image": "chudesnyi-ulov", "panel": 6 }
+  ],
+  "thought": "Jesus kann alles!",
+  "show": ["Wo ist das Netz mit den vielen Fischen?", "Wer winkt da?", "Zeig mal ein Ruder!", "Wo ist Jesus?"],
+  "play": "Ein Handtuch ist euer Netz. Werft es zusammen aus: platsch! Legt Spielsachen hinein und zieht zu zweit: Uff, ist das Netz schwer!",
+  "prayer": "Jesus, ich will auf dich hören. Amen."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "psalom-pastyr",
+  "title": "Der Hirte und das Schäfchen",
+  "ref": "Psalm 23",
+  "testament": "ot",
+  "summary": "Der Hirte ist immer bei seinem Schäfchen. Und David singt: „Gott ist mein Hirte. Gott ist bei mir!“",
+  "pages": [
+    { "text": "Das ist David. Er ist ein Hirte. David spielt auf der Harfe und singt. Die Schafe fressen Gras.", "image": "psalom-pastyr", "panel": 1 },
+    { "text": "David trägt ein Schäfchen auf den Schultern. Mäh! Dem Schäfchen geht es gut: Der Hirte ist bei ihm!", "image": "psalom-pastyr", "panel": 2 },
+    { "text": "Hier ist Wasser. Die Schafe trinken. Und ein Schäfchen ruht sich aus. Der Hirte ist bei ihm!", "image": "psalom-pastyr", "panel": 3 },
+    { "text": "Oh, sind die Felsen groß! Hat das Schäfchen Angst? Nein, der Hirte ist bei ihm!", "image": "psalom-pastyr", "panel": 4 },
+    { "text": "Auch David hat keine Angst. Er singt: „Gott ist mein Hirte. Gott ist bei mir!“", "image": "psalom-pastyr", "panel": 4 },
+    { "text": "Gott gibt David Brot. Und so viel Wasser! Der Becher läuft über. David freut sich: „Gott ist bei mir!“", "image": "psalom-pastyr", "panel": 5 },
+    { "text": "Und das ist Jesus. Er hat ein Schäfchen im Arm. Jesus ist der gute Hirte. Er hat auch dich lieb!", "image": "psalom-pastyr", "panel": 6 }
+  ],
+  "thought": "Gott ist immer bei uns und sorgt für uns.",
+  "show": ["Wo trägt David ein Schäfchen auf den Schultern?", "Wo trinken die Schafe Wasser?", "Wo ist das Brot?", "Wen hat Jesus im Arm?"],
+  "play": "Dein Kind ist das Schäfchen und du bist der Hirte. Geht Hand in Hand durchs Zimmer. Dann nimm dein Kind in den Arm und sag: „Gott ist bei dir!“",
+  "prayer": "Lieber Gott, danke, dass du bei mir bist. Amen."
+}

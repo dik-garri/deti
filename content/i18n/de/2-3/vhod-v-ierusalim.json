@@ -1,0 +1,19 @@
+{
+  "id": "vhod-v-ierusalim",
+  "title": "Jesus reitet auf einem Esel",
+  "ref": "Matthäus 21,1–11",
+  "testament": "nt",
+  "summary": "Klipp, klapp! Jesus reitet auf einem Esel. Die Leute winken mit Zweigen und jubeln: „Hosianna!“",
+  "pages": [
+    { "text": "Das ist Jesus. Er geht in die große Stadt. Jesus sagt zu seinen Freunden: „Holt mir einen kleinen Esel!“", "image": "vhod-v-ierusalim", "panel": 1 },
+    { "text": "Die Freunde gehen los. Da ist er ja, der kleine Esel! Und seine Mama ist auch da.", "image": "vhod-v-ierusalim", "panel": 2 },
+    { "text": "Die Freunde legen dem Esel ihre Mäntel auf den Rücken. Schön weich! Jesus setzt sich drauf.", "image": "vhod-v-ierusalim", "panel": 3 },
+    { "text": "Klipp, klapp, klipp, klapp! Jesus kommt! Die Leute legen Kleider und grüne Zweige auf den Weg.", "image": "vhod-v-ierusalim", "panel": 4 },
+    { "text": "Klipp, klapp, klipp, klapp! Jesus kommt! Alle freuen sich und winken mit Zweigen. Sie rufen: „Hosianna! Hosianna!“", "image": "vhod-v-ierusalim", "panel": 5 },
+    { "text": "Klipp, klapp, klipp, klapp! Da ist die Stadt. Die Leute fragen: „Wer ist das?“ Das ist Jesus! Er ist unser guter König. Hosianna!", "image": "vhod-v-ierusalim", "panel": 6 }
+  ],
+  "thought": "Jesus ist unser guter König.",
+  "show": ["Wo ist der kleine Esel mit seiner Mama?", "Wo reitet Jesus auf dem Esel?", "Wo sind die grünen Zweige?", "Wer schaut aus dem Fenster?"],
+  "play": "Nimm dein Kind auf den Schoß und lass es reiten wie auf dem Esel: „Klipp, klapp, klipp, klapp!“ Dann hebt ihr die Arme, winkt wie mit Zweigen und ruft zusammen: „Hosianna!“",
+  "prayer": "Jesus, du bist unser guter König! Hosianna! Amen."
+}

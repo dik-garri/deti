@@ -1,0 +1,20 @@
+{
+  "id": "pyat-hlebov",
+  "title": "Fünf Brote und zwei Fische",
+  "ref": "Johannes 6,1–14",
+  "testament": "nt",
+  "summary": "Ein Junge hat fünf Brote und zwei Fische. Aber da sind so viele Leute! Jesus macht alle satt.",
+  "pages": [
+    { "text": "Das ist Jesus. Er sitzt auf einem Berg. Viele Leute kommen zu ihm. So viele!", "image": "pyat-hlebov", "panel": 1 },
+    { "text": "Jesus will allen zu essen geben. Aber wo gibt es so viel Brot?", "image": "pyat-hlebov", "panel": 2 },
+    { "text": "Da ist ein Junge mit einem Korb. Er hat fünf Brote und zwei Fische. Reicht das für alle?", "image": "pyat-hlebov", "panel": 3 },
+    { "text": "Die Leute sitzen im Gras. Jesus nimmt die Brote und dankt Gott. Reicht das für alle?", "image": "pyat-hlebov", "panel": 4 },
+    { "text": "Hier ist Brot, hier ist Fisch! Nehmt noch mehr! Es reicht für alle!", "image": "pyat-hlebov", "panel": 5 },
+    { "text": "Mmh, lecker! Der Junge isst auch mit. Alle essen, und alle freuen sich.", "image": "pyat-hlebov", "panel": 5 },
+    { "text": "Alle sind satt, und es ist noch viel übrig. Schau mal, die vollen Körbe! Jesus hat allen zu essen gegeben.", "image": "pyat-hlebov", "panel": 6 }
+  ],
+  "thought": "Jesus sorgt für uns.",
+  "show": ["Wo hat der Junge die Fische?", "Wo hält Jesus das Brot?", "Wer isst da Brot?", "Wo sind die großen Körbe?"],
+  "play": "Nehmt ein Stück Brot und sagt zusammen: „Danke, lieber Gott!“ Dann brecht es durch und teilt: „Das ist für dich, und das ist für mich!“",
+  "prayer": "Jesus, danke für das Brot! Amen."
+}

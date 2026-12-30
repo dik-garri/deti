@@ -1,0 +1,26 @@
+{
+  "id": "zakhei",
+  "title": "Zachäus auf dem Baum",
+  "ref": "Lukas 19,1–10",
+  "testament": "nt",
+  "summary": "Der kleine Zachäus klettert auf einen Baum, denn er will Jesus sehen. Und Jesus sieht ihn und ruft ihn!",
+  "pages": [
+    { "text": "Das ist Zachäus. Er ist klein. Zachäus will Jesus sehen.", "image": "zakhei", "panel": 1 },
+    { "text": "Oh, so viele Leute! Wo ist Jesus? Zachäus kann ihn nicht sehen!", "image": "zakhei", "panel": 1 },
+    { "text": "Zachäus rennt los: tapp, tapp, tapp! Da steht ein großer Baum.", "image": "zakhei", "panel": 2 },
+    { "text": "Zachäus klettert auf den Baum. So hoch! Wo ist Jesus? Da ist er! Er kommt!", "image": "zakhei", "panel": 3 },
+    { "text": "Jesus kommt zum Baum. Er schaut nach oben und sieht Zachäus.", "image": "zakhei", "panel": 4 },
+    { "text": "Jesus ruft: „Zachäus! Komm schnell runter! Ich komme zu dir nach Hause!“", "image": "zakhei", "panel": 4 },
+    { "text": "Schnell klettert Zachäus runter. Wie er sich freut! Wo ist Jesus? Da ist er, ganz nah!", "image": "zakhei", "panel": 5 },
+    { "text": "Jesus ist bei Zachäus zu Besuch. Zachäus sagt: „Ich will teilen!“ Da freut sich Jesus.", "image": "zakhei", "panel": 6 }
+  ],
+  "thought": "Jesus sieht dich und hat dich lieb.",
+  "show": [
+    "Wo ist der große Baum?",
+    "Wo sitzt Zachäus auf dem Ast?",
+    "Wo hebt Jesus die Hand?",
+    "Wo ist der Beutel von Zachäus?"
+  ],
+  "play": "Heb dein Kind hoch in die Luft, so hoch wie Zachäus auf dem Baum. Dann ruf es beim Namen: „Komm schnell runter!“ Setz es wieder ab und drück es ganz fest.",
+  "prayer": "Jesus, danke, dass du mich siehst und mich lieb hast. Amen."
+}

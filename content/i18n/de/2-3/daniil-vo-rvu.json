@@ -1,0 +1,21 @@
+{
+  "id": "daniil-vo-rvu",
+  "title": "Daniel und die stillen Löwen",
+  "ref": "Daniel 6",
+  "testament": "ot",
+  "summary": "Daniel redet jeden Tag mit Gott. Und sogar in der Löwengrube ist Gott da!",
+  "pages": [
+    { "text": "Das ist Daniel. Er hat einen weißen Bart. Und das ist der König.", "image": "daniil-vo-rvu", "panel": 1 },
+    { "text": "Daniel kniet am Fenster. Er redet mit Gott. Gott ist da!", "image": "daniil-vo-rvu", "panel": 3 },
+    { "text": "Wer guckt denn da? Keiner darf mehr zu Gott beten! Aber Daniel betet weiter.", "image": "daniil-vo-rvu", "panel": 3 },
+    { "text": "Daniel muss in ein tiefes Loch, zu den Löwen. Ein Stein kommt obendrauf. Der König ist traurig. Aber Gott ist da!", "image": "daniil-vo-rvu", "panel": 4 },
+    { "text": "So große Löwen! Aber Gott hat einen Engel geschickt. Der Engel hält den Löwen das Maul zu.", "image": "daniil-vo-rvu", "panel": 5 },
+    { "text": "Psst, ganz still! Die Löwen beißen Daniel nicht. Sie liegen da wie große Katzen. Gott ist da!", "image": "daniil-vo-rvu", "panel": 5 },
+    { "text": "Es ist Morgen! Der König ruft: „Daniel!“ Und Daniel antwortet: „Die Löwen haben mir nichts getan. Gott hat mir geholfen!“", "image": "daniil-vo-rvu", "panel": 6 },
+    { "text": "Hau ruck! Die Männer ziehen Daniel nach oben. Wie der König sich freut! Gott ist da!", "image": "daniil-vo-rvu", "panel": 6 }
+  ],
+  "thought": "Gott ist immer da und hört uns.",
+  "show": ["Wo ist Daniels weißer Bart?", "Wo ist der große Stein?", "Wo schlafen die Löwen?", "Wo ist der Engel?"],
+  "play": "Brüllt zusammen wie die Löwen: roaaar! Dann haltet euch die Hand vor den Mund – jetzt sind die Löwen still. Und flüstert euch zu: „Gott ist da!“",
+  "prayer": "Lieber Gott, danke, dass du da bist. Amen."
+}

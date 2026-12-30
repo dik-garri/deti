@@ -1,0 +1,20 @@
+{
+  "id": "iisus-v-hrame",
+  "title": "Wo ist Jesus?",
+  "ref": "Lukas 2,41–52",
+  "testament": "nt",
+  "summary": "Maria und Josef suchen den Jungen Jesus. Sie finden ihn im Tempel, in Gottes Haus.",
+  "pages": [
+    { "text": "Das ist der Junge Jesus. Er hat ein weißes Hemd an. Mama Maria und Josef sind bei ihm. Sie gehen zu einem Fest!", "image": "iisus-v-hrame", "panel": 1 },
+    { "text": "Das Fest ist vorbei. Alle gehen nach Hause: tapp, tapp, tapp! Aber wo ist Jesus? Er ist nicht da! Mama merkt es nicht.", "image": "iisus-v-hrame", "panel": 2 },
+    { "text": "Es ist Abend. Die Feuer brennen. Mama fragt: „Wo ist Jesus?“ Keiner weiß es.", "image": "iisus-v-hrame", "panel": 3 },
+    { "text": "Maria und Josef laufen schnell zurück. Sie suchen und suchen. Wo ist Jesus?", "image": "iisus-v-hrame", "panel": 4 },
+    { "text": "Da ist er! Gefunden! Jesus ist im Tempel, in Gottes Haus. Er sitzt da, hört zu und stellt Fragen.", "image": "iisus-v-hrame", "panel": 5 },
+    { "text": "„Wir haben dich gesucht!“, sagt Mama. „Ich bin bei meinem Vater“, sagt Jesus. Sein Vater ist Gott.", "image": "iisus-v-hrame", "panel": 5 },
+    { "text": "Und wo ist Jesus jetzt? Da ist er, zu Hause! Jesus hört auf Mama und Josef.", "image": "iisus-v-hrame", "panel": 6 }
+  ],
+  "thought": "Gott ist der Vater von Jesus und hat ihn sehr lieb.",
+  "show": ["Wo ist ein Esel?", "Wo brennt ein Feuer?", "Wo ist Jesus im Tempel?", "Zeig mal einen großen Krug!"],
+  "play": "Versteck dich hinter der Tür oder hinter dem Vorhang. Dein Kind sucht dich: „Wo ist Mama?“ Gefunden! Ruft zusammen: „Da ist sie!“ Und dann drückt euch ganz fest.",
+  "prayer": "Lieber Gott, danke für Jesus! Amen."
+}

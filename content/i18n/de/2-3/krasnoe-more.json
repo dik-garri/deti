@@ -1,0 +1,21 @@
+{
+  "id": "krasnoe-more",
+  "title": "Ein Weg durchs Meer",
+  "ref": "2. Mose 14",
+  "testament": "ot",
+  "summary": "Vor den Menschen liegt das große Meer. Wie kommen sie hinüber? Gott macht einen trockenen Weg mitten durchs Meer!",
+  "pages": [
+    { "text": "Das ist Mose. Viele Menschen gehen mit ihm. Jetzt sind sie am Meer. Platsch, macht das Wasser!", "image": "krasnoe-more", "panel": 2 },
+    { "text": "Oh, hinter ihnen kommen Pferde! Die Menschen haben Angst. Mose sagt: „Habt keine Angst! Gott hilft!“", "image": "krasnoe-more", "panel": 2 },
+    { "text": "Es ist dunkel. Aber Gottes Wolke leuchtet hell! Die Pferde kommen nicht näher. Gott hilft!", "image": "krasnoe-more", "panel": 3 },
+    { "text": "Mose hält die Hand über das Meer. Huuuh! Gott schickt einen starken Wind.", "image": "krasnoe-more", "panel": 4 },
+    { "text": "Schau mal, ein Weg mitten im Meer! Den hat Gott gemacht. Jetzt können alle losgehen!", "image": "krasnoe-more", "panel": 5 },
+    { "text": "Tapp, tapp, tapp! Der Junge geht an Mamas Hand. Hier ist Wasser und da ist Wasser. Aber die Füße bleiben trocken!", "image": "krasnoe-more", "panel": 5 },
+    { "text": "Alle sind auf der anderen Seite! Die Sonne scheint. Mose freut sich und die Kinder freuen sich. Gott hat geholfen!", "image": "krasnoe-more", "panel": 6 },
+    { "text": "Bum, bum, macht das Tamburin. Alle singen ein Lied für Gott. Danke, lieber Gott! Du hast geholfen!", "image": "krasnoe-more", "panel": 6 }
+  ],
+  "thought": "Gott ist stark, und er hilft uns.",
+  "show": ["Wo leuchtet die Wolke?", "Wo ist Moses Stock?", "Wo geht der Junge an Mamas Hand?", "Wo ist das Tamburin?"],
+  "play": "Legt zwei Reihen Kissen auf den Boden: Das ist das Meer, und dazwischen ist der Weg. Fasst euch an den Händen und geht hindurch: tapp, tapp, tapp! Auf der anderen Seite klatscht ihr und ruft: „Gott hat geholfen!“",
+  "prayer": "Lieber Gott, danke, dass du mir hilfst. Amen."
+}

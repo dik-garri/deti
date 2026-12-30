@@ -1,0 +1,20 @@
+{
+  "id": "iliya-i-vorony",
+  "title": "Krah, krah! Essen für Elia",
+  "ref": "1. Könige 17,1–7",
+  "testament": "ot",
+  "summary": "Elia wohnt am Bach. Wer bringt ihm etwas zu essen? Krah, krah! Gott schickt ihm Vögel.",
+  "pages": [
+    { "text": "Das ist Elia. Und das ist der König mit der Krone. Elia sagt zum König: „Es wird nicht regnen.“", "image": "iliya-i-vorony", "panel": 1 },
+    { "text": "Gott sagt: „Elia, geh zum Bach! Ich gebe dir zu essen.“ Elia geht los. Tapp, tapp, tapp!", "image": "iliya-i-vorony", "panel": 2 },
+    { "text": "Da ist der Bach. Elia trinkt Wasser. Aber was kann er essen?", "image": "iliya-i-vorony", "panel": 3 },
+    { "text": "Es ist Morgen. Krah, krah! Wer ist denn das? Das sind Raben! Gott hat sie geschickt.", "image": "iliya-i-vorony", "panel": 4 },
+    { "text": "Krah, krah! Was haben sie im Schnabel? Brot und Fleisch! Das ist für dich, Elia!", "image": "iliya-i-vorony", "panel": 4 },
+    { "text": "Jetzt ist es Abend. Krah, krah! Die Raben bringen wieder Essen. Elia isst und freut sich.", "image": "iliya-i-vorony", "panel": 5 },
+    { "text": "Es regnet nicht. Im Bach ist nur noch wenig Wasser. Aber Elia ist nicht allein. Gott sorgt für ihn!", "image": "iliya-i-vorony", "panel": 6 }
+  ],
+  "thought": "Gott sorgt jeden Tag für uns.",
+  "show": ["Wo ist der König mit der Krone?", "Wo trinkt Elia Wasser?", "Wo sind die Raben?", "Wo hat Elia Brot in der Hand?"],
+  "play": "Flattert mit den Armen wie die Raben und ruft zusammen: „Krah, krah!“ Dann kommt der kleine Rabe angeflogen und bringt ein Stückchen Brot. Das esst ihr zusammen auf.",
+  "prayer": "Lieber Gott, danke für unser Brot. Amen."
+}

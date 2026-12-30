@@ -1,0 +1,19 @@
+{
+  "id": "zavtrak-na-beregu",
+  "title": "Frühstück am Feuer",
+  "ref": "Johannes 21,1–17",
+  "testament": "nt",
+  "summary": "Die Freunde von Jesus fischen die ganze Nacht. Am Morgen wartet Jesus am Ufer und hat Frühstück gemacht.",
+  "pages": [
+    { "text": "Es ist Nacht. Die Freunde von Jesus wollen Fische fangen. Sie ziehen das Netz hoch. Es ist leer!", "image": "zavtrak-na-beregu", "panel": 1 },
+    { "text": "Jetzt ist es Morgen. Wer steht da am Ufer? Das ist Jesus! Er ruft: „Werft das Netz noch mal aus!“", "image": "zavtrak-na-beregu", "panel": 2 },
+    { "text": "Platsch! Oh, so viele Fische! Hau ruck, hau ruck! Ein Freund zeigt zum Ufer: „Das ist Jesus!“", "image": "zavtrak-na-beregu", "panel": 3 },
+    { "text": "Petrus springt einfach ins Wasser. Platsch, platsch, platsch! Schnell, schnell zu Jesus!", "image": "zavtrak-na-beregu", "panel": 4 },
+    { "text": "Das Feuer brennt. Es gibt Fisch und Brot. Wer hat das Frühstück gemacht? Jesus! Er ruft: „Kommt und esst!“", "image": "zavtrak-na-beregu", "panel": 5 },
+    { "text": "Jesus sitzt neben Petrus. „Petrus, hast du mich lieb?“ – „Ja! Ich hab dich lieb!“", "image": "zavtrak-na-beregu", "panel": 6 }
+  ],
+  "thought": "Jesus hat seine Freunde lieb und sorgt für sie.",
+  "show": ["Wo leuchtet die Laterne?", "Wo sind die Fische im Netz?", "Wer läuft zu Jesus?", "Wo ist das Brot?"],
+  "play": "Nehmt zusammen ein Tuch oder ein Handtuch: Das ist euer Netz. Zieht kräftig daran: „Hau ruck, hau ruck!“ Danach gebt ihr euch gegenseitig ein Stückchen Brot.",
+  "prayer": "Jesus, ich hab dich lieb! Amen."
+}

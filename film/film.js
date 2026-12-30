@@ -6,7 +6,7 @@ window.KARTA_FILM = (function () {
   var ALLLANDS = window.KARTA_LANDS, M = window.KARTA_SIZES, map, LANDS, isRead, next, onshow, look = null, wait = 0, reach = .35;
   var PAGE_MIN = 360, PAGE_MAX = 460, TINT = { sand: '#dca66c', grass: '#8ea650', mud: '#ab8a5a', stone: '#cdb898', water: '#5f97a2' };
 
-  function plural(n) { var d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'история' : d >= 2 && d <= 4 && (h < 10 || h >= 20) ? 'истории' : 'историй'; }
+  var VIEW = window.BibleView, t_ = VIEW.t; // надписи на выбранном языке
   function r1(n) { return Math.round(n * 10) / 10; }
   function lerp(a, b, t) { t = t < 0 ? 0 : t > 1 ? 1 : t; return a + (b - a) * t; }
   function rng(seed) { var a = seed * 7919 + 13; return function () { a = (a * 16807) % 2147483647; return (a & 0xfffffff) / 0x10000000; }; }
@@ -97,13 +97,13 @@ window.KARTA_FILM = (function () {
     return o + '<img src="img/' + L.key + '/hero' + m + '.webp" alt="" decoding="async" fetchpriority="high" width="' + r1(hw) + '" height="' + r1(A.hh) + '" style="left:' + r1((W - hw) / 2) + 'px;top:' + r1(A.hy) + 'px;' + mask(A.over, A.hero.fade * P.hz, A.hh) + '">';
   }
   function front(P, A) {
-    var L = A.L, t = A.hero.title, hz = P.hz, fs = Math.max(P.narrow ? 0 : 54, t[2] * hz), tw = P.narrow ? 150 : Math.max(150, L.name.length * fs * .2 + 14), tx = Math.max(tw, Math.min(P.W - 190, P.W / 2 + t[0] * (P.narrow ? 1 : P.W < 1180 ? P.W / 1180 : 1))), read = L.list.filter(function (s) { return isRead(s.id); }).length, li = L.light;
+    var L = A.L, t = A.hero.title, hz = P.hz, fs = P.narrow ? Math.min(t[2] * hz, (P.W - 16) / L.name.length / .4) : Math.max(54, t[2] * hz), tw = P.narrow ? 150 : Math.max(150, L.name.length * fs * .2 + 14), tx = Math.max(tw, Math.min(P.W - 190, P.W / 2 + t[0] * (P.narrow ? 1 : P.W < 1180 ? P.W / 1180 : 1))), read = L.list.filter(function (s) { return isRead(s.id); }).length, li = L.light;
     var o = '<canvas aria-hidden="true"></canvas>' + A.props.map(function (p) { return sprite(p.n, p.x, p.y, p.s); }).join('');
-    o += '<header class="ftitle' + (L.ink ? ' ' + L.ink : '') + '" style="left:' + r1(tx - 230) + 'px;top:' + r1(A.hy + t[1] * hz - (fs - t[2] * hz) * 1.6) + 'px"><h2 id="h-' + L.key + '" tabindex="-1" style="font-size:' + r1(fs) + 'px">' + L.name + '</h2><p>' + (read ? 'Прочитано ' + read + ' из ' + L.list.length : L.list.length + ' ' + plural(L.list.length)) + '</p></header>';
+    o += '<header class="ftitle' + (L.ink ? ' ' + L.ink : '') + '" style="left:' + r1(tx - 230) + 'px;top:' + r1(A.hy + t[1] * hz - (fs - t[2] * hz) * 1.6) + 'px"><h2 id="h-' + L.key + '" tabindex="-1" style="font-size:' + r1(fs) + 'px">' + L.name + '</h2><p>' + (read ? t_('Прочитано {a} из {b}', { a: read, b: L.list.length }) : VIEW.count(L.list.length)) + '</p></header>';
     if (P.next && P.next.land === A.i) { var w = walker(P); o += sprite('common/traveller-' + li, w[0], w[1] + 12, P.narrow ? .72 : .9, 'man'); }
     A.stops.forEach(function (p) {
       var st = isRead(p.s.id) ? 'read' : p === P.next ? 'next' : '';
-      o += '<a class="fstop ' + st + (p.side > 0 ? ' left' : '') + '" data-id="' + p.s.id + '" href="#/s/' + p.s.id + '" style="left:' + r1(p.x) + 'px;top:' + r1(p.y) + 'px"><span class="fdisc">' + coin('common/ring' + (st ? '-' + st : ''), 'ring') + coin(L.key + '/i/' + (p.s.art || p.s.id), 'pic') + (st === 'read' ? '<img src="img/common/check.webp" width="36" height="36" style="left:66px;top:-3px" alt="прочитано">' : '') + '</span><span class="fname">' + p.s.title + '</span></a>';
+      o += '<a class="fstop ' + st + (p.side > 0 ? ' left' : '') + '" data-id="' + p.s.id + '" href="#/s/' + p.s.id + '" style="left:' + r1(p.x) + 'px;top:' + r1(p.y) + 'px"><span class="fdisc">' + coin('common/ring' + (st ? '-' + st : ''), 'ring') + coin(L.key + '/i/' + (p.s.art || p.s.id), 'pic') + (st === 'read' ? '<img src="img/common/check.webp" width="36" height="36" style="left:66px;top:-3px" alt="' + t_('прочитано') + '">' : '') + '</span><span class="fname">' + p.s.title + '</span></a>';
     });
     return o;
   }
@@ -125,7 +125,7 @@ window.KARTA_FILM = (function () {
   // o: map — куда рисовать, regions — [{key, list}], isRead(id), next — следующая история, onshow() — местность дорисована
   function draw(o) {
     map = o.map; isRead = o.isRead; next = o.next; onshow = o.onshow;
-    LANDS = o.regions.map(function (r) { var L = Object.create(ALLLANDS.filter(function (l) { return l.key === r.key; })[0]); L.list = r.list; return L; });
+    LANDS = o.regions.map(function (r) { var L = Object.create(ALLLANDS.filter(function (l) { return l.key === r.key; })[0]); L.list = r.list; L.name = r.name; return L; });
     var P = plan(map.clientWidth);
     map.className = 'map film ' + (P.narrow ? 'narrow' : 'wide'); map.style.height = Math.round(P.H * P.z) + 'px';
     map.innerHTML = '<div class="stage" style="width:' + P.W + 'px;height:' + P.H + 'px;' + (P.z === 1 ? '' : 'transform:scale(' + P.z + ')') + '"><div class="back">' + P.lands.map(function (A) { return '<div data-i="' + A.i + '"></div>'; }).join('') + '</div><div class="front">' + P.lands.map(function (A) { return '<section aria-label="' + A.L.name + '"></section>'; }).join('') + '</div>' + P.lands.map(function (A) { return '<i class="spy" id="land-' + A.L.key + '" data-i="' + A.i + '" style="top:' + A.top + 'px;height:' + (A.bottom - A.top) + 'px;background:' + TINT[A.L.ground] + '"></i>'; }).join('') + '</div>';

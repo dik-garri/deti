@@ -1,0 +1,20 @@
+{
+  "id": "lestnica-iakova",
+  "title": "Eine Treppe bis zum Himmel",
+  "ref": "1. Mose 28,10–22",
+  "testament": "ot",
+  "summary": "Jakob schläft unter den Sternen und träumt von einer Treppe bis zum Himmel. Gott sagt zu ihm: „Ich bin bei dir!“",
+  "pages": [
+    { "text": "Das ist Jakob, und das ist seine Mama. Jakob geht weit weg. Tschüss, Mama!", "image": "lestnica-iakova", "panel": 1 },
+    { "text": "Tapp, tapp, tapp! Jakob geht den Weg entlang. Er ist ganz allein.", "image": "lestnica-iakova", "panel": 2 },
+    { "text": "Es wird Abend. Jakob ist müde und legt sich hin. Sein Kopf liegt auf einem Stein!", "image": "lestnica-iakova", "panel": 3 },
+    { "text": "Psst, Jakob schläft. Er träumt von einer Treppe bis zum Himmel! Engel gehen rauf und runter.", "image": "lestnica-iakova", "panel": 4 },
+    { "text": "Und Gott sagt zu Jakob: „Ich bin bei dir! Hier und überall: Ich bin bei dir!“", "image": "lestnica-iakova", "panel": 4 },
+    { "text": "Guten Morgen! Jakob wacht auf. Er stellt den Stein auf und gießt Öl darüber. Hier hat Gott mit ihm geredet!", "image": "lestnica-iakova", "panel": 5 },
+    { "text": "Tapp, tapp, tapp! Jakob geht weiter. Er ist nicht allein! Gott hat gesagt: „Ich bin bei dir!“", "image": "lestnica-iakova", "panel": 6 }
+  ],
+  "thought": "Gott ist immer und überall bei dir.",
+  "show": ["Wo ist Jakobs Mama?", "Wo ist der Stein unter Jakobs Kopf?", "Wo ist die Treppe bis zum Himmel?", "Wo sind die Engel?"],
+  "play": "Spaziere mit zwei Fingern über den Arm deines Kindes, von der Hand bis zur Schulter: rauf, rauf, rauf – und wieder zurück: runter, runter, runter. Dann nimm dein Kind in den Arm und sag: „Gott ist bei dir!“",
+  "prayer": "Lieber Gott, du bist bei mir. Danke! Amen."
+}

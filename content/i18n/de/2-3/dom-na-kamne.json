@@ -1,0 +1,21 @@
+{
+  "id": "dom-na-kamne",
+  "title": "Das Haus auf dem Felsen",
+  "ref": "Matthäus 7,24–27",
+  "testament": "nt",
+  "summary": "Es regnet und stürmt, aber das Haus auf dem Felsen steht! Jesus sagt: Hört auf mich und tut, was ich sage.",
+  "pages": [
+    { "text": "Das ist Jesus. Viele Leute sitzen bei ihm und hören zu. Jesus erzählt von zwei Häusern.", "image": "dom-na-kamne", "panel": 1 },
+    { "text": "Ein Mann baut sein Haus auf einen Felsen. Der Felsen ist groß und fest!", "image": "dom-na-kamne", "panel": 2 },
+    { "text": "Plitsch, platsch! Es regnet. Huuuh! Der Wind bläst. Aber das Haus auf dem Felsen steht!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Der Fluss rauscht: schwapp, schwapp! So viel Wasser! Aber das Haus auf dem Felsen steht!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Ein anderer Mann baut sein Haus auf Sand. Der Sand ist weich. Er rieselt: schhh!", "image": "dom-na-kamne", "panel": 4 },
+    { "text": "Wieder kommt der Regen, wieder kommt der Wind. Rums! Das Haus auf dem Sand fällt zusammen.", "image": "dom-na-kamne", "panel": 5 },
+    { "text": "Und wo ist unser festes Haus? Da ist es! Das Haus auf dem Felsen steht!", "image": "dom-na-kamne", "panel": 3 },
+    { "text": "Hör auf Jesus. Tu, was er sagt. Dann stehst du fest wie das Haus auf dem Felsen! Komm, wir gehen mit Jesus!", "image": "dom-na-kamne", "panel": 6 }
+  ],
+  "thought": "Was Jesus sagt, ist fest wie ein Felsen.",
+  "show": ["Wo ist Jesus?", "Wo leuchten die Fenster?", "Wo ist der Regen?", "Wo gehen Kinder mit Jesus?"],
+  "play": "Dein Kind ist das Haus auf dem Felsen: Es steht ganz fest, die Beine auseinander. Puste es an: „Huuuh!“ Dann ruft zusammen: „Aber das Haus auf dem Felsen steht!“",
+  "prayer": "Jesus, hilf mir, auf dich zu hören. Amen."
+}

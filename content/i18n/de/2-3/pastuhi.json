@@ -1,0 +1,20 @@
+{
+  "id": "pastuhi",
+  "title": "Freude für alle!",
+  "ref": "Lukas 2,8–20",
+  "testament": "nt",
+  "summary": "In der Nacht kommt ein Engel zu den Hirten: Der Retter ist geboren! Schnell laufen sie zum Baby Jesus.",
+  "pages": [
+    { "text": "Es ist Nacht. Das Feuer brennt. Die Hirten schlafen nicht. Sie passen auf ihre Schafe auf. Mäh!", "image": "pastuhi", "panel": 1 },
+    { "text": "Oh, wie hell! Wer ist das? Ein Engel! Gott hat ihn geschickt.", "image": "pastuhi", "panel": 2 },
+    { "text": "Der Engel sagt: „Habt keine Angst! Der Retter ist geboren! Freude für alle!“", "image": "pastuhi", "panel": 2 },
+    { "text": "Schau mal, so viele Engel! Sie loben Gott: „Ehre sei Gott!“ Freude für alle!", "image": "pastuhi", "panel": 3 },
+    { "text": "Die Hirten laufen in die Stadt. Schnell, schnell! Wo ist denn das Baby?", "image": "pastuhi", "panel": 4 },
+    { "text": "Da ist es! Das ist Jesus! Er schläft in einer Futterkrippe. Maria und Josef sind bei ihm.", "image": "pastuhi", "panel": 5 },
+    { "text": "Die Hirten gehen zurück zu den Schafen. Sie strecken die Arme hoch und loben Gott: „Danke!“ Freude für alle!", "image": "pastuhi", "panel": 6 }
+  ],
+  "thought": "Gott hat Jesus für uns alle geschickt.",
+  "show": ["Wo brennt das Feuer?", "Wo sind ganz viele Engel?", "Wo sind die Schafe?", "Wo ist das Baby Jesus?"],
+  "play": "Spielt Hirten: Ruft „Schnell, schnell!“ und lauft zusammen in ein anderes Zimmer. Dort streckt ihr die Arme hoch und ruft: „Freude für alle!“",
+  "prayer": "Lieber Gott, danke für Jesus! Amen."
+}

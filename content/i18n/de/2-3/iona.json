@@ -1,0 +1,21 @@
+{
+  "id": "iona",
+  "title": "Jona und der große Fisch",
+  "ref": "Jona 1–3",
+  "testament": "ot",
+  "summary": "Jona läuft weg. Erst ist er auf einem Schiff, dann im Bauch vom großen Fisch. Und Gott ist auch da!",
+  "pages": [
+    { "text": "Gott sagt zu Jona: „Geh in die große Stadt!“ Aber Jona will nicht. Er läuft weg und steigt auf ein Schiff.", "image": "iona-1", "panel": 1 },
+    { "text": "Oh, ein Sturm! Der Wind heult: huuuh! Das Schiff schaukelt. Wo ist denn Jona?", "image": "iona-1", "panel": 2 },
+    { "text": "Da ist er! Er liegt da und schläft. Jona ist im Schiff. Und Gott ist auch da!", "image": "iona-1", "panel": 3 },
+    { "text": "Platsch! Jona ist im Meer. Der Sturm ist vorbei. Gott schickt einen großen Fisch. Happs! Jona ist im Fischbauch.", "image": "iona-1", "panel": 5 },
+    { "text": "Jona betet: „Lieber Gott, hilf mir!“ Gott hört ihn. Jona ist im Fisch. Und Gott ist auch da!", "image": "iona-1", "panel": 5 },
+    { "text": "Gott redet mit dem Fisch. Da lässt der Fisch Jona raus. Jona sitzt am Strand. Er ist ganz nass!", "image": "iona-1", "panel": 6 },
+    { "text": "Gott sagt noch einmal: „Geh in die große Stadt!“ Und jetzt geht Jona hin. Schau, so eine große Stadt!", "image": "iona-2", "panel": 1 },
+    { "text": "Die Leute dort sagen: „Gott, es tut uns leid!“ Gott verzeiht ihnen. Und Gott ist auch da!", "image": "iona-2", "panel": 4 }
+  ],
+  "thought": "Gott ist immer da und hört uns.",
+  "show": ["Wo schläft Jona?", "Wo ist der große Fisch?", "Was hat Jona auf dem Kopf? Algen!", "Wo ist das Schaf?"],
+  "play": "Kuschelt euch zusammen unter eine Decke, wie im Bauch vom Fisch, und sagt: „Wir sind hier. Und Gott ist auch da!“ Und dann – schwupp! – raus an den Strand.",
+  "prayer": "Lieber Gott, danke, dass du immer da bist. Amen."
+}

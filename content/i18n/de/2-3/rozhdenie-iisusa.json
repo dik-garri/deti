@@ -1,0 +1,20 @@
+{
+  "id": "rozhdenie-iisusa",
+  "title": "Jesus ist geboren!",
+  "ref": "Lukas 2,1–7",
+  "testament": "nt",
+  "summary": "Maria hat ihr Baby bekommen: Jesus, Gottes Sohn. Er schläft in der Krippe.",
+  "pages": [
+    { "text": "Das ist Maria. Und das ist Josef. Sie gehen einen weiten, weiten Weg in eine andere Stadt.", "image": "rozhdenie-iisusa", "panel": 2 },
+    { "text": "Bald bekommt Maria ein Baby. Gott hat es versprochen: Das Baby ist Gottes Sohn!", "image": "rozhdenie-iisusa", "panel": 2 },
+    { "text": "Da ist die Stadt. Oh, so viele Leute! Wo können Maria und Josef schlafen? Alles ist voll!", "image": "rozhdenie-iisusa", "panel": 3 },
+    { "text": "Das Baby ist da! Es heißt Jesus. Maria wickelt es in Tücher. Leise, leise … Jesus schläft.", "image": "rozhdenie-iisusa", "panel": 4 },
+    { "text": "Hier ist eine Futterkrippe mit weichem Heu. Da legt Maria das Baby hinein. Leise, leise … Jesus schläft.", "image": "rozhdenie-iisusa", "panel": 5 },
+    { "text": "Am Himmel sind Sterne. Weit weg brennt ein Feuer. Dort sind Schafe. Leise, leise … Jesus schläft.", "image": "rozhdenie-iisusa", "panel": 6 },
+    { "text": "Maria und Josef schauen das Baby an. Wie klein es ist! Gott hat uns seinen Sohn geschenkt.", "image": "rozhdenie-iisusa", "panel": 6 }
+  ],
+  "thought": "Gott hat uns lieb und schenkt uns Jesus.",
+  "show": ["Wo ist das Baby Jesus?", "Wo brennt das Feuer?", "Wo ist das weiche Heu?", "Wo sind die Schafe?"],
+  "play": "Wickelt eine Puppe oder einen Teddy in ein Tuch und wiegt das „Baby“ zusammen. Flüstert: „Leise, leise …“ und legt es schlafen.",
+  "prayer": "Lieber Gott, danke, dass du uns Jesus geschenkt hast! Amen."
+}

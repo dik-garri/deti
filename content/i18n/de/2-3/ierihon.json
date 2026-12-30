@@ -1,0 +1,20 @@
+{
+  "id": "ierihon",
+  "title": "Tut-tuuut! Die Mauern fallen!",
+  "ref": "Josua 6",
+  "testament": "ot",
+  "summary": "Alle gehen um die hohen Mauern herum. Die Hörner machen: tut-tuuut! Und die Mauern fallen um. Das hat Gott gemacht.",
+  "pages": [
+    { "text": "Schau, eine Stadt! So hohe Mauern! Und das Tor ist zu.", "image": "ierihon", "panel": 1 },
+    { "text": "Josua hört auf Gott. Gott sagt: „Geht um die Stadt herum. Dann fallen die Mauern um!“", "image": "ierihon", "panel": 1 },
+    { "text": "Alle gehen um die Stadt herum. Die Hörner machen: tut-tuuut! Aber die Leute sind ganz still: psst!", "image": "ierihon", "panel": 2 },
+    { "text": "Noch ein Tag und noch ein Tag. Wieder gehen alle los. Die Hörner machen: tut-tuuut! Aber die Leute sind ganz still: psst!", "image": "ierihon", "panel": 3 },
+    { "text": "Die Hörner machen: tut-tuuut! Josua ruft: „Los, schreit!“ Und alle schreien ganz laut: „Aaaah!“", "image": "ierihon", "panel": 4 },
+    { "text": "Rums! Die hohen Mauern fallen um! Wer hat das gemacht? Das hat Gott gemacht!", "image": "ierihon", "panel": 5 },
+    { "text": "Das ist Rahab. Sie hat ein rotes Seil. Ihre Mama und ihr Papa sind bei ihr. Gott hat sie gerettet!", "image": "ierihon", "panel": 6 }
+  ],
+  "thought": "Gott ist stärker als die dicksten Mauern.",
+  "show": ["Wo ist das große Tor?", "Wo ist ein Junge ganz still? Psst!", "Wer bläst in die Hörner?", "Wo ist das rote Seil?"],
+  "play": "Baut einen Turm aus Bauklötzen. Geht ganz leise um ihn herum und blast dann durch die Faust: tut-tuuut! Ruft zusammen „Aaaah!“ – und dein Kind darf den Turm umwerfen.",
+  "prayer": "Lieber Gott, du bist der Stärkste! Amen."
+}

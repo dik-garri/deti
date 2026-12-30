@@ -1,0 +1,21 @@
+{
+  "id": "dobryi-samaryanin",
+  "title": "Wer hilft?",
+  "ref": "Lukas 10,25–37",
+  "testament": "nt",
+  "summary": "Einem Mann tut alles weh. Einer geht vorbei, noch einer geht vorbei. Aber der Dritte bleibt stehen und hilft.",
+  "pages": [
+    { "text": "Das ist Jesus. Er erzählt eine Geschichte. Hör mal zu!", "image": "dobryi-samaryanin", "panel": 1 },
+    { "text": "Am Weg liegt ein Mann. Ihm tut alles weh. Wer hilft ihm?", "image": "dobryi-samaryanin", "panel": 2 },
+    { "text": "Da kommt einer, ganz in Weiß. Er schaut hin und geht weg. Wer hilft ihm?", "image": "dobryi-samaryanin", "panel": 3 },
+    { "text": "Da kommt noch einer, in Blau. Er schaut hin und geht auch weg. Wer hilft ihm?", "image": "dobryi-samaryanin", "panel": 3 },
+    { "text": "Klipp, klapp! Da kommt ein Dritter mit seinem Esel. Ihm tut der Mann leid. Er verbindet dem Mann den Arm. Ja, der hilft ihm!", "image": "dobryi-samaryanin", "panel": 4 },
+    { "text": "Der Mann reitet auf dem Esel. Klipp, klapp, klipp, klapp! Da ist ein Haus für Gäste. Die Laterne leuchtet.", "image": "dobryi-samaryanin", "panel": 5 },
+    { "text": "Hier kann der Mann schlafen. Am Morgen gibt der gute Helfer dem Opa vom Gästehaus ein paar Münzen. Er sagt: „Hilf du ihm auch!“", "image": "dobryi-samaryanin", "panel": 6 },
+    { "text": "Das war die Geschichte. Jesus sagt: „Mach du es auch so!“", "image": "dobryi-samaryanin", "panel": 1 }
+  ],
+  "thought": "Jesus zeigt uns: Wir sollen einander helfen.",
+  "show": ["Wo ist Jesus?", "Wo ist der Esel?", "Wo ist der weiße Verband?", "Wo leuchtet die Laterne?"],
+  "play": "Sagt: „Aua, dem Teddy tut etwas weh! Wer hilft ihm?“ Dein Kind bindet dem Teddy ein Tuch um die Pfote, streichelt ihn und legt ihn schlafen.",
+  "prayer": "Jesus, zeig mir, wie ich helfen kann. Amen."
+}

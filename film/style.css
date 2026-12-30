@@ -1,6 +1,6 @@
 /* Вид «Мульт» поверх karta/style.css: карта из кадров и тёплая палитра. */
 :root { --ink: #43202c; --soft: #7a5560; --paper: #fff9ee; --line: #ecd9bd; --road: #fff6dc; --deep: #b5281f; --paint: #d8392b; }
-body, .bar, .index, .strip, .tool, .btn, .views, .filters button, .books button, .ages button { background-color: #fff9ee; }
+body, .bar, .index, .strip, .tool, .btn, .views, .filters button, .books button { background-color: #fff9ee; }
 .map.film { background: #e9c39a; isolation: isolate; }
 .stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .spy { position: absolute; left: 0; width: 100%; z-index: -1; }
@@ -45,7 +45,6 @@ body, .bar, .index, .strip, .tool, .btn, .views, .filters button, .books button,
 .map .wait::after, .wait[role="status"]:not(p)::after { content: ''; width: 92px; height: 14px; background: radial-gradient(circle closest-side, #fff0d4 92%, transparent) 0 0 / 33.3% 100%; animation: wait 1.2s steps(4, jump-none) infinite; }
 .story .wait::after { filter: brightness(.72); }
 @keyframes wait { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-.ages-top { min-height: 60px; } /* кнопки возраста появляются позже полосы — место уже занято */
 /* миниатюры местностей и значки историй вместо рисованных */
 .ic img, .disc img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .strip .ic img, .place .ic img { border-radius: 8px; }

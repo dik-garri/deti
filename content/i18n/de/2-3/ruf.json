@@ -1,0 +1,21 @@
+{
+  "id": "ruf",
+  "title": "Wo du hingehst, da geh ich mit!",
+  "ref": "Rut 1–4",
+  "testament": "ot",
+  "summary": "Rut hat Noomi lieb und begleitet sie überallhin. Und Gott sorgt für die beiden und schenkt ihnen Freude.",
+  "pages": [
+    { "text": "Noomi geht nach Hause. Der Weg ist sehr, sehr weit. Und hier ist Rut mit dem blauen Tuch. Sie drückt Noomi ganz fest.", "image": "ruf-1", "panel": 1 },
+    { "text": "Rut hält Noomis Hände und sagt: „Wo du hingehst, da geh ich mit! Dein Gott ist mein Gott!“", "image": "ruf-1", "panel": 2 },
+    { "text": "Sie gehen und gehen. Endlich sind sie da! Schau, die Stadt! Wo du hingehst, da geh ich mit!", "image": "ruf-1", "panel": 3 },
+    { "text": "Rut sammelt Ähren. Hier eine Ähre, da eine Ähre! Und da kommt Boas.", "image": "ruf-1", "panel": 4 },
+    { "text": "Boas ist freundlich. Er sagt zu Rut: „Hier ist Brot für dich. Iss!“", "image": "ruf-1", "panel": 5 },
+    { "text": "Rut ist wieder zu Hause. Schau mal, so viele Körner! Gott sorgt für Rut und Noomi.", "image": "ruf-1", "panel": 6 },
+    { "text": "Boas und Rut haben geheiratet. Und Gott hat ihnen ein Baby geschenkt! Schau, wie klein es ist.", "image": "ruf-2", "panel": 6 },
+    { "text": "Das Baby schläft in Noomis Arm. Wie sie sich freut! Und Rut ist auch da: „Wo du hingehst, da geh ich mit!“", "image": "ruf-2", "panel": 6 }
+  ],
+  "thought": "Gott lässt uns nicht allein.",
+  "show": ["Wo sammelt Rut Ähren?", "Wer gibt Rut Brot?", "Wo ist der große Haufen Körner?", "Wo schläft das Baby?"],
+  "play": "Geh durchs Zimmer. Dein Kind läuft hinter dir her und ruft: „Wo du hingehst, da geh ich mit!“ Dann tauscht ihr: Jetzt geht dein Kind voran und du hinterher.",
+  "prayer": "Lieber Gott, danke, dass du immer bei mir bist. Amen."
+}

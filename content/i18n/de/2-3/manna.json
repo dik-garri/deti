@@ -1,0 +1,21 @@
+{
+  "id": "manna",
+  "title": "Süßes Brot vom Himmel",
+  "ref": "2. Mose 16",
+  "testament": "ot",
+  "summary": "Die Schüsseln sind leer und alle haben Hunger. Am Morgen liegt süßes Brot auf der Erde: Gott macht alle satt!",
+  "pages": [
+    { "text": "Das ist Mose. Viele Menschen sind bei ihm. Sie haben Hunger. Aber die Schüsseln sind leer!", "image": "manna", "panel": 1 },
+    { "text": "Schau, die Wolke strahlt! Gott sagt: „Ich gebe euch Brot vom Himmel.“ Gott macht alle satt!", "image": "manna", "panel": 2 },
+    { "text": "Es ist Abend. Flatter, flatter! Gott schickt Vögel. So viele Vögel!", "image": "manna", "panel": 3 },
+    { "text": "Guten Morgen! Oh, was liegt denn da auf der Erde? Alles ist weiß, so weiß wie Schnee!", "image": "manna", "panel": 4 },
+    { "text": "Mose sagt: „Das ist Brot von Gott!“ Mama sammelt, Papa sammelt und die Kinder sammeln auch.", "image": "manna", "panel": 4 },
+    { "text": "Schau, die Krüge sind ganz voll! Das Brot schmeckt süß wie Honig. Mmh! Gott macht alle satt!", "image": "manna", "panel": 5 },
+    { "text": "Alle sind satt. Jetzt ruhen sie sich aus. Es ist ganz still. Schön!", "image": "manna", "panel": 5 },
+    { "text": "Da steht ein großer Krug. Darin ist Brot vom Himmel. Gott macht alle satt!", "image": "manna", "panel": 6 }
+  ],
+  "thought": "Gott weiß, was wir brauchen, und sorgt für uns.",
+  "show": ["Wo ist eine leere Schüssel?", "Wo ist die helle Wolke?", "Wo sind die Vögel?", "Wer sammelt das weiße Brot?"],
+  "play": "Verteilt kleine Brotstücke auf dem Tisch und sammelt sie gemeinsam in einer Schüssel. Dann isst jeder ein Stück, ihr sagt „Mmh!“ und streichelt euch den Bauch.",
+  "prayer": "Lieber Gott, danke für das Brot! Amen."
+}

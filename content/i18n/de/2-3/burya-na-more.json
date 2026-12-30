@@ -1,0 +1,21 @@
+{
+  "id": "burya-na-more",
+  "title": "Wind, sei still!",
+  "ref": "Markus 4,35–41",
+  "testament": "nt",
+  "summary": "Der Wind heult, die Wellen schlagen ans Boot. Da spricht Jesus, und alles wird ganz still.",
+  "pages": [
+    { "text": "Das ist Jesus. Er sitzt im Boot und erzählt den Leuten von Gott.", "image": "burya-na-more", "panel": 1 },
+    { "text": "Es ist Abend. Jesus sagt zu seinen Freunden: „Wir fahren los!“ Und das Boot fährt los.", "image": "burya-na-more", "panel": 2 },
+    { "text": "Oh, ein Sturm! Der Wind heult: huuuh! Die Wellen schlagen: klatsch, klatsch!", "image": "burya-na-more", "panel": 3 },
+    { "text": "Das Boot schaukelt hin und her. Und was macht Jesus? Er schläft auf einem Kissen.", "image": "burya-na-more", "panel": 3 },
+    { "text": "Der Wind heult: huuuh! Die Wellen schlagen: klatsch, klatsch! Die Freunde wecken Jesus: „Rette uns!“", "image": "burya-na-more", "panel": 4 },
+    { "text": "Jesus steht auf. Er sagt zum Wind und zum Meer: „Still! Seid ganz still!“", "image": "burya-na-more", "panel": 5 },
+    { "text": "Da wird alles ganz still. Der Wind heult nicht mehr. Die Wellen schlagen nicht mehr.", "image": "burya-na-more", "panel": 6 },
+    { "text": "Die Freunde schauen Jesus an. Sogar der Wind hört auf ihn. Sogar das Meer hört auf ihn!", "image": "burya-na-more", "panel": 6 }
+  ],
+  "thought": "Jesus ist stärker als Wind und Meer.",
+  "show": ["Wo schläft Jesus auf dem Kissen?", "Wo sind große Wellen?", "Wo hebt Jesus die Hand?", "Wo ist das Wasser ganz still?"],
+  "play": "Nimm dein Kind auf den Schoß: Das ist das Boot. Schaukelt und macht zusammen Wind und Wellen: „Huuuh! Klatsch, klatsch!“ Dann sagt: „Still!“ Bewegt euch nicht und lauscht, wie still es ist.",
+  "prayer": "Jesus, du bist stark. Bleib bei mir! Amen."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "vartimei",
+  "title": "Bartimäus kann sehen!",
+  "ref": "Markus 10,46–52",
+  "testament": "nt",
+  "summary": "Bartimäus kann nicht sehen. Aber er ruft ganz laut nach Jesus. Jesus hört ihn und hilft ihm.",
+  "pages": [
+    { "text": "Das ist Bartimäus. Er sitzt am Weg. Neben ihm steht eine große Palme. Aber Bartimäus kann sie nicht sehen.", "image": "vartimei", "panel": 2 },
+    { "text": "Tapp, tapp, tapp! Da kommt Jesus mit vielen Leuten. Bartimäus sieht sie nicht, aber er hört sie: tapp, tapp, tapp!", "image": "vartimei", "panel": 1 },
+    { "text": "Bartimäus ruft: „Jesus, hilf mir!“ Die Leute sagen: „Psst, sei still!“ Da ruft er noch lauter: „Jesus, hilf mir!“", "image": "vartimei", "panel": 3 },
+    { "text": "Jesus hört ihn und bleibt stehen. Er ruft Bartimäus zu sich! Bartimäus wirft seinen Mantel weg. Schnell, schnell zu Jesus!", "image": "vartimei", "panel": 4 },
+    { "text": "Jesus fragt: „Was möchtest du?“ Bartimäus sagt: „Ich möchte sehen!“ Und Jesus macht seine Augen gesund.", "image": "vartimei", "panel": 5 },
+    { "text": "Bartimäus kann sehen! Er sieht den Himmel. Er sieht die Palme. Er sieht Jesus! Jetzt geht er mit Jesus mit.", "image": "vartimei", "panel": 6 }
+  ],
+  "thought": "Jesus hört uns und hilft uns.",
+  "show": ["Wo ist die große Palme?", "Wer macht „Psst“?", "Wo liegt der blaue Mantel?", "Wo geht Bartimäus mit Jesus?"],
+  "play": "Haltet euch die Augen zu und sagt: „Ich sehe nichts!“ Dann nehmt die Hände weg und ruft: „Ich kann sehen!“ Was seht ihr? Das Fenster, die Lampe, die Mama?",
+  "prayer": "Jesus, danke, dass du mich hörst. Amen."
+}

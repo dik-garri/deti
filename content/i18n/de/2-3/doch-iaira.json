@@ -1,0 +1,20 @@
+{
+  "id": "doch-iaira",
+  "title": "Mädchen, steh auf!",
+  "ref": "Markus 5,21–43",
+  "testament": "nt",
+  "summary": "Ein Mädchen ist sehr krank. Jesus kommt und nimmt es an der Hand. Da steht es auf!",
+  "pages": [
+    { "text": "Das ist Jesus. Und das ist ein Papa. Der Papa bittet: „Meine Tochter ist sehr krank. Komm zu uns!“", "image": "doch-iaira", "panel": 1 },
+    { "text": "Oh, so viele Leute! Es ist ganz eng. Aber Jesus geht zu dem Mädchen.", "image": "doch-iaira", "panel": 2 },
+    { "text": "Der Papa ist ganz traurig. Jesus sagt zu ihm: „Hab keine Angst, glaub nur!“ Und Jesus geht zu dem Mädchen.", "image": "doch-iaira", "panel": 4 },
+    { "text": "Da ist das Mädchen. Es liegt im Bett und steht nicht auf. Alle weinen. Mama und Papa sind traurig.", "image": "doch-iaira", "panel": 5 },
+    { "text": "Jetzt ist Jesus bei dem Mädchen! Er nimmt es an der Hand und sagt: „Mädchen, steh auf!“", "image": "doch-iaira", "panel": 5 },
+    { "text": "Und das Mädchen steht auf! Schau mal, es lacht. Es ist gesund!", "image": "doch-iaira", "panel": 6 },
+    { "text": "Jesus sagt: „Gebt ihr etwas zu essen.“ Mama bringt schon die Schüssel. Wie sich Mama und Papa freuen!", "image": "doch-iaira", "panel": 6 }
+  ],
+  "thought": "Jesus hat uns lieb, und er kann alles.",
+  "show": ["Wo ist das Boot?", "Wo hält Jesus das Mädchen an der Hand?", "Wo hat das Mädchen einen Zopf?", "Wo ist die Schüssel mit dem Essen?"],
+  "play": "Dein Kind legt sich hin und macht die Augen zu. Nimm es an der Hand und sag: „Mädchen, steh auf!“ oder „Junge, steh auf!“ Dann springt es auf und stapft durchs Zimmer.",
+  "prayer": "Jesus, danke, dass du mich lieb hast. Amen."
+}

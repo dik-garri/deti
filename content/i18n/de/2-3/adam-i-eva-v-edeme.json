@@ -1,0 +1,21 @@
+{
+  "id": "adam-i-eva-v-edeme",
+  "title": "Adam und Eva im Garten",
+  "ref": "1. Mose 2,4–25",
+  "testament": "ot",
+  "summary": "Gott macht Adam, pflanzt für ihn einen Garten, bringt die Tiere zu ihm und schenkt ihm Eva.",
+  "pages": [
+    { "text": "Das ist Adam. Er ist der allererste Mensch. Wer hat Adam gemacht? Gott!", "image": "adam-i-eva-v-edeme", "panel": 1 },
+    { "text": "Das ist der Garten. Da sind Blumen, Bäume und ein Fluss. Wer hat den Garten gepflanzt? Gott!", "image": "adam-i-eva-v-edeme", "panel": 2 },
+    { "text": "Adam arbeitet im Garten. Da ist eine kleine Pflanze. Wachs, kleine Pflanze, wachs!", "image": "adam-i-eva-v-edeme", "panel": 2 },
+    { "text": "Gott bringt die Tiere zu Adam. Grrr! Mäh! Wer hat die Tiere gemacht? Gott!", "image": "adam-i-eva-v-edeme", "panel": 3 },
+    { "text": "Adam gibt allen einen Namen. Du heißt Löwe. Du heißt Schaf. Und du heißt Vogel!", "image": "adam-i-eva-v-edeme", "panel": 3 },
+    { "text": "Adam schläft. Psst! Adam soll nicht allein sein. Gott macht noch einen Menschen!", "image": "adam-i-eva-v-edeme", "panel": 4 },
+    { "text": "Adam wacht auf. Oh, wer ist das? Das ist Eva! Wer hat Eva gemacht? Gott!", "image": "adam-i-eva-v-edeme", "panel": 5 },
+    { "text": "Adam und Eva halten sich an den Händen. Sie gehen durch den Garten. Zusammen ist es schön!", "image": "adam-i-eva-v-edeme", "panel": 6 }
+  ],
+  "thought": "Gott hat uns lieb und schenkt uns eine Familie.",
+  "show": ["Wo ist der Löwe?", "Wo ist die Schildkröte?", "Wo ist die kleine Pflanze?", "Wo ist der Fluss?"],
+  "play": "Holt ein paar Kuscheltiere. Dein Kind gibt jedem einen Namen, so wie Adam: „Du heißt Teddy! Du heißt Hase!“ Dann nehmt euch an die Hand und spaziert durchs Zimmer.",
+  "prayer": "Lieber Gott, danke für Mama, Papa und die Tiere! Amen."
+}

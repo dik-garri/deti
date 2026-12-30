@@ -18,7 +18,13 @@
     { id: '4-6', name: '4–6', full: 'для детей 4–6 лет', file: '', read: 'bible-kids:read:v1' },
     { id: '7-10', name: '7–10', full: 'для детей 7–10 лет', file: '-7-10', read: 'bible-kids:read:7-10:v1' }
   ];
-  var KEY = 'bible-kids:view:v1', AGE_KEY = 'bible-kids:age:v1';
+  // Языки: ages — для каких возрастов истории уже переведены (их же собирает tools/build.mjs, READY).
+  // Русский — исходный: его надписи прямо в коде, а перевод ищется по русской строке в data/<язык>/ui.js (content/i18n/<язык>/ui.json).
+  var LANGS = [
+    { id: 'ru', name: 'Русский', ages: ['2-3', '4-6', '7-10'] },
+    { id: 'de', name: 'Deutsch', ages: ['2-3'] }
+  ];
+  var KEY = 'bible-kids:view:v1', AGE_KEY = 'bible-kids:age:v1', LANG_KEY = 'bible-kids:lang:v1';
   var GUIDE = /#\/rasskazchiku(?:\/(\w+))?/; // памятка живёт в списке; хвост — вид, из которого пришли
   var me = document.currentScript, own = me.getAttribute('data-view');
   var root = new URL('../', me.src).href;
@@ -30,7 +36,16 @@
     try { id = localStorage.getItem(AGE_KEY); } catch (e) { /* без хранения */ }
     return AGES.filter(function (a) { return a.id === id; })[0] || AGES[1];
   }
-  var age = savedAge();
+  function savedLang() {
+    var id = null;
+    try { id = localStorage.getItem(LANG_KEY); } catch (e) { /* без хранения */ }
+    return own !== 'list' && LANGS.filter(function (l) { return l.id === id; })[0] || LANGS[0]; // список и памятка — только по-русски
+  }
+  // Возраст, которого на этом языке ещё нет, заменяем готовым, но сам выбор не забываем
+  function pickAge() { var a = savedAge(); return lang.ages.indexOf(a.id) >= 0 ? a : AGES.filter(function (x) { return x.id === lang.ages[0]; })[0]; }
+  var lang = savedLang(), age = pickAge();
+  document.documentElement.lang = lang.id;
+  if (lang.id !== 'ru') document.documentElement.style.visibility = 'hidden'; // чтобы русские надписи не мелькнули; покажет translate()
   var SHOWN = VIEWS.filter(function (v) { return !v.hidden; });
   var spare = !SHOWN.some(function (v) { return v.id === own; }); // этот вид спрятан
   function other(id) { return SHOWN.filter(function (v) { return v.id === id && id !== own; })[0]; }
@@ -53,7 +68,7 @@
   addEventListener('pageshow', function (e) {
     if (!e.persisted) return;
     cameBack();
-    if (savedAge() !== age) location.reload(); // возраст сменили в другом виде
+    if (savedLang() !== lang || pickAge() !== age) location.reload(); // язык или возраст сменили в другом виде
   });
 
   function links() {
@@ -65,8 +80,107 @@
     links();
   });
 
-  // Заполняет все элементы [data-views], [data-ages] и [data-age-text] на странице.
+  // ── Надписи ──
+  // t('Прочитано {a} из {b}', {a: 1, b: 4}) — перевод по русской строке; нет перевода — останется русская.
+  function t(key, v) {
+    var s = window.BIBLE_UI && BIBLE_UI[key] || key;
+    return v ? s.replace(/\{(\w+)\}/g, function (m, k) { return v[k]; }) : s;
+  }
+  // «4 истории»: в русском три формы, в остальных языках — формы из ui.json (одна и много)
+  function count(n) {
+    var f = window.BIBLE_UI && BIBLE_UI['{n} историй'], d = n % 10, h = n % 100;
+    return (f ? f[n === 1 ? 0 : f.length - 1] : d === 1 && h !== 11 ? '{n} история' : d >= 2 && d <= 4 && (h < 10 || h >= 20) ? '{n} истории' : '{n} историй').replace('{n}', n);
+  }
+  // Надписи, которые стоят прямо в HTML. Вызывает data/<язык>/ui.js, как только загрузится.
+  function translate() {
+    if (lang.id !== 'ru' && window.BIBLE_UI) {
+      document.title = t(document.title);
+      var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT), n, k;
+      while ((n = walk.nextNode())) {
+        if (n.nodeType === 3) { k = n.nodeValue.trim(); if (k && BIBLE_UI[k]) n.nodeValue = t(k); }
+        else ['aria-label', 'placeholder'].forEach(function (a) { if (n.hasAttribute(a)) n.setAttribute(a, t(n.getAttribute(a))); });
+      }
+      document.querySelectorAll('[data-ru]').forEach(function (x) { x.hidden = true; }); // то, что есть только по-русски
+    }
+    document.documentElement.style.visibility = '';
+  }
+
+  // ── Настройки: язык, возраст, сброс. Открывает любая кнопка [data-settings]; новый пункт — ещё один group() ──
+  function put(tag, cls, text, kids) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    (kids || []).forEach(function (k) { n.appendChild(k); });
+    return n;
+  }
+  function button(cls, text, fn) { var b = put('button', cls, text); b.type = 'button'; b.addEventListener('click', fn); return b; }
+  function remember(key, id) { try { localStorage.setItem(key, id); } catch (e) { return; } location.reload(); } // та же история откроется снова, если она там есть
+  function group(title, kids) {
+    var g = put('div', 'set', null, [put('h3', '', title)].concat(kids));
+    g.setAttribute('role', 'group'); g.setAttribute('aria-label', title);
+    return g;
+  }
+  function choice(items, current, pick) {
+    return put('div', 'choice', null, items.map(function (x) {
+      var b = button('', x.name, function () { if (x !== current) pick(x); });
+      b.setAttribute('aria-pressed', String(x === current));
+      return b;
+    }));
+  }
+  function marks() {
+    return AGES.reduce(function (n, a) { try { return n + Object.keys(JSON.parse(localStorage.getItem(a.read)) || {}).length; } catch (e) { return n; } }, 0);
+  }
+  function resetBox() {
+    var box = put('div', 'reset');
+    function ask() {
+      var no = button('btn', t('Отмена'), function () { idle(); box.querySelector('button').focus(); });
+      box.replaceChildren(
+        put('p', '', t('Снять все отметки «Прочитано» во всех возрастах? Вернуть их будет нельзя.')),
+        put('div', 'row', null, [no, button('btn danger', t('Да, сбросить'), function () {
+          AGES.forEach(function (a) { try { localStorage.removeItem(a.read); } catch (e) { /* без хранения */ } });
+          if (/^#\/s\//.test(location.hash)) history.replaceState(null, '', '#/'); // начинаем с начала дороги
+          location.reload();
+        })]));
+      no.focus();
+    }
+    function idle() {
+      var b = button('btn', t('Сбросить прочитанное'), ask);
+      b.disabled = !marks();
+      box.replaceChildren(b);
+      if (b.disabled) box.appendChild(put('p', 'hint', t('Отметок пока нет.')));
+    }
+    idle();
+    return box;
+  }
+  var panel = null;
+  function settings() {
+    if (panel) panel.remove();
+    var ages = choice(AGES, age, function (a) { remember(AGE_KEY, a.id); });
+    AGES.forEach(function (a, i) {
+      ages.children[i].disabled = lang.ages.indexOf(a.id) < 0;
+      ages.children[i].setAttribute('aria-label', t(a.id === '2-3' ? '{a} года' : '{a} лет', { a: a.name }));
+    });
+    var langs = choice(LANGS, lang, function (l) { remember(LANG_KEY, l.id); });
+    LANGS.forEach(function (l, i) { langs.children[i].lang = l.id; });
+    panel = put('dialog', 'settings', null, [
+      put('div', 'set-top', null, [put('h2', '', t('Настройки')), button('tool', t('Закрыть'), function () { panel.close(); })]),
+      group(t('Язык'), [langs]),
+      group(t('Возраст'), lang.ages.length < AGES.length ? [ages, put('p', 'hint', t('На этом языке пока готовы истории не для всех возрастов.'))] : [ages]),
+      group(t('Начать сначала'), [resetBox()])
+    ]);
+    panel.setAttribute('aria-label', t('Настройки'));
+    panel.addEventListener('click', function (e) { if (e.target === panel) panel.close(); }); // мимо панели
+    document.body.appendChild(panel);
+    panel.showModal();
+  }
+
+  // Заполняет все элементы [data-views], [data-ages] и [data-age-text] на странице, оживляет [data-settings].
   function mount() {
+    document.documentElement.style.visibility = ''; // на случай, если надписи не загрузились
+    document.querySelectorAll('[data-settings]').forEach(function (b) {
+      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 3h3.4l.5 2.6 1.8 1 2.5-.9 1.7 3-2 1.7v2.2l2 1.7-1.7 3-2.5-.9-1.8 1-.5 2.6h-3.4l-.5-2.6-1.8-1-2.5.9-1.7-3 2-1.7v-2.2l-2-1.7 1.7-3 2.5.9 1.8-1z"/><circle cx="12" cy="11.5" r="2.6"/></svg>';
+      b.addEventListener('click', settings);
+    });
     document.querySelectorAll('[data-age-text]').forEach(function (n) { n.textContent = age.full; });
     document.querySelectorAll('[data-ages]').forEach(function (box) {
       var label = document.createElement('span');
@@ -109,7 +223,7 @@
       if (!worker || worker === told) return;
       told = worker;
       worker.postMessage({
-        texts: AGES.map(function (a) { return dataUrl('stories', a); }),
+        texts: AGES.filter(function (a) { return lang.ages.indexOf(a.id) >= 0; }).map(function (a) { return dataUrl('stories', a); }),
         seen: performance.getEntriesByType('resource').map(function (r) { return r.name; })
       });
     };
@@ -137,8 +251,13 @@
 
   // Файлы выбранного возраста. list() или data() вызывать из <script> в конце страницы, перед кодом вида.
   // list — только перечень: названия, порядок, картинки; тексты потом принесёт texts(). data — сразу всё.
-  function dataUrl(kind, a) { return root + 'data/' + kind + a.file + '.js'; }
-  function write(kind) { if (!leaving) document.write('<script src="' + dataUrl(kind, age) + '"><\/script>'); }
+  function dataUrl(kind, a) { return folder() + kind + a.file + '.js'; }
+  function folder() { return root + 'data/' + (lang.id === 'ru' ? '' : lang.id + '/'); }
+  function write(kind) {
+    if (leaving) return;
+    if (lang.id !== 'ru') document.write('<script src="' + folder() + 'ui.js"><\/script>');
+    document.write('<script src="' + dataUrl(kind, age) + '"><\/script>');
+  }
   function list() { write('list'); }
   function data() { write('stories'); }
   var coming = null;
@@ -186,6 +305,7 @@
       { kind: 'questions', title: 'Вопросы для детей', steps: s.questions },
       { kind: 'task', title: 'Маленькое задание', text: s.task }
     ];
+    p.forEach(function (x) { x.title = t(x.title); });
     return p.filter(function (x) { var v = x.text || x.list || x.steps || x.verse; return v && (v.length === undefined || v.length); });
   }
 
@@ -213,7 +333,7 @@
   }
 
   window.BibleView = {
-    mount: mount, leaving: leaving, id: own, age: age.id, readKey: age.read,
+    mount: mount, leaving: leaving, id: own, age: age.id, lang: lang.id, readKey: age.read, t: t, count: count, translate: translate,
     list: list, data: data, texts: texts, find: find, parts: parts, pages: pages, crop: crop, words: words
   };
 })();

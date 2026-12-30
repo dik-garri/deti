@@ -173,6 +173,7 @@ fs.writeFileSync(
 // art — история 4–6 лет, от которой берутся картинка, значок на карте и место на дороге.
 const byId = new Map(stories.map((s) => [s.id, s]));
 const counts = [];
+const byAge = { '4-6': stories.map(({ prompt, image, wordCount, ...s }) => ({ ...s, scenes: image.scenes.length })) };
 for (const age of ['2-3', '7-10']) {
   const dir = path.join(ROOT, 'content/ages', age);
   const list = [];
@@ -193,8 +194,29 @@ for (const age of ['2-3', '7-10']) {
     });
   }
   list.sort((a, b) => a.order - b.order);
+  byAge[age] = list;
   writeData('data', `-${age}`, { stories: list, planned: [], catalogTotal: list.length });
   counts.push(`${age}: ${list.length}`);
+}
+
+// Переводы: content/i18n/<язык>/<возраст>/*.json → data/<язык>/. Публикуются только возрасты из READY (те же — в LANGS, assets/view.js).
+// Картинки, порядок и место на карте берутся у русской истории с тем же id, тексты — из перевода.
+const READY = { de: ['2-3'] };
+for (const [lang, ages] of Object.entries(READY)) {
+  const dir = path.join('content/i18n', lang), books = new Map(read(`${dir}/catalog.json`).stories.map((s) => [s.id, s.book]));
+  for (const age of ages) {
+    const list = [];
+    for (const base of byAge[age]) {
+      let s;
+      try { s = read(`${dir}/${age}/${base.id}.json`); } catch (e) { console.error(`✗ ${lang}/${age}/${base.id}: ${e.message}`); failed++; continue; }
+      if (JSON.stringify(s).includes('TODO')) { console.error(`✗ ${lang}/${age}/${base.id}: остался TODO`); failed++; continue; }
+      const { tags, ...keep } = base;
+      list.push({ ...keep, ...s, book: books.get(base.art || base.id), ...(s.pages && { pages: s.pages.map((p, i) => ({ ...base.pages[i], text: p.text })) }) });
+    }
+    writeData(`data/${lang}`, age === '4-6' ? '' : `-${age}`, { stories: list, planned: [], catalogTotal: list.length });
+    counts.push(`${lang} ${age}: ${list.length}`);
+  }
+  fs.writeFileSync(path.join(ROOT, 'data', lang, 'ui.js'), `${GENERATED}window.BIBLE_UI = ${JSON.stringify(read(`${dir}/ui.json`))};\nBibleView.translate();\n`);
 }
 
 const md = ['# Промпты для картинок (Gemini)', '',

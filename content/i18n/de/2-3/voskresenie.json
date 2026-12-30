@@ -1,0 +1,19 @@
+{
+  "id": "voskresenie",
+  "title": "Jesus lebt!",
+  "ref": "Johannes 20,1–18",
+  "testament": "nt",
+  "summary": "Maria weint im Garten: Wo ist Jesus? Da ruft jemand ihren Namen. Es ist Jesus! Jesus lebt!",
+  "pages": [
+    { "text": "Maria ist traurig: Jesus ist am Kreuz gestorben. Er lag in einer Höhle. Am Morgen kommt Maria in den Garten. Die Höhle ist offen!", "image": "voskresenie", "panel": 1 },
+    { "text": "Die Freunde von Jesus laufen zur Höhle. Schnell, schnell! Wo ist Jesus?", "image": "voskresenie", "panel": 2 },
+    { "text": "Hier hat Jesus gelegen. Jetzt ist der Platz leer. Nur weiße Tücher liegen da. Wo ist Jesus?", "image": "voskresenie", "panel": 3 },
+    { "text": "Maria weint: Wo ist Jesus? Da sitzen zwei helle Engel in der Höhle! Sie fragen: „Warum weinst du?“", "image": "voskresenie", "panel": 4 },
+    { "text": "Wer ist da im Garten? Er ruft: „Maria!“ Es ist Jesus! Jesus lebt!", "image": "voskresenie", "panel": 5 },
+    { "text": "Maria weint nicht mehr. Sie sagt den Freunden: „Ich habe Jesus gesehen!“ Gott hat ihn wieder lebendig gemacht! Jesus lebt!", "image": "voskresenie", "panel": 6 }
+  ],
+  "thought": "Jesus lebt, und er ist immer bei uns.",
+  "show": ["Wo ist der große runde Stein?", "Wer läuft da?", "Wo sind die zwei Engel?", "Wo ist Jesus?"],
+  "play": "Macht euch zusammen ganz klein und fragt leise: „Wo ist Jesus?“ Dann springt hoch, streckt die Arme in die Luft und ruft laut: „Jesus lebt!“",
+  "prayer": "Jesus, du lebst! Danke, dass du bei mir bist. Amen."
+}

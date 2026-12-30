@@ -1,0 +1,20 @@
+{
+  "id": "rozhdenie-isaaka",
+  "title": "Der kleine Isaak",
+  "ref": "1. Mose 21,1–7",
+  "testament": "ot",
+  "summary": "Abraham und Sara warten lange auf ein Baby. Gott hält, was er verspricht: Isaak ist da!",
+  "pages": [
+    { "text": "Es ist Nacht. Am Himmel leuchten die Sterne. Gott hat versprochen: „Abraham, du bekommst einen Sohn!“", "image": "rozhdenie-isaaka", "panel": 1 },
+    { "text": "Abraham wartet auf das Baby. Und Sara wartet im Zelt. Sie warten ganz, ganz lange. Aber Gott hat sie nicht vergessen!", "image": "rozhdenie-isaaka", "panel": 1 },
+    { "text": "Wen hat Sara da im Arm? Ein Baby! Gott hat es versprochen – und gemacht!", "image": "rozhdenie-isaaka", "panel": 2 },
+    { "text": "Psst! Das Baby schläft. Papa Abraham streichelt ihm über den Kopf.", "image": "rozhdenie-isaaka", "panel": 2 },
+    { "text": "Abraham hebt seinen Sohn hoch. Schau mal, da ist er! Er heißt Isaak. Gott hat es versprochen – und gemacht!", "image": "rozhdenie-isaaka", "panel": 3 },
+    { "text": "Mama Sara lacht: hahaha! Und Papa Abraham lacht: hahaha!", "image": "rozhdenie-isaaka", "panel": 4 },
+    { "text": "Sara sagt: „Gott hat mir das Lachen geschenkt!“ Gott hat es versprochen – und gemacht!", "image": "rozhdenie-isaaka", "panel": 4 }
+  ],
+  "thought": "Gott hält, was er verspricht.",
+  "show": ["Wo sind die Sterne?", "Wo ist der kleine Isaak?", "Wer hat einen weißen Bart?", "Wo lacht Sara?"],
+  "play": "Wiegt zusammen einen Teddy oder eine Puppe und flüstert: „Psst, das Baby schläft.“ Dann hebt den Teddy hoch in die Luft und lacht vor Freude: hahaha!",
+  "prayer": "Lieber Gott, du denkst an mich. Danke! Amen."
+}
