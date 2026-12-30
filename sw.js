@@ -5,7 +5,7 @@
 // Все тексты сохраняются при установке; картинка сохраняется, когда историю открыли хотя бы раз.
 // SHELL_CACHE поднимать при изменении этого файла или списка SHELL.
 // MEDIA_CACHE не менять: иначе у всех сотрутся сохранённые картинки.
-const SHELL_CACHE = 'bible-kids-shell-v3';
+const SHELL_CACHE = 'bible-kids-shell-v4';
 const MEDIA_CACHE = 'bible-kids-media-v1';
 
 const SHELL = [
@@ -19,6 +19,13 @@ const SHELL = [
   'karta/style.css',
   'karta/icons.js',
   'karta/app.js',
+  'film/',
+  'film/index.html',
+  'film/style.css',
+  'film/film.js',
+  'film/lands.js',
+  'film/sizes.js',
+  'film/road.js',
   'data/stories.js',
   'data/stories-2-3.js',
   'data/stories-7-10.js',
@@ -48,7 +55,7 @@ self.addEventListener('activate', (event) => {
 });
 
 function isMedia(url) {
-  return (url.origin === self.location.origin && /\/(images|icons)\//.test(url.pathname))
+  return (url.origin === self.location.origin && /\/(images|icons|film\/img)\//.test(url.pathname))
     || url.hostname === 'fonts.googleapis.com'
     || url.hostname === 'fonts.gstatic.com';
 }

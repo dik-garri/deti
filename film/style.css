@@ -1,0 +1,54 @@
+/* Вид «Мульт» поверх karta/style.css: карта из кадров и тёплая палитра. */
+:root { --ink: #43202c; --soft: #7a5560; --paper: #fff9ee; --line: #ecd9bd; --road: #fff6dc; --deep: #b5281f; --paint: #d8392b; }
+body, .bar, .index, .strip, .tool, .btn, .views, .filters button, .books button, .ages button { background-color: #fff9ee; }
+.map.film { background: #e9c39a; isolation: isolate; }
+.stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.spy { position: absolute; left: 0; width: 100%; z-index: -1; }
+.back, .front { position: absolute; inset: 0; }
+.back > div, .front > section { position: absolute; left: 0; top: 0; width: 100%; }
+.stage img { max-width: none; pointer-events: none; position: absolute; }
+.soil { position: absolute; left: 0; right: 0; }
+.stage canvas { position: absolute; left: 0; }
+.ftitle { position: absolute; width: 460px; text-align: center; color: #43202c; }
+.ftitle h2 { margin: 0; font: 700 76px/.92 var(--label); letter-spacing: .005em; text-shadow: 0 0 22px rgba(255, 242, 216, .95), 0 0 6px rgba(255, 242, 216, .75), 0 1.5px 0 rgba(255, 250, 236, .9); }
+.ftitle p { margin: 2px 0 0; font: 700 22px/1.2 var(--label); text-shadow: 0 0 10px #fff0d4, 0 0 4px #fff0d4, 0 0 2px #fff0d4; }
+/* ночь: светлое название (ink: 'moon' в lands.js) */
+.ftitle.moon { color: #fff0c8; }
+.ftitle.moon h2 { text-shadow: 0 0 24px rgba(28, 34, 92, .95), 0 0 7px rgba(28, 34, 92, .85), 0 2px 0 rgba(24, 28, 78, .8); }
+.ftitle.moon p { text-shadow: 0 0 9px #1c2458, 0 0 4px #1c2458, 0 0 2px #1c2458; }
+.fstop { position: absolute; z-index: 2; display: flex; align-items: center; color: inherit; text-decoration: none; }
+.fdisc { position: relative; flex: none; width: 92px; height: 92px; transition: transform .18s; }
+.fdisc img { position: absolute; }
+.fdisc::before { content: ''; position: absolute; left: 12px; top: 20px; width: 128px; height: 74px; border-radius: 50%; transform: rotate(-9deg); background: radial-gradient(closest-side, rgba(92, 44, 56, .62) 35%, rgba(92, 44, 56, .30) 68%, rgba(92, 44, 56, 0)); }
+.fdisc::after { content: ''; position: absolute; left: 9px; top: 9px; width: 74px; height: 74px; border-radius: 50%; box-shadow: inset 5px 4px 7px rgba(62, 18, 34, .50); }
+.next .fdisc { animation: breathe 2.6s ease-in-out infinite; }
+.next .fdisc .ring { filter: drop-shadow(0 0 12px rgba(255, 214, 110, .95)); }
+.fname { position: relative; padding: 4px 11px 5px; border-radius: 13px; font: 700 21px/1 var(--label); text-wrap: balance; background: linear-gradient(#fff6e3, #fbe5c0); box-shadow: 0 1px 0 #fffaf0 inset, 3px 4px 7px rgba(96, 44, 48, .34); }
+.read .fname { color: #7d2119; }
+.next .fname { color: #43202c; background: linear-gradient(#ffe9a8, #fbc95e); }
+.wide .fstop { flex-direction: column; width: 176px; margin: -46px 0 0 -88px; gap: 9px; text-align: center; }
+.narrow .fstop { width: 262px; gap: 13px; margin: -46px 0 0 -46px; }
+.narrow .fstop.left { flex-direction: row-reverse; margin-left: -216px; text-align: right; }
+.narrow .fname { font-size: 22px; }
+.fstop:focus-visible { outline: 4px solid #43202c; outline-offset: 4px; border-radius: 14px; }
+@media (hover: hover) { .fstop:hover .fdisc { transform: scale(1.07); } }
+.front .man { z-index: 1; }
+@keyframes breathe { 50% { transform: scale(1.045); } }
+@media (prefers-reduced-motion: reduce) { .next .fdisc { animation: none; } .fdisc { transition: none; } }
+.fstop { transition: opacity .2s; }
+.fstop.dim { opacity: .22; }
+.map.film .ftitle h2:focus, .map.film .ftitle h2:focus-visible { outline: none; box-shadow: none; }
+/* миниатюры местностей и значки историй вместо рисованных */
+.ic img, .disc img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.strip .ic img, .place .ic img { border-radius: 8px; }
+.go .ic, .disc, .hit .ic { padding: 0; overflow: visible; }
+.go .ic, .disc { background: #fff3dc; border-radius: 50%; }
+.ic img[src*="/i/"], .disc img[src*="/i/"] { object-fit: contain; }
+.strip button, .place { background: #fff3dc; }
+.place { background-image: linear-gradient(90deg, rgba(216, 57, 43, .16) calc(var(--part, 0) * 100%), transparent 0); }
+.fvista { width: 100%; height: 100%; background: 50% 58% / cover; }
+.fsoil { position: absolute; inset: 0; background: 50% 0 / 1600px auto; }
+.way .near, .way .done { text-shadow: 0 0 8px #fff0d4, 0 0 3px #fff0d4, 0 0 2px #fff0d4; }
+.verse, .before { background: #fdeed0; }
+/* переключателя видов нет, поэтому название помещается и на телефоне */
+@media (max-width: 560px) { :root:not(.on-story) body:not(.on-story) .bar-brand { display: block; font-size: 23px; } }

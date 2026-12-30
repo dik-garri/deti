@@ -4,9 +4,12 @@
 // Новый возраст = content/ages/<id> + строка в AGES + сборка (tools/build.mjs) + файл в SHELL.
 (function () {
   'use strict';
+  // hidden — вид спрятан: его адрес открывает показанный вид. Чтобы вернуть, убрать hidden.
+  // Когда показан один вид, переключателя на странице нет.
   var VIEWS = [
-    { id: 'list', name: 'Список', path: '' },
-    { id: 'map', name: 'Карта', path: 'karta/' }
+    { id: 'list', name: 'Список', path: '', hidden: true },
+    { id: 'map', name: 'Карта', path: 'karta/', hidden: true },
+    { id: 'film', name: 'Мульт', path: 'film/' }
   ];
   // У каждого возраста свой файл с текстами и свои отметки «прочитано».
   var AGES = [
@@ -27,17 +30,20 @@
     return AGES.filter(function (a) { return a.id === id; })[0] || AGES[1];
   }
   var age = savedAge();
-  function other(id) { return VIEWS.filter(function (v) { return v.id === id && id !== own; })[0]; }
+  var SHOWN = VIEWS.filter(function (v) { return !v.hidden; });
+  var spare = !SHOWN.some(function (v) { return v.id === own; }); // этот вид спрятан
+  function other(id) { return SHOWN.filter(function (v) { return v.id === id && id !== own; })[0]; }
+  function fallback() { return spare ? SHOWN[0] : null; }
   function url(v) { return root + v.path + (location.protocol === 'file:' ? 'index.html' : '') + location.hash; }
   function onGuide() { return GUIDE.test(location.hash); }
 
-  // Переадресует только корень сайта, поэтому петли быть не может. По кнопке «Назад» не переадресуем:
+  // Переадресуют только корень сайта и спрятанные виды, поэтому петли быть не может. По кнопке «Назад» не переадресуем:
   // показываем ту страницу, на которую вернулись, и запоминаем её вид.
-  function cameBack() { if (saved() && !onGuide()) save(own); }
+  function cameBack() { if (saved() && !spare && !onGuide()) save(own); }
   var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
-  var target = own === 'list' && !onGuide() && other(saved());
+  var target = (own === 'list' || spare) && !onGuide() && (other(saved()) || fallback());
   var leaving = false;
-  if (nav && nav.type === 'back_forward') cameBack();
+  if (nav && nav.type === 'back_forward' && !spare) cameBack();
   else if (target) {
     leaving = true;
     document.documentElement.style.display = 'none'; // чтобы список не мелькнул
@@ -53,7 +59,7 @@
     document.querySelectorAll('[data-views] a').forEach(function (a) { a.href = url(other(a.getAttribute('data-to'))); });
   }
   addEventListener('hashchange', function (e) {
-    var from = e.oldURL.match(GUIDE), back = from && !onGuide() && other(from[1] || saved());
+    var from = e.oldURL.match(GUIDE), back = from && !onGuide() && (other(from[1] || saved()) || fallback());
     if (back) { e.stopImmediatePropagation(); location.replace(url(back)); return; } // из памятки — в свой вид
     links();
   });
@@ -78,7 +84,8 @@
       });
     });
     document.querySelectorAll('[data-views]').forEach(function (box) {
-      VIEWS.forEach(function (v) {
+      if (SHOWN.length < 2) { box.style.display = 'none'; return; }
+      SHOWN.forEach(function (v) {
         var n = document.createElement(v.id === own ? 'span' : 'a');
         n.textContent = v.name;
         if (v.id === own) n.setAttribute('aria-current', 'true');
@@ -173,7 +180,7 @@
   }
 
   window.BibleView = {
-    mount: mount, leaving: leaving, age: age.id, readKey: age.read,
+    mount: mount, leaving: leaving, id: own, age: age.id, readKey: age.read,
     data: data, find: find, parts: parts, pages: pages, crop: crop, words: words
   };
 })();

@@ -1,6 +1,6 @@
 (function () {
   'use strict';
-  var ART = window.KARTA_ART;
+  var ART = window.KARTA_ART, FILM = window.KARTA_FILM; // FILM — вид «Мульт» (film/): тот же код, другая карта и картинки
   var VIEW = window.BibleView, DATA = window.BIBLE_STORIES || { stories: [], catalog: [] }; // assets/view.js
   var STORIES = DATA.stories;
   var N = STORIES.length, BY_ID = {};
@@ -72,7 +72,12 @@
     (kids || []).forEach(function (c) { if (c) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
     return n;
   }
-  function icon(ref, cls) { return el('span', { class: cls || 'ic', 'aria-hidden': 'true', html: '<svg viewBox="0 0 ' + (ref.charAt(0) === 'l' ? '240 170' : '64 64') + '"><use href="#' + ref + '"/></svg>' }); }
+  function icon(ref, cls) {
+    var id = ref.slice(2), pic = FILM && (ref.charAt(0) === 'l' ? FILM.land(id) : ref.charAt(0) === 'i' ? FILM.story(regionOf[id], id) : '');
+    if (pic) return el('span', { class: cls || 'ic', 'aria-hidden': 'true', html: pic });
+    return el('span', { class: cls || 'ic', 'aria-hidden': 'true', html: '<svg viewBox="0 0 ' + (ref.charAt(0) === 'l' ? '240 170' : '64 64') + '"><use href="#' + ref + '"/></svg>' }); }
+  var regionOf = {}; // картинка истории → местность
+  STORIES.forEach(function (s) { regionOf[s.art || s.id] = s.region.key; });
   function sign(s, cls) { return icon('i-' + (s.art || s.id), cls); }
   function norm(s) { return String(s || '').toLowerCase().replace(/ё/g, 'е'); }
   function plural(n, a, b, c) { var d = n % 10, h = n % 100; return d === 1 && h !== 11 ? a : d >= 2 && d <= 4 && (h < 10 || h >= 20) ? b : c; }
@@ -184,6 +189,7 @@
 
   function drawMap() {
     var map = $('map'), W = Math.floor(map.clientWidth); if (!W) return;
+    if (FILM) return drawFilm(W);
     var P = plan(W), html = '', box = [], nx = nextStory();
     drawMap.w = W;
     function hit(a) { return box.some(function (b) { return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }); }
@@ -263,6 +269,12 @@
     marks(); applyFilterToMap();
   }
 
+  function drawFilm(W) {
+    var P = FILM.draw({ map: $('map'), regions: REGIONS, isRead: isRead, next: nextStory(), onshow: applyFilterToMap });
+    REGIONS.forEach(function (r, i) { r.top = P.lands[i].top; r.h = P.lands[i].h; });
+    drawMap.w = W; drawMap.plan = P; applyFilterToMap();
+  }
+
   function marks() {
     var nx = nextStory();
     document.querySelectorAll('.road [data-id]').forEach(function (p) { p.classList.toggle('on', isRead(p.getAttribute('data-id'))); });
@@ -295,6 +307,7 @@
     if (location.hash.indexOf('#/s/') === 0) { pending = r; location.hash = '#/'; return; }
     var top = $('land-' + r.key).getBoundingClientRect().top + scrollY - barH();
     window.scrollTo({ top: Math.max(0, top - 4), behavior: 'auto' });
+    if (FILM) FILM.look();
     $('h-' + r.key).focus({ preventScroll: true });
     active();
   }
@@ -337,7 +350,7 @@
   function filtering() { return state.filter !== 'all' || !!state.q.trim(); }
   function applyFilterToMap() {
     var f = filtering();
-    document.querySelectorAll('.stop').forEach(function (a) { a.classList.toggle('dim', f && !matches(BY_ID[a.getAttribute('data-id')])); });
+    document.querySelectorAll('#map a[data-id]').forEach(function (a) { a.classList.toggle('dim', f && !matches(BY_ID[a.getAttribute('data-id')])); });
   }
   function row(s) {
     return el('a', { class: 'hit' + (isRead(s.id) ? ' read' : ''), href: '#/s/' + s.id }, [
@@ -431,7 +444,7 @@
     v.style.setProperty('--land', r.land[0]); v.style.setProperty('--land2', r.land[2]);
     document.title = s.title + ' — Истории из Библии';
     $('back-label').textContent = 'Карта: ' + r.name;
-    v.appendChild(el('div', { class: 'vista', html: heroSvg(s) }));
+    v.appendChild(el('div', { class: 'vista', html: FILM ? FILM.vista(r.key) : heroSvg(s) }));
 
     var pic;
     if (s.imageFile) {
@@ -469,7 +482,7 @@
     // Участок дороги: прошлая — эта — следующая
     var prev = STORIES[i - 1], next = STORIES[i + 1];
     var way = el('section', { class: 'way', 'aria-label': 'Дальше по дороге' }, [
-      el('div', { class: 'way-land', html: '<svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true">' + relief(r, 1000, 34, 400, 66, rng(i + 2)) + '</svg>' }),
+      el('div', { class: 'way-land', html: FILM ? FILM.soil(r.key) : '<svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMin slice" aria-hidden="true">' + relief(r, 1000, 34, 400, 66, rng(i + 2)) + '</svg>' }),
       el('div', { class: 'way-road', html: '<svg viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><path class="cas" d="M-10 45H610"/><path class="fil" d="M-10 45H610"/><path class="das" d="M-10 45H610"/><path class="paint a" d="M-10 45H300"/><path class="paint b" d="M300 45H610"/></svg>' }),
       el('div', { class: 'way-in' }, [
         prev ? el('a', { class: 'near prev', href: '#/s/' + prev.id }, [sign(prev, 'disc'), el('small', { text: 'Предыдущая' }), el('span', { text: prev.title })]) : el('span'),
@@ -490,7 +503,7 @@
       toast(on ? 'Дорога закрашена: «' + s.title + '»' : 'Отметка снята');
     });
     paintWay(); v.appendChild(way);
-    v.appendChild(el('footer', { class: 'foot' }, [el('a', { href: '../index.html#/rasskazchiku/map', text: 'Памятка рассказчику' })]));
+    v.appendChild(el('footer', { class: 'foot' }, [el('a', { href: '../index.html#/rasskazchiku/' + VIEW.id, text: 'Памятка рассказчику' })]));
   }
 
   // Страница книжки-картонки: сцена и одна-две фразы
@@ -555,7 +568,7 @@
     $('map').hidden = !!s; $('story').hidden = !s; chrome();
     if (s) { lastStory = s; renderStory(s); window.scrollTo(0, 0); if (route.ran) $('main').focus({ preventScroll: true }); }
     else {
-      document.title = 'Большая карта — Истории из Библии';
+      document.title = FILM ? 'Истории из Библии' : 'Большая карта — Истории из Библии';
       if (mapStale || drawMap.w !== Math.floor($('map').clientWidth)) { drawMap(); mapStale = false; }
       activeI = -1;
       if (pending) { var p = pending; pending = null; jump(p); }
