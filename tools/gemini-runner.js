@@ -17,14 +17,16 @@
   // Ждёт, пока pred() вернёт истину: проверка на каждое изменение DOM и на загрузку картинок.
   const waitFor = (pred, ms) => new Promise((resolve) => {
     let done = false;
-    const finish = (v) => { if (done) return; done = true; obs.disconnect(); document.removeEventListener('load', check, true); clearTimeout(tm); resolve(v); };
+    const finish = (v) => { if (done) return; done = true; obs.disconnect(); document.removeEventListener('load', check, true); clearTimeout(tm); clearInterval(iv); resolve(v); };
     const check = () => { if (window.__bkStop) return finish('stop'); try { const v = pred(); if (v) finish(v); } catch (e) { /* ждём дальше */ } };
     const obs = new MutationObserver(check);
     obs.observe(document.body, { childList: true, subtree: true, attributes: true, characterData: true });
     document.addEventListener('load', check, true);
     const tm = setTimeout(() => finish(null), ms);
+    const iv = setInterval(check, 5000); // если ответ уже пришёл и страница больше не меняется
     check();
   });
+  const LIMIT = /limit|try again later|quota|лимит/i;
   const bigImgs = () => [...document.querySelectorAll('img')].filter((i) => i.complete && i.naturalWidth >= 1000);
 
   async function one(item) {
@@ -56,6 +58,7 @@
       const busy = document.querySelector('button[aria-label*="Stop" i]');
       const resp = [...document.querySelectorAll('model-response')].filter((m) => !oldResp.has(m)).pop();
       const text = resp ? resp.innerText.trim() : '';
+      if (!busy && LIMIT.test(text)) return { text };
       if (!busy && Date.now() - t0 > 45000 && text && !/image is ready|creating your image/i.test(text)) return { text };
       return null;
     }, 300000);
@@ -89,10 +92,11 @@
       if (r.status === 'stopped') break;
       // Страница не та (нет поля ввода) — остановиться, а не прогонять всю очередь вхолостую.
       if (r.status === 'no-editor' || r.status === 'no-send') { window.__bkStop = true; break; }
+      // Лимит — не вина картинки: оставить её первой в очереди и остановиться.
+      if (r.status === 'text' && LIMIT.test(r.text)) { log({ id: '-', status: 'halt-limit' }); break; }
       const rest = JSON.parse(localStorage.getItem(KEY) || '[]').filter((x) => x.id !== item.id || x.retried !== item.retried);
       if (r.status !== 'ok' && !item.retried) rest.push({ ...item, retried: true });
       localStorage.setItem(KEY, JSON.stringify(rest));
-      if (r.status === 'text' && /limit|try again later|quota|лимит/i.test(r.text)) { log({ id: '-', status: 'halt-limit' }); break; }
     }
     window.__bkRunning = false;
   }
