@@ -1039,7 +1039,7 @@
   "key": "passage/chto-takoe-lyubov",
   "from": "13:4",
   "to": "13:8",
-  "text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things. Love never fails. But where there are prophecies, they will be done away with. Where there are various languages, they will cease. Where there is knowledge, it will be done away with.",
+  "text": "Love is patient and is kind. Love doesn’t envy. Love doesn’t brag, is not proud, doesn’t behave itself inappropriately, doesn’t seek its own way, is not provoked, takes no account of evil; doesn’t rejoice in unrighteousness, but rejoices with the truth; bears all things, believes all things, hopes all things, and endures all things. Love never fails.",
   "ref": "1 Corinthians 13:4–8"
  },
  {
@@ -1066,9 +1066,9 @@
  {
   "key": "passage/david-i-goliaf",
   "from": "17:45",
-  "to": "17:47",
-  "text": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied. Today, the LORD will deliver you into my hand. I will strike you and take your head from off you. I will give the dead bodies of the army of the Philistines today to the birds of the sky and to the wild animals of the earth, that all the earth may know that there is a God in Israel, and that all this assembly may know that the LORD doesn’t save with sword and spear; for the battle is the LORD’s, and he will give you into our hand.”",
-  "ref": "1 Samuel 17:45–47"
+  "to": "17:45",
+  "text": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of the LORD of Armies, the God of the armies of Israel, whom you have defied.”",
+  "ref": "1 Samuel 17:45"
  },
  {
   "key": "passage/david-i-ionafan",
@@ -1086,10 +1086,10 @@
  },
  {
   "key": "passage/david-shchadit-saula",
-  "from": "24:10",
-  "to": "24:11",
-  "text": "Behold, today your eyes have seen how the LORD had delivered you today into my hand in the cave. Some urged me to kill you, but I spared you. I said, ‘I will not stretch out my hand against my lord, for he is the LORD’s anointed.’ Moreover, my father, behold, yes, see the skirt of your robe in my hand; for in that I cut off the skirt of your robe and didn’t kill you, know and see that there is neither evil nor disobedience in my hand. I have not sinned against you, though you hunt for my life to take it.",
-  "ref": "1 Samuel 24:10–11"
+  "from": "24:16",
+  "to": "24:17",
+  "text": "It came to pass, when David had finished speaking these words to Saul, that Saul said, “Is that your voice, my son David?” Saul lifted up his voice and wept. He said to David, “You are more righteous than I; for you have done good to me, whereas I have done evil to you.”",
+  "ref": "1 Samuel 24:16–17"
  },
  {
   "key": "passage/desyat-prokazhennyh",
@@ -1135,10 +1135,10 @@
  },
  {
   "key": "passage/dospehi-bozhii",
-  "from": "6:14",
+  "from": "6:16",
   "to": "6:17",
-  "text": "Stand therefore, having the utility belt of truth buckled around your waist, and having put on the breastplate of righteousness, and having fitted your feet with the preparation of the Good News of peace, above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil one. And take the helmet of salvation, and the sword of the Spirit, which is the word of God.",
-  "ref": "Ephesians 6:14–17"
+  "text": "Above all, taking up the shield of faith, with which you will be able to quench all the fiery darts of the evil one. And take the helmet of salvation, and the sword of the Spirit, which is the word of God.",
+  "ref": "Ephesians 6:16–17"
  },
  {
   "key": "passage/drug-cherez-kryshu",
@@ -1150,9 +1150,9 @@
  {
   "key": "passage/dvenadcat-razvedchikov",
   "from": "14:7",
-  "to": "14:9",
-  "text": "“The land, which we passed through to spy it out, is an exceedingly good land. If the LORD delights in us, then he will bring us into this land, and give it to us: a land which flows with milk and honey. Only don’t rebel against the LORD, neither fear the people of the land; for they are bread for us. Their defense is removed from over them, and the LORD is with us. Don’t fear them.”",
-  "ref": "Numbers 14:7–9"
+  "to": "14:8",
+  "text": "The land, which we passed through to spy it out, is an exceedingly good land. If the LORD delights in us, then he will bring us into this land, and give it to us: a land which flows with milk and honey.",
+  "ref": "Numbers 14:7–8"
  },
  {
   "key": "passage/emmaus",
@@ -1170,16 +1170,16 @@
  },
  {
   "key": "passage/esfir-2",
-  "from": "7:3",
-  "to": "7:4",
-  "text": "Then Esther the queen answered, “If I have found favor in your sight, O king, and if it pleases the king, let my life be given me at my petition, and my people at my request. For we are sold, I and my people, to be destroyed, to be slain, and to perish. But if we had been sold for male and female slaves, I would have held my peace, although the adversary could not have compensated for the king’s loss.”",
-  "ref": "Esther 7:3–4"
+  "from": "7:5",
+  "to": "7:6",
+  "text": "Then King Ahasuerus said to Esther the queen, “Who is he, and where is he who dared presume in his heart to do so?” Esther said, “An adversary and an enemy, even this wicked Haman!”",
+  "ref": "Esther 7:5–6"
  },
  {
   "key": "passage/filipp-i-efiop",
   "from": "8:29",
   "to": "8:32",
-  "text": "The Spirit said to Philip, “Go near, and join yourself to this chariot.” Philip ran to him, and heard him reading Isaiah the prophet, and said, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” He begged Philip to come up and sit with him. Now the passage of the Scripture which he was reading was this, He was led as a sheep to the slaughter. As a lamb before his shearer is silent, so he doesn’t open his mouth.",
+  "text": "The Spirit said to Philip, “Go near, and join yourself to this chariot.” Philip ran to him, and heard him reading Isaiah the prophet, and said, “Do you understand what you are reading?” He said, “How can I, unless someone explains it to me?” He begged Philip to come up and sit with him. Now the passage of the Scripture which he was reading was this, “He was led as a sheep to the slaughter. As a lamb before his shearer is silent, so he doesn’t open his mouth.”",
   "ref": "Acts 8:29–32"
  },
  {
@@ -1296,10 +1296,10 @@
  },
  {
   "key": "passage/iona-1",
-  "from": "2:2",
+  "from": "2:3",
   "to": "2:4",
-  "text": "I called because of my affliction to the LORD. He answered me. Out of the belly of Sheol I cried. You heard my voice. For you threw me into the depths, in the heart of the seas. The flood was all around me. All your waves and your billows passed over me. I said, ‘I have been banished from your sight; yet I will look again toward your holy temple.’",
-  "ref": "Jonah 2:2–4"
+  "text": "You threw me into the depths, in the heart of the seas. The flood was all around me. All your waves and your billows passed over me. I said, ‘I have been banished from your sight; yet I will look again toward your holy temple.’",
+  "ref": "Jonah 2:3–4"
  },
  {
   "key": "passage/iona-2",
@@ -1310,10 +1310,10 @@
  },
  {
   "key": "passage/iosif-1",
-  "from": "37:26",
+  "from": "37:27",
   "to": "37:28",
-  "text": "Judah said to his brothers, “What profit is it if we kill our brother and conceal his blood? Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him. Midianites who were merchants passed by, and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty pieces of silver. The merchants brought Joseph into Egypt.",
-  "ref": "Genesis 37:26–28"
+  "text": "“Come, and let’s sell him to the Ishmaelites, and not let our hand be on him; for he is our brother, our flesh.” His brothers listened to him. Midianites who were merchants passed by, and they drew and lifted up Joseph out of the pit, and sold Joseph to the Ishmaelites for twenty pieces of silver. The merchants brought Joseph into Egypt.",
+  "ref": "Genesis 37:27–28"
  },
  {
   "key": "passage/iosif-2",
@@ -1333,7 +1333,7 @@
   "key": "passage/iosif-4",
   "from": "45:4",
   "to": "45:5",
-  "text": "Joseph said to his brothers, “Come near to me, please.” They came near. He said, I am Joseph, your brother, whom you sold into Egypt. Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.",
+  "text": "Joseph said to his brothers, “Come near to me, please.” They came near. He said, “I am Joseph, your brother, whom you sold into Egypt. Now don’t be grieved, nor angry with yourselves, that you sold me here, for God sent me before you to preserve life.”",
   "ref": "Genesis 45:4–5"
  },
  {
@@ -1431,7 +1431,7 @@
   "key": "passage/manna",
   "from": "16:13",
   "to": "16:15",
-  "text": "In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp. When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground. When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, It is the bread which the LORD has given you to eat.",
+  "text": "In the evening, quail came up and covered the camp; and in the morning the dew lay around the camp. When the dew that lay had gone, behold, on the surface of the wilderness was a small round thing, small as the frost on the ground. When the children of Israel saw it, they said to one another, “What is it?” For they didn’t know what it was. Moses said to them, “It is the bread which the LORD has given you to eat.”",
   "ref": "Exodus 16:13–15"
  },
  {
@@ -1571,7 +1571,7 @@
   "key": "passage/omovenie-nog",
   "from": "13:12",
   "to": "13:15",
-  "text": "So when he had washed their feet, put his outer garment back on, and sat down again, he said to them, Do you know what I have done to you? You call me, ‘Teacher’ and ‘Lord.’ You say so correctly, for so I am. If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet. For I have given you an example, that you should also do as I have done to you.",
+  "text": "So when he had washed their feet, put his outer garment back on, and sat down again, he said to them, “Do you know what I have done to you? You call me, ‘Teacher’ and ‘Lord.’ You say so correctly, for so I am. If I then, the Lord and the Teacher, have washed your feet, you also ought to wash one another’s feet. For I have given you an example, that you should also do as I have done to you.”",
   "ref": "John 13:12–15"
  },
  {
@@ -1605,9 +1605,9 @@
  {
   "key": "passage/pavel-i-sila-poyut",
   "from": "16:25",
-  "to": "16:28",
-  "text": "But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them. Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened, and everyone’s bonds were loosened. The jailer, being roused out of sleep and seeing the prison doors open, drew his sword and was about to kill himself, supposing that the prisoners had escaped. But Paul cried with a loud voice, saying, “Don’t harm yourself, for we are all here!”",
-  "ref": "Acts 16:25–28"
+  "to": "16:26",
+  "text": "But about midnight Paul and Silas were praying and singing hymns to God, and the prisoners were listening to them. Suddenly there was a great earthquake, so that the foundations of the prison were shaken; and immediately all the doors were opened, and everyone’s bonds were loosened.",
+  "ref": "Acts 16:25–26"
  },
  {
   "key": "passage/perehod-iordana",
@@ -1682,16 +1682,16 @@
  {
   "key": "passage/raav",
   "from": "2:9",
-  "to": "2:11",
-  "text": "I know that the LORD has given you the land, and that the fear of you has fallen upon us, and that all the inhabitants of the land melt away before you. For we have heard how the LORD dried up the water of the Red Sea before you, when you came out of Egypt; and what you did to the two kings of the Amorites, who were beyond the Jordan, to Sihon and to Og, whom you utterly destroyed. As soon as we had heard it, our hearts melted, and there wasn’t any more spirit in any man, because of you: for the LORD your God, he is God in heaven above, and on earth beneath.",
-  "ref": "Joshua 2:9–11"
+  "to": "2:10",
+  "text": "I know that the LORD has given you the land, and that the fear of you has fallen upon us, and that all the inhabitants of the land melt away before you. For we have heard how the LORD dried up the water of the Red Sea before you, when you came out of Egypt.",
+  "ref": "Joshua 2:9–10"
  },
  {
   "key": "passage/revekka-u-kolodca",
-  "from": "24:12",
-  "to": "24:14",
-  "text": "“LORD, the God of my master Abraham, please give me success today, and show kindness to my master Abraham. Behold, I am standing by the spring of water. The daughters of the men of the city are coming out to draw water. Let it happen, that the young lady to whom I will say, ‘Please let down your pitcher, that I may drink,’ then she says, ‘Drink, and I will also give your camels a drink,’—let her be the one you have appointed for your servant Isaac. By this I will know that you have shown kindness to my master.”",
-  "ref": "Genesis 24:12–14"
+  "from": "24:17",
+  "to": "24:20",
+  "text": "The servant ran to meet her, and said, “Please give me a drink, a little water from your pitcher.” She said, “Drink, my lord.” She hurried, and let down her pitcher on her hand, and gave him a drink. When she had finished giving him a drink, she said, “I will also draw for your camels, until they have finished drinking.” She hurried, and emptied her pitcher into the trough, and ran again to the well to draw, and drew for all his camels.",
+  "ref": "Genesis 24:17–20"
  },
  {
   "key": "passage/rozhdenie-iisusa",
@@ -1702,10 +1702,10 @@
  },
  {
   "key": "passage/rozhdenie-isaaka",
-  "from": "21:1",
+  "from": "21:2",
   "to": "21:3",
-  "text": "The LORD visited Sarah as he had said, and the LORD did to Sarah as he had spoken. Sarah conceived, and bore Abraham a son in his old age, at the set time of which God had spoken to him. Abraham called his son who was born to him, whom Sarah bore to him, Isaac.",
-  "ref": "Genesis 21:1–3"
+  "text": "Sarah conceived, and bore Abraham a son in his old age, at the set time of which God had spoken to him. Abraham called his son who was born to him, whom Sarah bore to him, Isaac.",
+  "ref": "Genesis 21:2–3"
  },
  {
   "key": "passage/ruf-1",
@@ -1774,7 +1774,7 @@
   "key": "passage/solomon-prosit-mudrosti",
   "from": "3:11",
   "to": "3:13",
-  "text": "God said to him, Because you have asked this thing, and have not asked for yourself long life, nor have you asked for riches for yourself, nor have you asked for the life of your enemies, but have asked for yourself understanding to discern justice, behold, I have done according to your word. Behold, I have given you a wise and understanding heart, so that there has been no one like you before you, and after you none will arise like you. I have also given you that which you have not asked, both riches and honor, so that there will not be any among the kings like you for all your days.",
+  "text": "God said to him, “Because you have asked this thing, and have not asked for yourself long life, nor have you asked for riches for yourself, nor have you asked for the life of your enemies, but have asked for yourself understanding to discern justice, behold, I have done according to your word. Behold, I have given you a wise and understanding heart, so that there has been no one like you before you, and after you none will arise like you. I have also given you that which you have not asked, both riches and honor, so that there will not be any among the kings like you for all your days.”",
   "ref": "1 Kings 3:11–13"
  },
  {
@@ -1809,7 +1809,7 @@
   "key": "passage/tainaya-vecherya",
   "from": "22:19",
   "to": "22:20",
-  "text": "He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.” Likewise, he took the cup after supper, saying, This cup is the new covenant in my blood, which is poured out for you.",
+  "text": "He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.” Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you.”",
   "ref": "Luke 22:19–20"
  },
  {
@@ -1835,17 +1835,17 @@
  },
  {
   "key": "passage/tri-gostya",
-  "from": "18:12",
+  "from": "18:13",
   "to": "18:15",
-  "text": "Sarah laughed within herself, saying, “After I have grown old will I have pleasure, my lord being old also?” The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’ Is anything too hard for the LORD? At the set time I will return to you, when the season comes around, and Sarah will have a son.” Then Sarah denied it, saying, “I didn’t laugh,” for she was afraid. He said, “No, but you did laugh.”",
-  "ref": "Genesis 18:12–15"
+  "text": "The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’ Is anything too hard for the LORD? At the set time I will return to you, when the season comes around, and Sarah will have a son.” Then Sarah denied it, saying, “I didn’t laugh,” for she was afraid. He said, “No, but you did laugh.”",
+  "ref": "Genesis 18:13–15"
  },
  {
   "key": "passage/valaam-i-oslica",
-  "from": "22:28",
+  "from": "22:30",
   "to": "22:31",
-  "text": "The LORD opened the mouth of the donkey, and she said to Balaam, “What have I done to you, that you have struck me these three times?” Balaam said to the donkey, “Because you have mocked me, I wish there were a sword in my hand, for now I would have killed you.” The donkey said to Balaam, “Am I not your donkey, on which you have ridden all your life long until today? Was I ever in the habit of doing so to you?” He said, “No.” Then the LORD opened the eyes of Balaam, and he saw the LORD’s angel standing in the way, with his sword drawn in his hand; and he bowed his head, and fell on his face.",
-  "ref": "Numbers 22:28–31"
+  "text": "The donkey said to Balaam, “Am I not your donkey, on which you have ridden all your life long until today? Was I ever in the habit of doing so to you?” He said, “No.” Then the LORD opened the eyes of Balaam, and he saw the LORD’s angel standing in the way, with his sword drawn in his hand; and he bowed his head, and fell on his face.",
+  "ref": "Numbers 22:30–31"
  },
  {
   "key": "passage/vartimei",
@@ -1871,9 +1871,9 @@
  {
   "key": "passage/vifleem-obeshchanie",
   "from": "5:2",
-  "to": "5:4",
-  "text": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times. Therefore he will abandon them until the time that she who is in labor gives birth. Then the rest of his brothers will return to the children of Israel. He shall stand, and shall shepherd in the strength of the LORD, in the majesty of the name of the LORD his God. They will live, for then he will be great to the ends of the earth.",
-  "ref": "Micah 5:2–4"
+  "to": "5:2",
+  "text": "But you, Bethlehem Ephrathah, being small among the clans of Judah, out of you one will come out to me who is to be ruler in Israel; whose goings out are from of old, from ancient times.",
+  "ref": "Micah 5:2"
  },
  {
   "key": "passage/voda-iz-skaly",
@@ -1921,7 +1921,7 @@
   "key": "passage/zavtrak-na-beregu",
   "from": "21:15",
   "to": "21:17",
-  "text": "So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Feed my lambs.” He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Tend my sheep.” He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, Feed my sheep.",
+  "text": "So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Feed my lambs.” He said to him again a second time, “Simon, son of Jonah, do you love me?” He said to him, “Yes, Lord; you know that I have affection for you.” He said to him, “Tend my sheep.” He said to him the third time, “Simon, son of Jonah, do you have affection for me?” Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.” Jesus said to him, “Feed my sheep.”",
   "ref": "John 21:15–17"
  },
  {
@@ -2089,7 +2089,7 @@
   "key": "memory/doch-iaira",
   "from": "5:36",
   "to": "5:36",
-  "text": "But Jesus, when he heard the message spoken, immediately said to the ruler of the synagogue, “Don’t be afraid, only believe.”",
+  "text": "Don’t be afraid, only believe.",
   "ref": "Mark 5:36"
  },
  {
@@ -2236,7 +2236,7 @@
   "key": "memory/iisus-idyot-po-vode",
   "from": "14:27",
   "to": "14:27",
-  "text": "But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”",
+  "text": "Cheer up! It is I! Don’t be afraid.",
   "ref": "Matthew 14:27"
  },
  {
@@ -2290,10 +2290,10 @@
  },
  {
   "key": "memory/iosif-3",
-  "from": "41:16",
-  "to": "41:16",
-  "text": "Joseph answered Pharaoh, saying, “It isn’t in me. God will give Pharaoh an answer of peace.”",
-  "ref": "Genesis 41:16"
+  "from": "40:8",
+  "to": "40:8",
+  "text": "Don’t interpretations belong to God?",
+  "ref": "Genesis 40:8"
  },
  {
   "key": "memory/iosif-4",
@@ -2885,10 +2885,10 @@
  },
  {
   "key": "memory/zavtrak-na-beregu",
-  "from": "21:17",
-  "to": "21:17",
-  "text": "Lord, you know everything. You know that I have affection for you.",
-  "ref": "John 21:17"
+  "from": "10:27",
+  "to": "10:27",
+  "text": "My sheep hear my voice, and I know them, and they follow me.",
+  "ref": "John 10:27"
  },
  {
   "key": "memory/zolotoi-telec",

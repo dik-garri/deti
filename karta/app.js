@@ -459,6 +459,12 @@
 
   // ── История ──
   function block(sign, cls, title, kids) { return el('section', { class: 'part ' + cls }, [el('h2', null, [icon('g-' + sign), title])].concat(kids)); }
+  // В английских стихах уже есть “…” прямой речи: вторую такую же пару снаружи не ставим.
+  function quoted(t) {
+    var q = T('«{t}»', { t: t });
+    return q[0] !== '«' && t.indexOf(q[0]) >= 0 ? t : q;
+  }
+
   function renderStory(s) {
     var v = $('story'), r = s.region, i = s.pos; v.innerHTML = ''; sprite();
     v.style.setProperty('--land', r.land[0]); v.style.setProperty('--land2', r.land[2]);
@@ -492,7 +498,7 @@
       el('div', { class: 'reading' }, s.paragraphs.map(function (p) { return el('p', { class: /^\s*[—–-]\s/.test(p) ? 'speech' : null, text: p }); }))];
     var text = el('div', { class: 'sheet' }, reading.concat((hasText(s) ? VIEW.parts(s) : []).map(function (p) {
       return block(p.kind, p.kind, p.title, p.verse
-        ? [el('blockquote', null, [el('p', { text: T('«{t}»', { t: p.verse.text.replace(/^«|»$/g, '') }) }), el('footer', { text: T('{t}, Синодальный перевод', { t: p.verse.ref }) })])]
+        ? [el('blockquote', null, [el('p', { text: quoted(p.verse.text.replace(/^«|»$/g, '')) }), el('footer', { text: T('{t}, Синодальный перевод', { t: p.verse.ref }) })])]
         : p.text ? [el('p', { text: p.text })]
         : [el(p.steps ? 'ol' : 'ul', null, (p.steps || p.list).map(function (t) { return el('li', { text: t }); }))]);
     })));
