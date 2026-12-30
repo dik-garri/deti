@@ -178,7 +178,7 @@
   "key": "verse/drug-cherez-kryshu",
   "from": "2:5",
   "to": "2:5",
-  "text": "Da aber Jesus ihren Glauben sah, sprach er zu dem Gichtbrüchigen: Mein Sohn, deine Sünden sind dir vergeben.",
+  "text": "Mein Sohn, deine Sünden sind dir vergeben.",
   "ref": "Markus 2,5"
  },
  {
@@ -204,10 +204,10 @@
  },
  {
   "key": "verse/esfir-2",
-  "from": "9:22",
-  "to": "9:22",
-  "text": "Ihre Schmerzen in Freude und ihr Leid in gute Tage verkehrt war.",
-  "ref": "Ester 9,22"
+  "from": "8:16",
+  "to": "8:16",
+  "text": "Den Juden aber war Licht und Freude und Wonne und Ehre gekommen.",
+  "ref": "Ester 8,16"
  },
  {
   "key": "verse/filipp-i-efiop",
@@ -346,7 +346,7 @@
   "key": "verse/iosif-1",
   "from": "37:3",
   "to": "37:3",
-  "text": "Israel aber hatte Joseph lieber als alle seine Kinder, darum dass er ihn im Alter gezeugt hatte; und machte ihm einen bunten Rock.",
+  "text": "Israel aber hatte Joseph lieber als alle seine Kinder.",
   "ref": "1. Mose 37,3"
  },
  {
@@ -388,7 +388,7 @@
   "key": "verse/isav-i-iakov",
   "from": "25:21",
   "to": "25:21",
-  "text": "Isaak aber bat den Herrn für sein Weib, denn sie war unfruchtbar. Und der Herr ließ sich erbitten, und Rebekka, sein Weib, ward schwanger.",
+  "text": "Und der Herr ließ sich erbitten, und Rebekka, sein Weib, ward schwanger.",
   "ref": "1. Mose 25,21"
  },
  {
@@ -668,7 +668,7 @@
   "key": "verse/plody-duha",
   "from": "5:22",
   "to": "5:23",
-  "text": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut, Keuschheit. Wider solche ist das Gesetz nicht.",
+  "text": "Die Frucht aber des Geistes ist Liebe, Freude, Friede, Geduld, Freundlichkeit, Gütigkeit, Glaube, Sanftmut.",
   "ref": "Galater 5,22–23"
  },
  {
@@ -736,10 +736,10 @@
  },
  {
   "key": "verse/rozhdenie-isaaka",
-  "from": "21:1",
-  "to": "21:1",
-  "text": "Und der Herr suchte heim Sara, wie er geredet hatte, und tat mit ihr, wie er geredet hatte.",
-  "ref": "1. Mose 21,1"
+  "from": "21:6",
+  "to": "21:6",
+  "text": "Gott hat mir ein Lachen zugerichtet.",
+  "ref": "1. Mose 21,6"
  },
  {
   "key": "verse/ruf-1",
@@ -766,7 +766,7 @@
   "key": "verse/samson",
   "from": "13:24",
   "to": "13:24",
-  "text": "Und das Weib gebar einen Sohn und hieß ihn Simson. Und der Knabe wuchs, und der Herr segnete ihn.",
+  "text": "Und der Knabe wuchs, und der Herr segnete ihn.",
   "ref": "Richter 13,24"
  },
  {
@@ -801,7 +801,7 @@
   "key": "verse/skiniya",
   "from": "40:34",
   "to": "40:34",
-  "text": "Da bedeckte die Wolke die Hütte des Stifts, und die Herrlichkeit des Herrn füllte die Wohnung.",
+  "text": "Und die Herrlichkeit des Herrn füllte die Wohnung.",
   "ref": "2. Mose 40,34"
  },
  {
