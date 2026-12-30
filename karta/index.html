@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script src="../assets/view.js" data-view="map"></script>
+  <title>Большая карта — Истории из Библии</title>
+  <meta name="description" content="138 библейских историй для детей 4–6 лет на одной нарисованной дороге: от Эдемского сада до Нового Иерусалима.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Истории">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Andika:ital,wght@0,400;0,700;1,400&family=Yanone+Kaffeesatz:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <div id="sprite" aria-hidden="true"></div>
+
+  <header class="bar">
+    <a class="bar-brand" href="#/">Истории из Библии</a>
+    <a class="bar-back" href="#/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span id="back-label">На карту</span></a>
+    <nav class="views" data-views aria-label="Вид сайта"></nav>
+    <span class="bar-tools">
+      <a class="go" id="bar-go" href="#/">Продолжить</a>
+      <button class="tool" id="open-index" type="button" aria-expanded="false" aria-controls="index"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l6 6"/></svg><span>Найти</span></button>
+      <span class="size" role="group" aria-label="Размер текста">
+        <button class="tool" type="button" data-size="-1" aria-label="Уменьшить текст">А−</button>
+        <button class="tool" type="button" data-size="1" aria-label="Увеличить текст">А+</button>
+      </span>
+    </span>
+  </header>
+
+  <aside class="index" id="index" aria-label="Указатель к карте">
+    <div class="index-top">
+      <a class="brand" href="#/">Истории из Библии</a>
+      <button class="tool index-close" id="close-index" type="button">Закрыть</button>
+      <nav class="views" data-views aria-label="Вид сайта"></nav>
+      <p class="tally" id="tally" aria-live="polite"></p>
+      <a class="go wide" id="index-go" href="#/">Продолжить</a>
+      <label class="search">
+        <span class="vh">Поиск истории</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l6 6"/></svg>
+        <input id="q" type="search" placeholder="Ной, радуга, Давид…" autocomplete="off" enterkeyhint="search">
+      </label>
+      <div class="filters" role="group" aria-label="Какие истории показать">
+        <button type="button" data-filter="all" aria-pressed="true">Все</button>
+        <button type="button" data-filter="ot" aria-pressed="false">Ветхий Завет</button>
+        <button type="button" data-filter="nt" aria-pressed="false">Новый Завет</button>
+        <button type="button" data-filter="unread" aria-pressed="false">Непрочитанные</button>
+      </div>
+    </div>
+    <div class="index-body" id="index-body"></div>
+    <div class="index-foot">
+      <a href="../index.html#/rasskazchiku/map">Памятка рассказчику</a>
+    </div>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <div id="map" class="map"></div>
+    <article id="story" class="story" hidden></article>
+  </main>
+
+  <nav class="strip" id="strip" aria-label="Местности"></nav>
+  <div class="toast" id="toast" role="status"></div>
+
+  <noscript><p style="padding:24px">Чтобы открыть карту, включите JavaScript.</p></noscript>
+  <script src="../data/stories.js"></script>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -79,6 +79,11 @@ button { font: inherit; color: inherit; }
   line-height: 1.05;
 }
 .brand-sub { font-family: var(--font-hand); font-size: 24px; color: var(--ink-soft); line-height: 1; margin-top: 4px; }
+.views { display: inline-flex; gap: 2px; padding: 2px; background: var(--card); border: 2px solid var(--line); border-radius: 999px; }
+.views > * { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 800; text-decoration: none; }
+.views a:hover { background: var(--sky); }
+.views a:focus-visible { border-radius: 999px; }
+.views [aria-current] { background: var(--ink); color: var(--sky); }
 .progress { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-weight: 700; color: var(--ink-soft); }
 .progress .count b { color: var(--ink); }
 .continue {

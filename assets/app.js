@@ -1,5 +1,7 @@
 (function () {
   'use strict';
+  var VIEW = window.BibleView; // assets/view.js: переключатель видов, офлайн, обновление после сна
+  if (VIEW && VIEW.leaving) return; // уже открывается другой вид
 
   var DATA = window.BIBLE_STORIES || { stories: [], planned: [], catalogTotal: 0 };
   var STORIES = DATA.stories;
@@ -20,6 +22,7 @@
   var readMap = load(READ_KEY, {}); // id -> timestamp
   function isRead(id) { return !!readMap[id]; }
   function setRead(id, on) {
+    readMap = load(READ_KEY, {}); // отметки могли измениться в другом виде или вкладке
     if (on) readMap[id] = Date.now(); else delete readMap[id];
     save(READ_KEY, readMap);
   }
@@ -387,6 +390,7 @@
     var m = location.hash.match(/^#\/s\/([\w-]+)/);
     var listV = document.getElementById('view-list'), storyV = document.getElementById('view-story');
     var guideV = document.getElementById('view-guide');
+    document.getElementById('views').hidden = /^#\/rasskazchiku/.test(location.hash);
     if (/^#\/rasskazchiku/.test(location.hash)) {
       if (!listV.hidden) listScroll = window.scrollY;
       listV.hidden = true; storyV.hidden = true; guideV.hidden = false;
@@ -415,25 +419,18 @@
     c.addEventListener('click', function () { setFilter(c.getAttribute('data-filter')); });
   });
   window.addEventListener('hashchange', route);
+  if (VIEW) VIEW.mount();
   route();
-
-  // ── PWA: offline + install ──────────────────────────────────
-  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
-    window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () { /* offline mode unavailable */ });
-    });
-  }
-
-  // Приложение на телефоне часто «спит» в фоне без перезапуска. Если оно пролежало в фоне
-  // больше 30 минут и открыт список (не история посреди чтения) — тихо перезагрузить,
-  // чтобы подтянуть новые истории и картинки.
-  var hiddenAt = 0;
-  document.addEventListener('visibilitychange', function () {
-    if (document.hidden) { hiddenAt = Date.now(); return; }
-    var onList = !/^#\/s\//.test(location.hash);
-    if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000 && onList && navigator.onLine) location.reload();
+  // «Назад» из другого вида может вернуть страницу из памяти браузера — подхватить свежие отметки и размер текста.
+  window.addEventListener('pageshow', function (e) {
+    var marks = load(READ_KEY, {}), sz = load(SIZE_KEY, null);
+    if (!e.persisted || (JSON.stringify(marks) === JSON.stringify(readMap) && sz === size)) return;
+    var y = window.scrollY;
+    readMap = marks; size = sz; applySize(); route();
+    window.scrollTo(0, y);
   });
 
+  // ── PWA: install (offline — в assets/view.js) ──────────────────────────────────
   var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
   var installPrompt = null;
   window.addEventListener('beforeinstallprompt', function (e) {

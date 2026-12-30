@@ -3,15 +3,22 @@
 // - Картинки и шрифты: сразу из кэша, в фоне обновляются из сети
 //   (новая картинка — сразу; перерисованная под тем же именем — со следующего открытия).
 // Все тексты сохраняются при установке; картинка сохраняется, когда историю открыли хотя бы раз.
-const VERSION = 'v1';
-const SHELL_CACHE = `bible-kids-shell-${VERSION}`;
-const MEDIA_CACHE = `bible-kids-media-${VERSION}`;
+// SHELL_CACHE поднимать при изменении этого файла или списка SHELL.
+// MEDIA_CACHE не менять: иначе у всех сотрутся сохранённые картинки.
+const SHELL_CACHE = 'bible-kids-shell-v2';
+const MEDIA_CACHE = 'bible-kids-media-v1';
 
 const SHELL = [
   './',
   'index.html',
   'assets/styles.css',
   'assets/app.js',
+  'assets/view.js',
+  'karta/',
+  'karta/index.html',
+  'karta/style.css',
+  'karta/icons.js',
+  'karta/app.js',
   'data/stories.js',
   'manifest.webmanifest',
   'icons/icon-192.png',
@@ -56,8 +63,12 @@ async function networkFirst(request) {
     const cached = await cache.match(request, { ignoreSearch: true });
     if (cached) return cached;
     if (request.mode === 'navigate') {
-      const shell = await cache.match('index.html') || await cache.match('./');
-      if (shell) return shell;
+      // Адреса нет в кэше (например, «karta» без косой черты) — отправить на главную своего вида,
+      // а не отдавать чужую index.html: у неё другие относительные пути.
+      const scope = self.registration.scope;
+      const dir = request.url.slice(scope.length).split(/[/?#]/)[0];
+      const home = scope + (dir && await cache.match(`${dir}/index.html`) ? `${dir}/` : '');
+      if (request.url.split(/[?#]/)[0] !== home) return Response.redirect(home);
     }
     throw err;
   }
