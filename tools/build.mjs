@@ -201,7 +201,7 @@ for (const age of ['2-3', '7-10']) {
 
 // Переводы: content/i18n/<язык>/<возраст>/*.json → data/<язык>/. Публикуются только возрасты из READY (те же — в LANGS, assets/view.js).
 // Картинки, порядок и место на карте берутся у русской истории с тем же id, тексты — из перевода.
-const READY = { de: ['2-3', '4-6', '7-10'], en: ['2-3'] };
+const READY = { de: ['2-3', '4-6', '7-10'], en: ['2-3', '4-6'] };
 for (const [lang, ages] of Object.entries(READY)) {
   const dir = path.join('content/i18n', lang), books = new Map(read(`${dir}/catalog.json`).stories.map((s) => [s.id, s.book]));
   for (const age of ages) {
