@@ -314,16 +314,24 @@
       next ? el('a', { class: 'next', href: '#/s/' + next.id }, [el('small', { text: 'Следующая →' }), el('span', { text: next.title })]) : null,
     ]));
 
-    if (!s.prompt) return;
-    var pre = el('pre', { text: s.prompt });
-    v.appendChild(el('details', { class: 'prompt' }, [
+    if (VIEW.age !== '4-6') return;
+    var pre = el('pre'), prompt = '';
+    v.appendChild(el('details', { class: 'prompt', ontoggle: function () { prompts(function (all) { pre.textContent = prompt = all[s.id] || ''; }); } }, [
       el('summary', { text: 'Промпт для картинки (Gemini)' }),
       el('div', { class: 'inner' }, [
-        el('p', { class: 'hint', text: 'Скопируйте и вставьте в Gemini. Получится одна картинка-коллаж из ' + s.image.scenes.length + ' сцен. Сохраните её как images/' + s.id + '.jpg — она появится здесь.' }),
-        el('p', { style: 'margin:10px 0 0' }, [el('button', { class: 'btn', text: 'Скопировать промпт', onclick: function () { copy(s.prompt); } })]),
+        el('p', { class: 'hint', text: 'Скопируйте и вставьте в Gemini. Получится одна картинка-коллаж из ' + s.scenes + ' сцен. Сохраните её как images/' + s.id + '.jpg — она появится здесь.' }),
+        el('p', { style: 'margin:10px 0 0' }, [el('button', { class: 'btn', text: 'Скопировать промпт', onclick: function () { copy(prompt); } })]),
         pre,
       ]),
     ]));
+  }
+
+  // Промпты лежат отдельно (data/prompts.js): читателям они не нужны.
+  function prompts(done) {
+    if (window.BIBLE_PROMPTS) { done(window.BIBLE_PROMPTS); return; }
+    var js = el('script', { src: 'data/prompts.js' });
+    js.onload = function () { done(window.BIBLE_PROMPTS); };
+    document.head.appendChild(js);
   }
 
   // Страница книжки-картонки: сцена и одна-две фразы.

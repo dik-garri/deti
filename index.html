@@ -3,6 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // Список спрятан, открыт только «Мульт»: переходим сразу, не дожидаясь остального. Памятка остаётся здесь.
+    // Когда список снова покажут (VIEWS в assets/view.js), этот кусок убрать.
+    if (!/^#\/rasskazchiku/.test(location.hash)) location.replace('film/' + (location.protocol === 'file:' ? 'index.html' : '') + location.hash);
+  </script>
   <script src="assets/view.js" data-view="list"></script>
   <title>Истории из Библии</title>
   <meta name="description" content="Библейские истории для детей 2–3, 4–6 и 7–10 лет: от Бытия до Откровения.">

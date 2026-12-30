@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Сборка: content/stories/*.json + content/catalog.json + content/image-style.json
-//   → data/stories.js (4–6 лет, для сайта) и PROMPTS.md (все промпты для Gemini);
-// content/ages/<возраст>/*.json → data/stories-<возраст>.js. Формат возрастов проверяет tools/check-age.mjs.
+//   → data/stories.js, data/list.js (4–6 лет), data/prompts.js и PROMPTS.md (все промпты для Gemini);
+// content/ages/<возраст>/*.json → data/stories-<возраст>.js и data/list-<возраст>.js.
+// list — лёгкий перечень, по нему сразу рисуется карта; stories — то же с текстами, приходит следом. Формат возрастов проверяет tools/check-age.mjs.
 // Проверка одной истории: node tools/build.mjs --check <id>
 import fs from 'node:fs';
 import path from 'node:path';
@@ -90,9 +91,20 @@ function lint(story) {
   return warns;
 }
 
+const GENERATED = '// Сгенерировано tools/build.mjs — не редактировать вручную.\n';
+// Что нужно карте, поиску по названиям и шапке истории до прихода текстов.
+const LIST_FIELDS = ['id', 'title', 'ref', 'book', 'testament', 'series', 'tags', 'order', 'art', 'imageFile', 'scenes', 'covers'];
+
+// Пара файлов одного возраста: <dir>/stories<suffix>.js и <dir>/list<suffix>.js. Для перевода dir — data/<язык>.
 // catalog — порядок всех историй: по нему карта делит дорогу на местности в любом возрасте.
-function dataFile(data) {
-  return `// Сгенерировано tools/build.mjs — не редактировать вручную.\nwindow.BIBLE_STORIES = ${JSON.stringify({ ...data, catalog: catalog.map((s) => s.id) })};\n`;
+function writeData(dir, suffix, data) {
+  const save = (kind, stories) => fs.writeFileSync(
+    path.join(ROOT, dir, `${kind}${suffix}.js`),
+    `${GENERATED}window.BIBLE_STORIES = ${JSON.stringify({ ...data, stories, catalog: catalog.map((s) => s.id) })};\n`,
+  );
+  fs.mkdirSync(path.join(ROOT, dir), { recursive: true });
+  save('stories', data.stories);
+  save('list', data.stories.map((s) => Object.fromEntries(LIST_FIELDS.filter((k) => s[k] != null).map((k) => [k, s[k]]))));
 }
 
 function loadStories() {
@@ -146,10 +158,15 @@ stories.sort((a, b) => a.order - b.order);
 const written = new Set(stories.map((s) => s.id));
 const planned = catalog.filter((s) => !written.has(s.id)).map(({ id, title, ref, book, testament }) => ({ id, title, ref, book, testament }));
 
-fs.mkdirSync(path.join(ROOT, 'data'), { recursive: true });
+// Промпты и описания сцен читателям не нужны — они отдельно, иначе это 40% файла с текстами.
+writeData('data', '', {
+  stories: stories.map(({ prompt, image, wordCount, ...s }) => ({ ...s, scenes: image.scenes.length })),
+  planned,
+  catalogTotal: catalog.length,
+});
 fs.writeFileSync(
-  path.join(ROOT, 'data/stories.js'),
-  dataFile({ stories, planned, catalogTotal: catalog.length }),
+  path.join(ROOT, 'data/prompts.js'),
+  `${GENERATED}window.BIBLE_PROMPTS = ${JSON.stringify(Object.fromEntries(stories.map((s) => [s.id, s.prompt])))};\n`,
 );
 
 // Другие возраста: те же картинки и место в каталоге, свои тексты.
@@ -172,11 +189,11 @@ for (const age of ['2-3', '7-10']) {
       art: art.id,
       imageFile: art.imageFile,
       scenes: art.image.scenes.length,
-      ...(s.pages && { pages: s.pages.map((p) => ({ ...p, file: byId.get(p.image).imageFile, scenes: byId.get(p.image).image.scenes.length })) }),
+      ...(s.pages && { covers: [...new Set(s.pages.map((p) => p.image))], pages: s.pages.map((p) => ({ ...p, file: byId.get(p.image).imageFile, scenes: byId.get(p.image).image.scenes.length })) }),
     });
   }
   list.sort((a, b) => a.order - b.order);
-  fs.writeFileSync(path.join(ROOT, `data/stories-${age}.js`), dataFile({ stories: list, planned: [], catalogTotal: list.length }));
+  writeData('data', `-${age}`, { stories: list, planned: [], catalogTotal: list.length });
   counts.push(`${age}: ${list.length}`);
 }
 
@@ -187,5 +204,5 @@ for (const s of stories) {
 }
 fs.writeFileSync(path.join(ROOT, 'PROMPTS.md'), md.join('\n'));
 
-console.log(`Готово: ${stories.length} историй (из ${catalog.length} в каталоге), другие возраста — ${counts.join(', ')}; ошибок: ${failed}. → data/stories.js, PROMPTS.md`);
+console.log(`Готово: ${stories.length} историй (из ${catalog.length} в каталоге), другие возраста — ${counts.join(', ')}; ошибок: ${failed}. → data/, PROMPTS.md`);
 process.exit(failed ? 1 : 0);

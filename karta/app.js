@@ -5,7 +5,9 @@
   var STORIES = DATA.stories;
   var N = STORIES.length, BY_ID = {};
   STORIES.forEach(function (s, i) { s.pos = i; BY_ID[s.id] = s; });
-  document.getElementById('sprite').innerHTML = '<svg width="0" height="0">' + ART.symbols + '</svg>';
+  // Набор рисованных значков большой, а «Мульту» нужен только в истории — вставляем, когда понадобится
+  function sprite() { var b = document.getElementById('sprite'); if (!b.firstChild) b.innerHTML = '<svg width="0" height="0">' + ART.symbols + '</svg>'; }
+  if (!FILM) sprite();
 
   // ── Местности: по порядку рассказов, не по настоящей географии ──
   // first — первая история; edge — рельеф; sea — дорога становится морским путём
@@ -339,13 +341,28 @@
   // ── Указатель: местности, книги, поиск и фильтры ──
   STORIES.forEach(function (s) {
     s._h = norm([s.title, s.ref, s.book, s.series ? s.series.title : '', (s.tags || []).join(' '), s.region.name].join(' '));
-    s._b = norm(VIEW.words(s));
   });
+  function inText(s, w) { if (s._b === undefined && hasText(s)) s._b = norm(VIEW.words(s)); return !!s._b && s._b.indexOf(w) >= 0; }
+
+  // ── Тексты: карта открывается по лёгкому перечню (data/list*.js), сами истории приходят следом ──
+  var texts = ''; // '' — ещё едут, 'ok', 'fail'
+  function hasText(s) { return !!(s.paragraphs || s.pages); }
+  function loadTexts() {
+    if (texts === 'ok') return;
+    texts = '';
+    VIEW.texts().then(function (list) {
+      list.forEach(function (t) { if (BY_ID[t.id]) Object.assign(BY_ID[t.id], t); });
+      texts = 'ok';
+    }, function () { texts = 'fail'; }).then(function () {
+      if (document.body.classList.contains('on-story') && lastStory && $('story').querySelector('.wait')) renderStory(lastStory);
+      if (state.q) sync();
+    });
+  }
   var state = { q: '', filter: 'all' };
   function matches(s) {
     if ((state.filter === 'ot' || state.filter === 'nt') && s.testament !== state.filter) return false;
     if (state.filter === 'unread' && isRead(s.id)) return false;
-    return norm(state.q).split(/\s+/).filter(Boolean).every(function (w) { return s._h.indexOf(w) >= 0 || s._b.indexOf(w) >= 0; });
+    return norm(state.q).split(/\s+/).filter(Boolean).every(function (w) { return s._h.indexOf(w) >= 0 || inText(s, w); });
   }
   function filtering() { return state.filter !== 'all' || !!state.q.trim(); }
   function applyFilterToMap() {
@@ -384,6 +401,10 @@
       active(); return;
     }
     var items = STORIES.filter(matches), q = norm(state.q).trim();
+    if (q && texts !== 'ok') {
+      loadTexts();
+      b.appendChild(el('p', { class: 'note', text: 'Ищем по названиям. Тексты историй ещё загружаются…' }));
+    }
     if (!items.length) {
       b.appendChild(el('div', { class: 'none' }, [
         icon('i-poteryannaya-ovca'),
@@ -440,7 +461,7 @@
   // ── История ──
   function block(sign, cls, title, kids) { return el('section', { class: 'part ' + cls }, [el('h2', null, [icon('g-' + sign), title])].concat(kids)); }
   function renderStory(s) {
-    var v = $('story'), r = s.region, i = s.pos; v.innerHTML = '';
+    var v = $('story'), r = s.region, i = s.pos; v.innerHTML = ''; sprite();
     v.style.setProperty('--land', r.land[0]); v.style.setProperty('--land2', r.land[2]);
     document.title = s.title + ' — Истории из Библии';
     $('back-label').textContent = 'Карта: ' + r.name;
@@ -467,17 +488,17 @@
     var head = el('header', { class: 'head' }, [
       el('h1', { text: s.title }),
       el('p', { class: 'meta' }, [el('span', { text: s.ref }), s.series ? el('span', { text: s.series.title + ': часть ' + s.series.part + ' из ' + s.series.total }) : null])]);
-    var reading = s.pages ? VIEW.pages(s).map(function (p) { return pageOf(s, p); }) : [
+    var reading = !hasText(s) ? [waiting()] : s.pages ? VIEW.pages(s).map(function (p) { return pageOf(s, p); }) : [
       s.context ? el('div', { class: 'before' }, [el('h2', { text: 'Что было раньше' }), el('p', { text: s.context })]) : null,
       el('div', { class: 'reading' }, s.paragraphs.map(function (p) { return el('p', { class: /^\s*[—–-]\s/.test(p) ? 'speech' : null, text: p }); }))];
-    var text = el('div', { class: 'sheet' }, reading.concat(VIEW.parts(s).map(function (p) {
+    var text = el('div', { class: 'sheet' }, reading.concat((hasText(s) ? VIEW.parts(s) : []).map(function (p) {
       return block(p.kind, p.kind, p.title, p.verse
         ? [el('blockquote', null, [el('p', { text: '«' + p.verse.text.replace(/^«|»$/g, '') + '»' }), el('footer', { text: p.verse.ref + ', Синодальный перевод' })])]
         : p.text ? [el('p', { text: p.text })]
         : [el(p.steps ? 'ol' : 'ul', null, (p.steps || p.list).map(function (t) { return el('li', { text: t }); }))]);
     })));
-    // У малышей картинка своя на каждой странице, общая сверху не нужна
-    v.appendChild(el('div', { class: 'spread' }, [rail, el('div', { class: 'page' }, [head, s.pages ? null : pic, text])]));
+    // У малышей картинка своя на каждой странице, общая сверху не нужна. Пока нет текста, не отнимаем у него сеть
+    v.appendChild(el('div', { class: 'spread' }, [rail, el('div', { class: 'page' }, [head, s.pages || s.covers || !hasText(s) ? null : pic, text])]));
 
     // Участок дороги: прошлая — эта — следующая
     var prev = STORIES[i - 1], next = STORIES[i + 1];
@@ -504,6 +525,13 @@
     });
     paintWay(); v.appendChild(way);
     v.appendChild(el('footer', { class: 'foot' }, [el('a', { href: '../index.html#/rasskazchiku/' + VIEW.id, text: 'Памятка рассказчику' })]));
+  }
+
+  // Вместо текста, пока он в пути
+  function waiting() {
+    return texts === 'fail'
+      ? el('div', { class: 'wait' }, [el('p', { text: 'Текст не загрузился. Проверьте интернет.' }), el('button', { type: 'button', class: 'btn', text: 'Попробовать ещё раз', onclick: function () { loadTexts(); renderStory(lastStory); } })])
+      : el('div', { class: 'wait', role: 'status' }, [el('p', { text: 'Открываем историю…' })]);
   }
 
   // Страница книжки-картонки: сцена и одна-две фразы
@@ -566,13 +594,14 @@
     closeIndex(); if (V && V.box.open) shut();
     document.body.classList.toggle('on-story', !!s);
     $('map').hidden = !!s; $('story').hidden = !s; chrome();
-    if (s) { lastStory = s; renderStory(s); window.scrollTo(0, 0); if (route.ran) $('main').focus({ preventScroll: true }); }
+    if (s) { lastStory = s; if (!hasText(s)) loadTexts(); renderStory(s); window.scrollTo(0, 0); if (route.ran) $('main').focus({ preventScroll: true }); }
     else {
       document.title = FILM ? 'Истории из Библии' : 'Большая карта — Истории из Библии';
       if (mapStale || drawMap.w !== Math.floor($('map').clientWidth)) { drawMap(); mapStale = false; }
       activeI = -1;
       if (pending) { var p = pending; pending = null; jump(p); }
       else { var t = lastStory || (readCount() ? nextStory() : null); if (t) centre(t); else window.scrollTo(0, 0); }
+      if (FILM) FILM.look();
       active();
     }
     route.ran = true;
@@ -598,7 +627,7 @@
       if ($('map').hidden) { mapStale = true; return; }
       if (drawMap.w === Math.floor($('map').clientWidth)) return;
       var i = Math.max(0, activeI), r = REGIONS[i], part = (scrollY - r.top) / r.h;
-      drawMap(); window.scrollTo(0, r.top + part * r.h); activeI = -1; active();
+      drawMap(); window.scrollTo(0, r.top + part * r.h); if (FILM) FILM.look(); activeI = -1; active();
     }, 160);
   });
 
@@ -613,4 +642,5 @@
 
   VIEW.mount();
   applySize(); buildStrip(); renderIndex(); route();
+  if (document.readyState === 'complete') loadTexts(); else addEventListener('load', loadTexts); // после видимых картинок
 })();

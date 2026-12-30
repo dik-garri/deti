@@ -3,7 +3,7 @@
    Данные — lands.js и sizes.js: их и картинки собирает tools/film.sh из мастерской designs/karta-film. */
 window.KARTA_FILM = (function () {
   'use strict';
-  var ALLLANDS = window.KARTA_LANDS, M = window.KARTA_SIZES, map, LANDS, isRead, next, onshow, look = null, wait = 0;
+  var ALLLANDS = window.KARTA_LANDS, M = window.KARTA_SIZES, map, LANDS, isRead, next, onshow, look = null, wait = 0, reach = .35;
   var PAGE_MIN = 360, PAGE_MAX = 460, TINT = { sand: '#dca66c', grass: '#8ea650', mud: '#ab8a5a', stone: '#cdb898', water: '#5f97a2' };
 
   function plural(n) { var d = n % 10, h = n % 100; return d === 1 && h !== 11 ? 'история' : d >= 2 && d <= 4 && (h < 10 || h >= 20) ? 'истории' : 'историй'; }
@@ -94,7 +94,7 @@ window.KARTA_FILM = (function () {
     var L = A.L, nar = P.narrow, m = nar ? '-m' : '', fw = nar ? 600 : 1600, W = P.W, hw = fw * P.hz, gy = A.hy + A.hh - A.hero.fade * P.hz, o = '';
     o += '<div class="soil" style="top:' + r1(gy) + 'px;height:' + r1((A.end ? A.ground : A.bottom) - gy + (A.end ? 0 : 1)) + 'px;background:' + TINT[L.ground] + ' url(img/common/' + L.ground + '-' + L.light + m + '.webp) 50% 0/' + fw + 'px auto repeat"></div>';
     if (A.end) o += '<img src="img/' + L.key + '/end' + m + '.webp" alt="" decoding="async" width="' + fw + '" height="' + A.end.h + '" style="left:' + r1((W - fw) / 2) + 'px;top:' + r1(A.ey) + 'px;' + mask(A.end.from, 0, A.end.h) + '">';
-    return o + '<img src="img/' + L.key + '/hero' + m + '.webp" alt="" decoding="async" width="' + r1(hw) + '" height="' + r1(A.hh) + '" style="left:' + r1((W - hw) / 2) + 'px;top:' + r1(A.hy) + 'px;' + mask(A.over, A.hero.fade * P.hz, A.hh) + '">';
+    return o + '<img src="img/' + L.key + '/hero' + m + '.webp" alt="" decoding="async" fetchpriority="high" width="' + r1(hw) + '" height="' + r1(A.hh) + '" style="left:' + r1((W - hw) / 2) + 'px;top:' + r1(A.hy) + 'px;' + mask(A.over, A.hero.fade * P.hz, A.hh) + '">';
   }
   function front(P, A) {
     var L = A.L, t = A.hero.title, hz = P.hz, fs = Math.max(P.narrow ? 0 : 54, t[2] * hz), tw = P.narrow ? 150 : Math.max(150, L.name.length * fs * .2 + 14), tx = Math.max(tw, Math.min(P.W - 190, P.W / 2 + t[0] * (P.narrow ? 1 : P.W < 1180 ? P.W / 1180 : 1))), read = L.list.filter(function (s) { return isRead(s.id); }).length, li = L.light;
@@ -109,17 +109,19 @@ window.KARTA_FILM = (function () {
   }
 
   // ── Дорога одной местности: кусок общей непрерывной линии ──
+  // Считается в отдельном потоке (road.js), страница её не ждёт. Возвращает отмену.
   function paint(P, A, cv) {
+    cv.style.top = A.top + 'px';
     var nx = P.lands[A.i + 1], pv = P.lands[A.i - 1], row = A.rows[0], k = Math.min(P.narrow ? 2 : 1.6, Math.max(1.5, (window.devicePixelRatio || 1) * P.z)), pal = window.road.pal;
     var y0 = A.top, y1 = A.bottom, far = .74, a = pv ? 90 : 0;
-    window.road(cv, { W: P.W, y0: y0, H: y1 - y0, k: k, path: P.path.filter(function (p) { return p[1] > y0 - 90 && p[1] < y1 + 90; }), done: P.done,
+    return window.road.later(cv, { W: P.W, y0: y0, H: y1 - y0, k: k, path: P.path.filter(function (p) { return p[1] > y0 - 90 && p[1] < y1 + 90; }), done: P.done,
       width: function (y) { return y < row ? lerp(pv ? far : .6, 1, (y - y0) / (row - y0 - 60)) : nx ? lerp(1, far, (y - A.ground) / (y1 - A.ground)) : 1; },
       fade: function (y) { return pv ? 1 : lerp(0, 1, (y - y0 - 40) / 190); }, haze: function (y) { return pv ? 0 : lerp(.6, 0, (y - y0) / 260); },
       pal: function (y) { if (pv && y < y0 + a) return pal(pv.L.road, A.L.road, .5 + (y - y0) / a / 2); if (nx && y > y1 - 160) return pal(A.L.road, nx.L.road, (y - y1 + 160) / 320); return pal(A.L.road, A.L.road, 0); } });
-    cv.style.top = y0 + 'px';
   }
 
   // ── Сборка и подгрузка ──
+  // Местности появляются не здесь, а в look(): его вызывают, когда страница уже прокручена к нужному месту.
   // o: map — куда рисовать, regions — [{key, list}], isRead(id), next — следующая история, onshow() — местность дорисована
   function draw(o) {
     map = o.map; isRead = o.isRead; next = o.next; onshow = o.onshow;
@@ -127,22 +129,35 @@ window.KARTA_FILM = (function () {
     var P = plan(map.clientWidth);
     map.className = 'map film ' + (P.narrow ? 'narrow' : 'wide'); map.style.height = Math.round(P.H * P.z) + 'px';
     map.innerHTML = '<div class="stage" style="width:' + P.W + 'px;height:' + P.H + 'px;' + (P.z === 1 ? '' : 'transform:scale(' + P.z + ')') + '"><div class="back">' + P.lands.map(function (A) { return '<div data-i="' + A.i + '"></div>'; }).join('') + '</div><div class="front">' + P.lands.map(function (A) { return '<section aria-label="' + A.L.name + '"></section>'; }).join('') + '</div>' + P.lands.map(function (A) { return '<i class="spy" id="land-' + A.L.key + '" data-i="' + A.i + '" style="top:' + A.top + 'px;height:' + (A.bottom - A.top) + 'px;background:' + TINT[A.L.ground] + '"></i>'; }).join('') + '</div>';
-    var bk = map.querySelectorAll('.back > div'), fr = map.querySelectorAll('.front > section'), on = {};
+    var bk = map.querySelectorAll('.back > div'), fr = map.querySelectorAll('.front > section'), on = {}, stop = {};
     // место под местность занято заранее (.spy), сама она собирается за полтора экрана до появления; далёкие холсты освобождают память
-    // подпись в две строки оставляет пустое поле справа — ужимаем плашку по тексту
-    function snug(root) { root.querySelectorAll('.fname').forEach(function (n) { n.style.width = ''; var g = document.createRange(); g.selectNodeContents(n); n.style.width = Math.ceil(g.getBoundingClientRect().width / P.z) + 23 + 'px'; }); }
+    // подпись в две строки оставляет пустое поле справа — ужимаем плашку по тексту. Сначала меряем все, потом меняем: иначе раскладка считается на каждую подпись
+    function snug(root) {
+      var all = [].slice.call(root.querySelectorAll('.fname')); all.forEach(function (n) { n.style.width = ''; });
+      all.map(function (n) { var g = document.createRange(); g.selectNodeContents(n); return Math.ceil(g.getBoundingClientRect().width / P.z) + 23; }).forEach(function (w, i) { all[i].style.width = w + 'px'; });
+    }
     if (document.fonts) document.fonts.load('700 21px "Yanone Kaffeesatz"', 'Ной Noah').then(function () { snug(map); });
     function show(i, near) {
         var A = P.lands[i], cv;
-        if (near) { if (!on[i]) { on[i] = 1; bk[i].innerHTML = back(P, A); fr[i].innerHTML = front(P, A); snug(fr[i]); onshow(); } cv = fr[i].querySelector('canvas'); if (!cv.width || !cv.dataset.on) { cv.dataset.on = 1; paint(P, A, cv); } }
-        else if (on[i]) { cv = fr[i].querySelector('canvas'); cv.width = cv.height = 0; cv.dataset.on = ''; }
+        if (near) { if (!on[i]) { on[i] = 1; bk[i].innerHTML = back(P, A); fr[i].innerHTML = front(P, A); snug(fr[i]); onshow(); } cv = fr[i].querySelector('canvas'); if (!stop[i]) stop[i] = paint(P, A, cv); }
+        else if (stop[i]) { cv = fr[i].querySelector('canvas'); stop[i](); stop[i] = null; cv.width = cv.height = 0; }
     }
     var spies = [].slice.call(map.querySelectorAll('.spy'));
-    look = function () { if (!map.clientWidth) return; spies.forEach(function (s, i) { var r = s.getBoundingClientRect(), h = window.innerHeight; show(i, r.top < h * 2.5 && r.bottom > -h * 1.5); }); };
-    look();
+    if (look && look.stop) look.stop(); // прежняя карта: её дороги больше не нужны
+    look = function () {
+      if (!map.clientWidth) return; var h = window.innerHeight;
+      // ближние к середине экрана — первыми: их картинки и дорога нужнее
+      spies.map(function (s, i) { var r = s.getBoundingClientRect(); return { i: i, near: r.top < h * (1 + reach) && r.bottom > -h * reach, far: Math.max(r.top - h / 2, h / 2 - r.bottom) }; })
+        .sort(function (a, b) { return a.far - b.far; }).forEach(function (l) { show(l.i, l.near); });
+    };
+    look.stop = function () { Object.keys(stop).forEach(function (i) { if (stop[i]) stop[i](); }); };
     return { stops: P.stops.map(function (p) { return { y: p.y * P.z }; }), lands: P.lands.map(function (A) { return { top: A.top * P.z, h: (A.bottom - A.top) * P.z }; }) };
   }
   window.addEventListener('scroll', function () { if (!wait) wait = setTimeout(function () { wait = 0; if (look) look(); }, 80); }, { passive: true });
+
+  // Сначала только то, что на экране, без соседей; запас в полтора экрана — когда видимое загрузилось
+  function widen() { reach = 1.5; if (look) look(); }
+  if (document.readyState === 'complete') widen(); else window.addEventListener('load', widen);
 
   // Кадр местности лентой — над историей
   function vista(key) { return '<div class="fvista" style="background-image:url(img/' + key + '/hero.webp)"></div>'; }

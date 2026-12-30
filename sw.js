@@ -2,10 +2,12 @@
 // - Код и тексты историй: сначала сеть (чтобы новые истории появлялись сразу), без сети — из кэша.
 // - Картинки и шрифты: сразу из кэша, в фоне обновляются из сети
 //   (новая картинка — сразу; перерисованная под тем же именем — со следующего открытия).
-// Все тексты сохраняются при установке; картинка сохраняется, когда историю открыли хотя бы раз.
+// При установке сохраняется только код и перечни историй: установка идёт рядом с первым показом и не должна ему мешать.
+// Тексты всех возрастов и уже показанные картинки присылает списком страница (assets/view.js), когда карта готова.
+// Остальные картинки сохраняются, когда историю открыли хотя бы раз.
 // SHELL_CACHE поднимать при изменении этого файла или списка SHELL.
 // MEDIA_CACHE не менять: иначе у всех сотрутся сохранённые картинки.
-const SHELL_CACHE = 'bible-kids-shell-v4';
+const SHELL_CACHE = 'bible-kids-shell-v5';
 const MEDIA_CACHE = 'bible-kids-media-v1';
 
 const SHELL = [
@@ -26,36 +28,58 @@ const SHELL = [
   'film/lands.js',
   'film/sizes.js',
   'film/road.js',
-  'data/stories.js',
-  'data/stories-2-3.js',
-  'data/stories-7-10.js',
+  'fonts/fonts.css',
+  'data/list.js',
+  'data/list-2-3.js',
+  'data/list-7-10.js',
   'manifest.webmanifest',
-  'icons/icon-192.png',
-  'icons/icon-512.png',
-  'icons/apple-touch-icon.png',
-  'icons/favicon-32.png',
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(SHELL_CACHE)
-      .then((cache) => cache.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+      .then((cache) => cache.addAll(SHELL.map((u) => new Request(u, { cache: 'no-cache' }))))
       .then(() => self.skipWaiting()),
   );
 });
 
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(
-        keys.filter((k) => k.startsWith('bible-kids-') && k !== SHELL_CACHE && k !== MEDIA_CACHE).map((k) => caches.delete(k)),
-      ))
-      .then(() => self.clients.claim()),
-  );
+// Тексты из прежней версии переносим: новая версия не должна оставить без историй того, кто сейчас без интернета.
+async function moveIn() {
+  const cache = await caches.open(SHELL_CACHE);
+  for (const key of await caches.keys()) {
+    if (!key.startsWith('bible-kids-') || key === SHELL_CACHE || key === MEDIA_CACHE) continue;
+    const old = await caches.open(key);
+    for (const request of await old.keys()) {
+      if (/\/data\//.test(request.url) && !await cache.match(request)) await cache.put(request, await old.match(request));
+    }
+    await caches.delete(key);
+  }
+  await self.clients.claim();
+}
+
+self.addEventListener('activate', (event) => { event.waitUntil(moveIn()); });
+
+// Страница показана: по одному, не спеша, досохранить тексты (texts) и картинки со шрифтами, которые она успела взять мимо нас (seen).
+async function keep({ texts = [], seen = [] }) {
+  const shell = await caches.open(SHELL_CACHE), media = await caches.open(MEDIA_CACHE);
+  const save = async (cache, url, options) => {
+    try {
+      const response = await fetch(url, options);
+      if (response.ok) await cache.put(url, response);
+    } catch (err) { /* нет сети — в следующий раз */ }
+  };
+  for (const url of texts) await save(shell, url, { cache: 'no-cache' });
+  for (const url of seen) {
+    if (new URL(url).origin === self.location.origin && isMedia(new URL(url)) && !await media.match(url)) await save(media, url);
+  }
+}
+
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.texts) event.waitUntil(keep(event.data));
 });
 
 function isMedia(url) {
-  return (url.origin === self.location.origin && /\/(images|icons|film\/img)\//.test(url.pathname))
+  return (url.origin === self.location.origin && /\/(images|icons|film\/img)\/|\.woff2$/.test(url.pathname))
     || url.hostname === 'fonts.googleapis.com'
     || url.hostname === 'fonts.gstatic.com';
 }

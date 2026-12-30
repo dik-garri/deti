@@ -1,7 +1,7 @@
 // Общее для всех видов сайта: вид и возраст, их переключатели, разделы истории, офлайн и обновление после сна.
 // Подключается первым в <head> каждого вида: <script src="…/assets/view.js" data-view="<id>"></script>
 // Новый вид = своя папка + строка в VIEWS + файлы в SHELL (sw.js).
-// Новый возраст = content/ages/<id> + строка в AGES + сборка (tools/build.mjs) + файл в SHELL.
+// Новый возраст = content/ages/<id> + строка в AGES + сборка (tools/build.mjs) + его data/list*.js в SHELL.
 (function () {
   'use strict';
   // hidden — вид спрятан: его адрес открывает показанный вид. Чтобы вернуть, убрать hidden.
@@ -11,11 +11,12 @@
     { id: 'map', name: 'Карта', path: 'karta/', hidden: true },
     { id: 'film', name: 'Мульт', path: 'film/' }
   ];
-  // У каждого возраста свой файл с текстами и свои отметки «прочитано».
+  // У каждого возраста свои отметки «прочитано» и два файла в data/: list<file>.js — лёгкий перечень для карты,
+  // stories<file>.js — то же с полными текстами.
   var AGES = [
-    { id: '2-3', name: '2–3', full: 'для детей 2–3 лет', data: 'data/stories-2-3.js', read: 'bible-kids:read:2-3:v1' },
-    { id: '4-6', name: '4–6', full: 'для детей 4–6 лет', data: 'data/stories.js', read: 'bible-kids:read:v1' },
-    { id: '7-10', name: '7–10', full: 'для детей 7–10 лет', data: 'data/stories-7-10.js', read: 'bible-kids:read:7-10:v1' }
+    { id: '2-3', name: '2–3', full: 'для детей 2–3 лет', file: '-2-3', read: 'bible-kids:read:2-3:v1' },
+    { id: '4-6', name: '4–6', full: 'для детей 4–6 лет', file: '', read: 'bible-kids:read:v1' },
+    { id: '7-10', name: '7–10', full: 'для детей 7–10 лет', file: '-7-10', read: 'bible-kids:read:7-10:v1' }
   ];
   var KEY = 'bible-kids:view:v1', AGE_KEY = 'bible-kids:age:v1';
   var GUIDE = /#\/rasskazchiku(?:\/(\w+))?/; // памятка живёт в списке; хвост — вид, из которого пришли
@@ -101,8 +102,26 @@
   }
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && !leaving) {
+    // Офлайн готовим, когда всё нужное на экране уже есть, чтобы не отнимать у него интернет:
+    // sw.js сам берёт код, а список текстов и уже показанные картинки присылаем ему мы.
+    var told = null;
+    var tell = function (worker) {
+      if (!worker || worker === told) return;
+      told = worker;
+      worker.postMessage({
+        texts: AGES.map(function (a) { return dataUrl('stories', a); }),
+        seen: performance.getEntriesByType('resource').map(function (r) { return r.name; })
+      });
+    };
+    var start = function () {
+      navigator.serviceWorker.addEventListener('controllerchange', function () { tell(navigator.serviceWorker.controller); });
+      navigator.serviceWorker.register(root + 'sw.js')
+        .then(function () { return navigator.serviceWorker.ready; })
+        .then(function (reg) { tell(reg.active); })
+        .catch(function () { /* без офлайна */ });
+    };
     addEventListener('load', function () {
-      navigator.serviceWorker.register(root + 'sw.js').catch(function () { /* без офлайна */ });
+      setTimeout(function () { (coming || Promise.resolve()).then(start, start); }, 0); // после текстов выбранного возраста
     });
   }
 
@@ -116,17 +135,31 @@
     if (hiddenAt && Date.now() - hiddenAt > 30 * 60 * 1000 && !reading && navigator.onLine) location.reload();
   });
 
-  // Подключает тексты выбранного возраста. Вызывать из <script> в конце страницы, перед кодом вида.
-  function data() {
-    if (!leaving) document.write('<script src="' + root + age.data + '"><\/script>');
+  // Файлы выбранного возраста. list() или data() вызывать из <script> в конце страницы, перед кодом вида.
+  // list — только перечень: названия, порядок, картинки; тексты потом принесёт texts(). data — сразу всё.
+  function dataUrl(kind, a) { return root + 'data/' + kind + a.file + '.js'; }
+  function write(kind) { if (!leaving) document.write('<script src="' + dataUrl(kind, age) + '"><\/script>'); }
+  function list() { write('list'); }
+  function data() { write('stories'); }
+  var coming = null;
+  function texts() {
+    if (!coming) coming = new Promise(function (ok, fail) {
+      var s = document.createElement('script');
+      s.src = dataUrl('stories', age);
+      s.fetchPriority = 'high'; // иначе браузер поставит его после картинок
+      s.onload = function () { ok(window.BIBLE_STORIES.stories); };
+      s.onerror = function () { s.remove(); coming = null; fail(); }; // следующий вызов попробует снова
+      document.head.appendChild(s);
+    });
+    return coming;
   }
 
   // История по адресу. В разных возрастах номера могут отличаться: «Ной» для малышей — это обе части для старших.
   function find(stories, id) {
     function by(test) { return stories.filter(test)[0]; }
     return by(function (s) { return s.id === id; })
-      || by(function (s) { return (s.pages || []).some(function (p) { return p.image === id; }); })
-      || by(function (s) { return s.id === id + '-1' || (s.pages && s.id === id.replace(/-\d$/, '')); });
+      || by(function (s) { return (s.covers || []).indexOf(id) >= 0; })
+      || by(function (s) { return s.id === id + '-1' || (s.covers && s.id === id.replace(/-\d$/, '')); });
   }
 
   // Разделы после текста, по порядку: вид сам решает, как их нарисовать.
@@ -181,6 +214,6 @@
 
   window.BibleView = {
     mount: mount, leaving: leaving, id: own, age: age.id, readKey: age.read,
-    data: data, find: find, parts: parts, pages: pages, crop: crop, words: words
+    list: list, data: data, texts: texts, find: find, parts: parts, pages: pages, crop: crop, words: words
   };
 })();
